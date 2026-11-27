@@ -7,6 +7,7 @@ import io.github.artcraftandroid.procraft.core.quickActionLabel
 import io.github.artcraftandroid.procraft.core.quickActionsListed
 import io.github.artcraftandroid.procraft.core.quickAdjustmentsListed
 import io.github.artcraftandroid.procraft.core.quickMenuSlots
+import io.github.artcraftandroid.procraft.i18n.tr
 
 // What a QuickMenu button can be set to: the actions, their names, the picker's order and how the
 // buttons are kept are the core's (quick_menu.rs); what each does is the view model's.
@@ -17,7 +18,7 @@ private val listed: List<QuickAction?> by lazy { quickActionsListed() }
 private val adjustmentsListed: List<QuickAction> by lazy { quickAdjustmentsListed() }
 
 /** What its row in the picker says. */
-val QuickAction.label: String get() = labels.getValue(this)
+val QuickAction.label: String get() = tr(labels.getValue(this))
 
 /** What its button in the menu says. */
 val QuickAction.button: String get() = label

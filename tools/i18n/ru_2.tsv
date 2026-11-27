@@ -1,0 +1,473 @@
+Reset all	Сбросить всё
+The log couldn't be made ready to share.	Не удалось подготовить лог для отправки.
+Cyan	Голубой
+Magenta	Пурпурный
+Yellow	Жёлтый
+Shadows	Тени
+Midtones	Средние тона
+Highlights	Света
+Color Balance	Баланс цвета
+Gamma	Гамма
+Alpha	Альфа
+Gradient Map	Карта градиента
+Gradient Library	Библиотека градиентов
+New gradient	Новый градиент
+Apply	Применить
+Push	Толкать
+Twirl Right	Закрутить вправо
+Twirl Left	Закрутить влево
+Pinch	Сжать
+Expand	Расширить
+Crystals	Кристаллы
+Edge	Край
+Reconstruct	Восстановить
+Liquify Mode	Режим плавки
+Strength	Сила
+Pencil	Карандаш
+Flood	Заливка
+Artifact	Артефакт
+Wave	Волна
+Signal	Сигнал
+Diverge	Расхождение
+Block Size	Размер блока
+Amplitude	Амплитуда
+Frequency	Частота
+Red shift	Сдвиг красного
+Green shift	Сдвиг зелёного
+Blue shift	Сдвиг синего
+Clouds	Облака
+Billows	Клубы
+Ridges	Гребни
+Channel	Канал
+Full Color	Полный цвет
+Screen Print	Шелкография
+Newspaper	Газета
+Positional	Позиционный
+Directional	Направленный
+Displace	Смещение
+Transparency	Прозрачность
+Line	Линия
+Polyline	Полилиния
+Arc	Дуга
+Curve	Кривая
+Circle	Окружность
+Triangle	Треугольник
+Equilateral	Равносторонний
+Quadrilateral	Четырёхугольник
+Looking for lost or corrupted artworks	Поиск потерянных и повреждённых работ
+Gallery Recovery	Восстановление галереи
+Good	Хорошее
+Better	Лучше
+Best	Лучшее
+PDF quality	Качество PDF
+Max Resolution	Максимальное разрешение
+Web Ready	Для веба
+Dithering	Дизеринг
+Per frame color palette	Палитра для каждого кадра
+Transparent background	Прозрачный фон
+Export Settings	Настройки экспорта
+Export	Экспорт
+Animated rotate	Анимированный поворот
+Animated swing	Анимированное вращение
+Animation duration	Длительность анимации
+Zoom distance	Расстояние масштабирования
+Ease	Плавность
+Show environment	Показать окружение
+Pause	Пауза
+Play	Воспроизвести
+New Page	Новая страница
+Add Frame	Добавить кадр
+Frame N	Кадр N
+Loop	Зациклить
+Ping-Pong	Пинг-понг
+One Shot	Один раз
+Frames Per Second	Кадров в секунду
+Onion skin frames	Кадры «луковой кожи»
+Onion skin opacity	Непрозрачность «луковой кожи»
+Blend primary frame	Смешивать основной кадр
+Onion skin colors	Цвета «луковой кожи»
+Page options	Параметры страницы
+Frame options	Параметры кадра
+Hold duration	Длительность задержки
+In-between	Промежуточный кадр
+Show the interface	Показать интерфейс
+Layer is locked	Слой заблокирован
+Layer is hidden	Слой скрыт
+Group is empty	Группа пуста
+Mesh is hidden	Меш скрыт
+Mesh is locked	Меш заблокирован
+Group is hidden	Группа скрыта
+Group is selected	Группа выбрана
+Several layers are chosen	Выбрано несколько слоёв
+Alpha Lock is on	Блокировка альфы включена
+This works on one layer at a time: choose just one.	Это работает с одним слоём за раз: выберите один.
+Open Layers	Открыть слои
+Turn Off	Отключить
+Show	Показать
+its layer is hidden.	его слой скрыт.
+its group is hidden.	его группа скрыта.
+a layer in it is hidden.	один из слоёв в нём скрыт.
+another layer is shown alone.	другой слой показан отдельно.
+it is hidden.	он скрыт.
+Leave Without Saving	Выйти без сохранения
+Stay	Остаться
+Delete shared layer?	Удалить общий слой?
+Unsupported model features	Неподдерживаемые возможности модели
+Search	Поиск
+No results	Ничего не найдено
+Combine	Объединить
+Delete these brushes?	Удалить эти кисти?
+Create new brush	Создать кисть
+Recent	Недавние
+Pinned	Закреплённые
+Customize icon	Настроить иконку
+Delete this set and its brushes?	Удалить этот набор и его кисти?
+It can't be brought back.	Его нельзя восстановить.
+Back to libraries	К библиотекам
+Brush libraries	Библиотеки кистей
+Restore default library	Восстановить библиотеку по умолчанию
+Create new library	Создать библиотеку
+This library has no brushes yet	В этой библиотеке пока нет кистей
+Make a set with +, then brushes in it, or bring brushes in from your files.	Создайте набор через +, добавьте в него кисти или импортируйте кисти из файлов.
+Delete this library?	Удалить эту библиотеку?
+Its sets and brushes go with it.	Вместе с ней удалятся наборы и кисти.
+No filtering	Без фильтрации
+Classic filtering	Классическая фильтрация
+Improved filtering	Улучшенная фильтрация
+Stroke properties	Свойства штриха
+Spacing Jitter	Разброс интервала
+Jitter Lateral	Боковой разброс
+Jitter Linear	Линейный разброс
+Motion filtering	Фильтрация движения
+Expression	Выражение
+Pressure taper	Сужение по нажиму
+Tip animation	Анимация наконечника
+Touch taper	Сужение по касанию
+Taper properties	Свойства сужения
+Classic taper	Классическое сужение
+Input style	Стиль ввода
+Touch only	Только касание
+Azimuth	Азимут
+Azimuth and barrel roll	Азимут и поворот пера
+Relative to stroke	Относительно штриха
+Touch properties	Свойства касания
+Shape properties	Свойства формы
+Scatter	Разброс
+Count	Количество
+Count jitter	Разброс количества
+Randomized	Случайно
+Flip X	Отразить X
+Flip Y	Отразить Y
+Pressure Roundness	Округлость по нажиму
+Tilt roundness	Округлость по наклону
+Roundness Vertical Jitter	Разброс округлости по вертикали
+Roundness Horizontal Jitter	Разброс округлости по горизонтали
+Shape filtering	Фильтрация формы
+Grain behavior	Поведение зерна
+Moving	Движущееся
+Texturized	Текстурированное
+Movement	Движение
+Depth	Глубина
+Depth minimum	Минимальная глубина
+Depth jitter	Разброс глубины
+Offset jitter	Разброс смещения
+Grain filtering	Фильтрация зерна
+3D grain behaviour	Поведение 3D-зерна
+Grain follows camera	Зерно следует за камерой
+Rendering mode	Режим рендеринга
+Light Glaze	Лёгкая глазурь
+Uniformed Glaze	Равномерная глазурь
+Intense Glaze	Интенсивная глазурь
+Heavy Glaze	Плотная глазурь
+Uniform Blending	Равномерное смешивание
+Intense Blending	Интенсивное смешивание
+Blending	Смешивание
+Wet edges	Влажные края
+Burnt edges	Обожжённые края
+Burnt edges mode	Режим обожжённых краёв
+Luminance blending	Смешивание яркости
+Alpha Threshold	Порог альфы
+Threshold Amount	Величина порога
+Classic Normal Combine mode	Классический режим «Обычный»
+Wet mix	Влажное смешивание
+Dilution	Разбавление
+Charge	Насыщение
+Attack	Атака
+Pull	Притяжение
+Grade	Градиент
+Blur jitter	Разброс размытия
+Wetness jitter	Разброс влажности
+Color dynamics	Динамика цвета
+Stamp color jitter	Разброс цвета штампа
+Stroke color jitter	Разброс цвета штриха
+Color pressure	Цвет по нажиму
+Color tilt	Цвет по наклону
+Color barrel roll	Цвет по повороту пера
+Speed	Скорость
+Jitter	Разброс
+Gradation	Градация
+Size compression	Сжатие размера
+Barrel roll	Поворот пера
+Cursor outline	Контур курсора
+Hover	Наведение
+Estimated pressure	Расчётный нажим
+Hover fill	Заливка при наведении
+All	Все
+Brush properties	Свойства кисти
+Orient to screen	Ориентация по экрану
+Smudge Pull	Притяжение растушёвки
+Brush behavior	Поведение кисти
+Maximum size	Максимальный размер
+Minimum size	Минимальный размер
+Maximum opacity	Максимальная непрозрачность
+Minimum opacity	Минимальная непрозрачность
+3D Materials	3D-материалы
+Metallic Source	Источник металличности
+Roughness Source	Источник шероховатости
+Preview render	Предпросмотр рендера
+Preview properties	Свойства предпросмотра
+Use stamp preview	Использовать предпросмотр штампа
+Pressure Minimum	Минимальный нажим
+Pressure Scale	Масштаб нажима
+Tilt angle	Угол наклона
+About this brush	О кисти
+Normal	Обычный
+Uncombine these brushes?	Разъединить эти кисти?
+The pair becomes two brushes again, side by side in the set. It can't be undone.	Пара снова станет двумя кистями рядом в наборе. Это нельзя отменить.
+Primary	Основной
+Combine Mode	Режим объединения
+Secondary	Дополнительный
+Smooth	Гладкий
+Follow stroke	Следовать штриху
+Sharp	Острый
+Blunt	Тупой
+Stamp	Штамп
+Rolling	Качение
+Follow size	Следовать размеру
+Cropped	Обрезано
+Disabled	Отключено
+Non-Metallic	Неметаллический
+Glossy	Глянцевый
+Matte	Матовый
+Drawing Pad	Планшет для рисования
+Randomise	Случайно
+Link tip sizes	Связать размеры наконечников
+New reset point?	Новую точку сброса?
+Resetting the brush will bring it back to how it is now. It can't be undone.	Сброс вернёт кисть к текущему состоянию. Это нельзя отменить.
+Make	Создать
+Reset this brush?	Сбросить эту кисть?
+It goes back to its last reset point, or to how it came. It can't be undone.	Кисть вернётся к последней точке сброса или к исходному виду. Это нельзя отменить.
+Reset brush	Сбросить кисть
+Preview size	Размер предпросмотра
+3D preview	3D-предпросмотр
+Clear drawing pad	Очистить планшет
+Reset all brush settings	Сбросить все настройки кисти
+About this artwork	О работе
+Video settings	Настройки видео
+Statistics	Статистика
+Date created	Дата создания
+Date modified	Дата изменения
+Pixel width	Ширина в пикселях
+Pixel height	Высота в пикселях
+Physical width	Физическая ширина
+Physical height	Физическая высота
+Maximum layers	Максимум слоёв
+Layers used	Использовано слоёв
+Layers available	Доступно слоёв
+Assisted layers	Слои с помощником
+Clipping layers	Слои отсечения
+Layer masks	Маски слоёв
+Layer groups	Группы слоёв
+Current color profile	Текущий цветовой профиль
+Available color profiles	Доступные цветовые профили
+Video quality	Качество видео
+Video resolution	Разрешение видео
+Video file size	Размер видеофайла
+Video codec	Кодек видео
+Total strokes made	Всего штрихов
+Tracked time	Учётное время
+Total file size	Общий размер файла
+Change color profile?	Изменить цветовой профиль?
+Its colours keep their values and look as the new profile shows them, in the time-lapse recording too.	Цвета сохраняют значения, но отображаются согласно новому профилю — в том числе в записи таймлапса.
+Change	Изменить
+Don't change	Не менять
+Made by	Создано
+Author photo	Фото автора
+Add a photo	Добавить фото
+Clear the signature	Очистить подпись
+Gallery	Галерея
+Paint	Рисование
+Smudge	Растушёвка
+Erase	Ластик
+Collapsed	Свёрнуто
+Continue filling	Продолжить заливку
+Set as active	Сделать активной
+New palette	Новая палитра
+Create new palette	Создать палитру
+New from camera	Из камеры
+New from file	Из файла
+New from photos	Из фото
+Restore example palettes	Восстановить примеры палитр
+Hexadecimal	Шестнадцатеричный
+Color history	История цвета
+Active palette	Активная палитра
+Clear history	Очистить историю
+Disc	Диск
+Classic	Классический
+Harmony	Гармония
+Fit Canvas	Вписать холст
+Copy All	Копировать всё
+Cut & Paste	Вырезать и вставить
+Crop and Resize	Обрезка и изменение размера
+Aspect lock	Блокировка пропорций
+Resample canvas	Пересэмплировать холст
+Time-lapse settings	Настройки таймлапса
+Canvas properties	Свойства холста
+Custom Canvas	Свой холст
+Create	Создать
+Maximum Layers	Максимум слоёв
+Low quality	Низкое качество
+Good quality	Хорошее качество
+Studio quality	Качество студии
+Lossless	Без потерь
+Background hidden	Фон скрыт
+Next	Далее
+Picking color from reference	Взятие цвета из референса
+Picking color from canvas	Взятие цвета с холста
+Window	Окно
+Hide	Скрыть
+Pin to Top	Закрепить сверху
+Reset Position	Сбросить положение
+Adjustment	Коррекция
+Liquify	Плавка
+Rename Layout	Переименовать раскладку
+Layouts	Раскладки
+Show Hidden	Показывать скрытые
+Tool Belt	Пояс инструментов
+Tap + to start a new canvas	Нажмите +, чтобы создать холст
+Select	Выделить
+Photo	Фото
+This can't be undone.	Это нельзя отменить.
+Open Anyway	Всё равно открыть
+Image Format	Формат изображения
+More Options	Дополнительные параметры
+Picked	Выбрано
+Screen Size	Размер экрана
+Start Gallery Recovery	Начать восстановление галереи
+Reset to defaults	Сбросить настройки
+Reset gesture controls?	Сбросить жесты?
+Every gesture goes back to how the app starts out.	Все жесты вернутся к исходным настройкам.
+Delay	Задержка
+Drawing Guides	Направляющие для рисования
+Tap to create vanishing points	Нажмите, чтобы создать точки схода
+2D Grid	2D-сетка
+Isometric	Изометрия
+Symmetry	Симметрия
+Guide Options	Параметры направляющей
+Horizontal	Горизонтально
+Quadrant	Квадрант
+Radial	Радиальная
+Rotational Symmetry	Вращательная симметрия
+New layer	Новый слой
+Shared	Общий
+Locked layer selection	Блокировка выбора слоя
+Delete these layers?	Удалить эти слои?
+Undo brings them back.	Отмена вернёт их.
+Select All	Выделить всё
+Group	Группа
+Merge	Объединить
+group row	строка группы
+Clipped	Отсечённый
+Assisted Reference	Референс с помощником
+Assisted	С помощником
+Private	Приватный
+Channels	Каналы
+Color	Цвет
+Darken	Затемнение
+Shade	Тень
+Lighten	Осветление
+Subtract	Вычитание
+Divide	Деление
+Studio	Студия
+Coast	Побережье
+Auditorium	Аудитория
+City	Город
+Nightlife	Ночная жизнь
+Portside	Порт
+Industrial	Индустриальный
+Sunrise	Рассвет
+Beach	Пляж
+Mountain	Гора
+Daytime	День
+Lighting Studio	Студия освещения
+Add Light	Добавить свет
+Light Settings	Настройки света
+Intensity	Интенсивность
+Show Environment	Показать окружение
+Min	Мин.
+Exposure	Экспозиция
+QuickMenu	Быстрое меню
+Set Action	Назначить действие
+Import Image	Импорт изображения
+Another reference window	Ещё одно окно референса
+Invert	Инвертировать
+Save & Load	Сохранить и загрузить
+Color Fill	Заливка цветом
+X-Ray	Рентген
+Selections	Выделения
+Save new selection	Сохранить выделение
+Shape Editor	Редактор формы
+Grain Editor	Редактор зерна
+Metallic Editor	Редактор металличности
+Roughness Editor	Редактор шероховатости
+Auto repeat	Автоповтор
+Image source options	Параметры источника изображения
+Import a photo	Импортировать фото
+Import a file	Импортировать файл
+Grain scale	Масштаб зерна
+Rotate	Повернуть
+Border overlap	Перекрытие границы
+Maximal	Максимальный
+Mask hardness	Жёсткость маски
+Soft	Мягкий
+Hard	Жёсткий
+Mirror overlap	Зеркальное перекрытие
+Pyramid blending	Пирамидальное смешивание
+Search Library	Поиск в библиотеке
+Rasterize this text layer?	Растеризовать этот текстовый слой?
+Its text can't be edited afterwards; you can paint on it.	После этого текст нельзя редактировать, но по слою можно рисовать.
+Rasterize	Растеризовать
+Edit style	Редактировать стиль
+Keyboard	Клавиатура
+Typeface	Начертание
+Font	Шрифт
+Style	Стиль
+Kerning	Кернинг
+Tracking	Трекинг
+Leading	Интерлиньяж
+Baseline	Базовая линия
+Attributes	Атрибуты
+Underline	Подчёркивание
+Outline	Контур
+Add a picture	Добавить изображение
+Textures	Текстуры
+Delete this picture?	Удалить это изображение?
+It goes from the plugin's textures.	Оно содержится в текстурах плагина.
+The time-lapse can't be read on this device	Таймлапс нельзя прочитать на этом устройстве
+Nothing recorded yet	Пока ничего не записано
+Angle	Угол
+Link	Связать
+Freeform	Свободная форма
+Uniform	Равномерное
+Distort	Искажение
+Warp	Деформация
+Advanced Mesh	Расширенная сетка
+Fit to Canvas	Вписать в холст
+Nearest	Ближайший
+Nearest Neighbor	Ближайший сосед
+Bilinear	Билинейная
+Bicubic	Бикубическая
+Interpolation	Интерполяция
+Magnetics	Магнитное притяжение
+Distance	Расстояние
+Velocity	Скорость

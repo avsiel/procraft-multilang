@@ -1,0 +1,22 @@
+This canvas holds at most {0} layers.	Этот холст вмещает не более {0} слоёв.
+This model can't be opened: {0}.	Не удалось открыть модель: {0}.
+This PDF has more pages than a canvas its size can hold as layers ({0}).	В этом PDF больше страниц, чем может вместить холст такого размера в виде слоёв ({0}).
+This file has more layers than a canvas its size can hold ({0}).	В этом файле больше слоёв, чем может вместить холст такого размера ({0}).
+{0} frames of the time-lapse can't be read on this device: the one before each shows in its place.	{0} кадров таймлапса нельзя прочитать на этом устройстве: вместо каждого показывается предыдущий.
+Made by {0}	Создано: {0}
+Last reset point: {0}	Последняя точка сброса: {0}
+Its {0} artworks go with it. This can't be undone.	Её {0} работ也会被 удалены. Это нельзя отменить.
+{0} artworks	{0} работ
+{0} Reference	{0}: референс
+Selection {0}	Выделение {0}
+Selection Threshold {0}	Порог выделения {0}
+Threshold {0}	Порог {0}
+Frame {0}	Кадр {0}
+{0} saved to Gallery	{0} сохранено в галерею
+Saved {0} of {1} to Gallery	Сохранено {0} из {1} в галерею
+group {0}	группа {0}
+set {0}	набор {0}
+layer {0}	слой {0}
+{0}, folded	{0}, свёрнуто
+Version {0}	Версия {0}
+Version {0} Build {1}	Версия {0} Сборка {1}

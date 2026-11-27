@@ -171,6 +171,15 @@ android {
             signingConfig = if (unsignedRelease) null else signingConfigs.findByName("release") ?: signingConfigs.getByName("debug")
             vcsInfo { include = false }
         }
+        // A separate, side-by-side build for people who want the Russian interface without
+        // replacing their signed official ProCraft. Its own package and launcher name keep the
+        // two apps apart; it is signed with the debug key because the release key is private.
+        create("ru") {
+            initWith(getByName("release"))
+            applicationIdSuffix = ".ru"
+            versionNameSuffix = "-ru"
+            signingConfig = signingConfigs.getByName("debug")
+        }
     }
     dependenciesInfo {
         includeInApk = false
@@ -187,6 +196,10 @@ android {
 
 androidComponents {
     onVariants { variant ->
+        // One past the official code, so installing over an earlier RU build is an update.
+        if (variant.name == "ru") {
+            variant.outputs.forEach { it.versionCode.set(appVersionCode + 1) }
+        }
         val name = variant.name.replaceFirstChar { it.uppercase() }
         val cargoBuild = tasks.register<CargoNdkBuild>("cargoBuild$name") {
             group = "rust"

@@ -14,17 +14,18 @@ import io.github.artcraftandroid.procraft.core.gesturePurposeHeading
 import io.github.artcraftandroid.procraft.core.gesturePurposeTitle
 import io.github.artcraftandroid.procraft.core.gesturePurposes
 import io.github.artcraftandroid.procraft.core.gestureTriggerLabel
+import io.github.artcraftandroid.procraft.i18n.tr
 import io.github.artcraftandroid.procraft.core.GestureSettings as CoreGestures
 
 // Gesture controls: the pages, their switches, what starts on, the delays and the rule that a way
 // of touching does one thing are the core's (gestures.rs); this keeps them in the app's settings.
 
 /** A page's title (its row in the list) and heading. */
-val GesturePurpose.title: String get() = gesturePurposeTitle(this)
-val GesturePurpose.heading: String get() = gesturePurposeHeading(this)
+val GesturePurpose.title: String get() = tr(gesturePurposeTitle(this))
+val GesturePurpose.heading: String get() = tr(gesturePurposeHeading(this))
 
 /** A way of touching's name on its switch. */
-val Trigger.label: String get() = gestureTriggerLabel(this)
+val Trigger.label: String get() = tr(gestureTriggerLabel(this))
 
 /** Every page's switches, in order. */
 val GestureOptions: Map<GesturePurpose, List<GestureOption>> by lazy { gesturePurposes().associateWith { gestureOptions(it) } }

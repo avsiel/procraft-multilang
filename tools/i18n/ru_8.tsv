@@ -1,0 +1,206 @@
+It can read your artwork: its size, its layers and their pixels.	Может читать вашу работу: её размер, слои и пиксели.
+It can show a short message.	Может показывать короткое сообщение.
+It can show a panel of its own when you tap one of its actions.	Может открывать собственную панель при нажатии на её действие.
+It can read and change the settings of brushes it draws, in a studio of its own.	Может читать и менять настройки кистей в собственной студии.
+It can turn the canvas on the screen when you tap one of its actions.	Может включать холст на экране при нажатии на её действие.
+This isn't a ProCraft plugin.	Это не плагин ProCraft.
+This plugin is too big to import.	Плагин слишком большой для импорта.
+This plugin file isn't safe to open.	Файл плагина небезопасен для открытия.
+This plugin's files don't match its list.	Файлы плагина не соответствуют его списку.
+This plugin file is damaged.	Файл плагина повреждён.
+This plugin describes itself wrongly.	Плагин описан неверно.
+This plugin asks for permissions ProCraft doesn't give.	Плагин запрашивает разрешения, которых ProCraft не даёт.
+This plugin's code can't run in ProCraft.	Код плагина не может работать в ProCraft.
+This filter's code can't run in ProCraft.	Код фильтра не может работать в ProCraft.
+This plugin needs a newer ProCraft.	Плагину нужна более новая версия ProCraft.
+This plugin isn't for ProCraft.	Этот плагин не для ProCraft.
+A newer version of this plugin is already imported.	Более новая версия этого плагина уже импортирована.
+Another plugin already holds a setting this one needs.	Другой плагин уже использует настройку, которая нужна этому.
+A plugin already here takes this one's place.	Уже установленный плагин занимает место этого.
+This plugin couldn't be saved.	Не удалось сохранить плагин.
+This plugin's brushes can't be read.	Не удалось прочитать кисти плагина.
+Switched off: it took too long.	Отключён: работал слишком долго.
+Switched off: it can't run on this device.	Отключён: не может работать на этом устройстве.
+This filter takes too long on a canvas this big.	Этот фильтр работает слишком долго на холсте такого размера.
+The canvas isn't ready for a filter yet.	Холст ещё не готов к фильтру.
+GPU validation errors	Ошибки проверки GPU
+A filter stopped	Фильтр остановлен
+Dot size	Размер точки
+Round dots	Круглые точки
+Lines	Линии
+Works on the current layer.	Работает на текущем слое.
+Now	Сейчас
+This plugin can change where your strokes land.	Плагин может менять положение мазков.
+This plugin can make the eyedropper read the current layer alone.	Плагин может заставить пипетку брать цвет только с текущего слоя.
+This plugin can make the interface bigger or smaller.	Плагин может менять размер интерфейса.
+This plugin can put what you paste into the current mask.	Плагин может вставлять содержимое в текущую маску.
+This plugin can take parts out of a ColorDrop fill.	Плагин может убирать части из заливки ColorDrop.
+This plugin can make ColorDrop fill by every layer you see.	Плагин может заливать ColorDrop по всем видимым слоям.
+This plugin can change how many parts radial symmetry makes.	Плагин может менять число секторов радиальной симметрии.
+This plugin can hide the notice undo and redo show.	Плагин может скрывать уведомления отмены и повтора.
+This plugin can change the interface's colours.	Плагин может менять цвета интерфейса.
+This plugin can keep panels open while you paint.	Плагин может оставлять панели открытыми во время рисования.
+This plugin can change the opacity of all the layers you've picked at once.	Плагин может менять непрозрачность всех выбранных слоёв сразу.
+This plugin can set a brush's settings at random in the brush studio.	Плагин может случайно менять настройки кисти в студии.
+This plugin can change how the colour panel's Classic picker looks.	Плагин может менять вид классического выборщика на панели цвета.
+This plugin can make QuickShape snap strokes to curves.	Плагин может привязывать мазки к кривым в QuickShape.
+This plugin can play a sound as you draw.	Плагин может воспроизводить звук во время рисования.
+This plugin can draw frames between your animation's frames.	Плагин может рисовать кадры между кадрами анимации.
+This plugin can draw the colour panel's Classic picker its own way.	Плагин может рисовать классический выборщик цвета по-своему.
+This plugin can act on your artwork each time you finish a stroke.	Плагин может обрабатывать работу после каждого мазка.
+This plugin can act on your artwork each time you add a layer.	Плагин может обрабатывать работу при добавлении слоя.
+This plugin can change what your keyboard's keys do.	Плагин может менять действия клавиш клавиатуры.
+This plugin can keep the interface clear of the status bar and the camera.	Плагин может убирать интерфейс из-под строки состояния и камеры.
+This plugin can add kinds of layer whose strokes it keeps, and draw them again.	Плагин может добавлять типы слоёв, запоминающие мазки, и рисовать их заново.
+This plugin can read brush files and draw their brushes its own way.	Плагин может читать файлы кистей и рисовать их по-своему.
+This plugin can make parts of the interface bigger or smaller.	Плагин может менять размер частей интерфейса.
+This plugin can show the floating colour window with its picker alone.	Плагин может показывать плавающее окно цвета только с выборщиком.
+This plugin can hide the notices shown when something is done.	Плагин может скрывать уведомления о завершении действий.
+This plugin can let panels float in windows of their own.	Плагин может делать панели плавающими в отдельных окнах.
+This plugin can keep two-finger gestures from turning the canvas.	Плагин может отключать поворот холста жестами двух пальцев.
+This plugin can change how the canvas looks on the screen, never the artwork.	Плагин может менять вид холста на экране, не затрагивая работу.
+This plugin can let more than one Reference window be open.	Плагин может открывать несколько окон референсов.
+This plugin can change how hard your strokes press, a finger's too.	Плагин может менять силу нажатия мазков, в том числе пальцем.
+This plugin can draw the brush library's sample strokes in another colour.	Плагин может рисовать образцы мазков библиотеки другим цветом.
+This plugin can show a colour on the rows of layers it has marked.	Плагин может показывать цвет на отмеченных строках слоёв.
+This plugin can show a picture you pick round the canvas.	Плагин может показывать выбранную вами картинку вокруг холста.
+This plugin can change how the side bar's sliders look.	Плагин может менять вид ползунков боковой панели.
+This plugin can make your strokes fill what they go round.	Плагин может заливать область, которую обводит мазок.
+This plugin can change how the colour panel's sliders and swatch work.	Плагин может менять работу ползунков и образца на панели цвета.
+This plugin can dim the layers but the one you're on, on the screen alone.	Плагин может затемнять все слои, кроме текущего, только на экране.
+This plugin can snap, fold and dock the floating panels.	Плагин может привязывать, сворачивать и стыковать плавающие панели.
+This plugin can keep a copy of each artwork you save in a folder you pick.	Плагин может сохранять копию каждой работы в выбранную папку.
+This plugin can put the time-lapse videos you export in a folder you pick.	Плагин может сохранять экспортированные таймлапсы в выбранную папку.
+This plugin can bring artworks from a folder you pick into your gallery.	Плагин может добавлять работы из выбранной папки в галерею.
+Switched off: it crashed.	Отключён: он аварийно завершился.
+Switched off: it asked for too much memory.	Отключён: запросил слишком много памяти.
+Switched off: it gave an answer that makes no sense.	Отключён: вернул непонятный ответ.
+Can't run: its files don't hold up.	Не запускается: его файлы не прошли проверку.
+Stopped: what it was doing was cancelled.	Остановлен: его действие было отменено.
+MemAvailable:	Доступная память:
+Eyedropper picks from layer	Пипетка берёт цвет со слоя
+Interface size	Размер интерфейса
+Paste into masks	Вставка в маски
+ColorDrop gap closing	Закрытие промежутков ColorDrop
+Switched off: it stopped the graphics driver.	Отключён: он остановил графический драйвер.
+This filter's files don't hold up.	Файлы фильтра не прошли проверку.
+The plugins' order couldn't be saved.	Не удалось сохранить порядок плагинов.
+No code answers to it.	На него нет ответа от кода.
+By brush	По кисти
+Eraser	Ластик
+Version 1.0.0	Версия 1.0.0
+Someone (not checked)	Кто-то (не проверено)
+Eyedropper picks from layer now comes as a plugin.	«Пипетка берёт цвет со слоя» теперь является плагином.
+Paper texture	Текстура бумаги
+Extract lines	Выделение линий
+Posterise	Постеризация
+Colour triangle	Цветовой треугольник
+Colour labels	Цветовые метки
+ColorDrop tools	Инструменты ColorDrop
+ColorDrop fills by all layers	Заливка ColorDrop по всем слоям
+Interface	Интерфейс
+Slider look	Вид ползунков
+Canvas surround	Окружение холста
+Coloured brush previews	Цветные образцы кистей
+Interface colour	Цвет интерфейса
+Hide undo notices	Скрывать уведомления отмены
+Hide all action notices	Скрывать все уведомления
+Size parts separately	Раздельный размер элементов
+UI stays below status bar	Интерфейс под строкой состояния
+Floating panels	Плавающие панели
+Popovers and menus	Всплывающие окна и меню
+Side bar	Боковая панель
+Top bar	Верхняя панель
+Opacity of picked layers	Непрозрачность выбранных слоёв
+Effects	Эффекты
+Paper	Бумага
+Softness	Мягкость
+Filter layers are Infinite Plugins' now	Слои фильтров теперь являются бесконечными плагинами
+Movable panels	Перемещаемые панели
+All panels float	Все панели плавают
+Panels stay open	Панели остаются открытыми
+Collapse to edge	Сворачивать к краю
+Layers panel can float	Панель слоёв может плавать
+Brush library can float	Библиотека кистей может плавать
+Snap to edges and panels	Привязка к краям и панелям
+Snap distance	Расстояние привязки
+Panels fold to a tab	Панели сворачиваются во вкладку
+Docked panels make room	Пристыкованные панели освобождают место
+Lasso fill	Заливка лассо
+Trace view	Просмотр трассировки
+Colour extras	Дополнения цвета
+Layer view	Вид слоёв
+Trace dims the others	Трассировка затемняет остальное
+Layer fills	Заливки слоёв
+Grid layer	Слой сетки
+Line width	Толщина линии
+Direction	Направление
+Spin	Вращение
+Filter Settings	Настройки фильтра
+Hue ring	Кольцо оттенков
+Reset rotation	Сбросить поворот
+Colour label	Цветовая метка
+No label	Без метки
+Recent colours	Недавние цвета
+My Solid	Моя заливка
+Studio pen	Перо студии
+Inking	Обводка
+Fill	Заливка
+Fill shown	Показать заливку
+Volume	Громкость
+Pencil recording	Запись карандаша
+Pen recording	Запись пера
+Scratch	Набросок
+Your own paper	Своя бумага
+Your own paper 3	Своя бумага 3
+A picture	Изображение
+A sound	Звук
+A switch	Переключатель
+Add a grid layer	Добавить слой сетки
+Shown	Показано
+Keeps.	Сохраняет.
+Press	Нажатие
+Presses.	Нажимает.
+Lighter	Светлее
+Softer	Мягче
+Level	Уровень
+Deeper	Глубже
+A slider.	Ползунок.
+Offset	Смещение
+Moves samples.	Перемещает образцы.
+Kind	Тип
+One	Один
+Two	Два
+Three	Три
+Only	Только
+Own sound	Свой звук
+Solid Fill	Сплошная заливка
+Screentone Fill	Заливка скринтоном
+Debris Fill	Заливка обломками
+Grunge Fill	Заливка гранжа
+Scratch Fill	Заливка царапинами
+Fills	Заливки
+Texture	Текстура
+Keep	Оставить
+Changes a layer.	Меняет слой.
+Cut-off	Обрезка
+Keep the colour	Сохранить цвет
+A plugin	Плагин
+A filter	Фильтр
+Changes the app.	Меняет приложение.
+Someone	Кто-то
+Off	Выкл.
+Half	Половина
+Upper	Верхний
+Fine	Тонкий
+Finer	Тоньше
+Step	Шаг
+Not a key	Не ключ
+Erase stroke	Стереть мазок
+Smudge stroke	Размазать мазок
+Paint stroke	Покрасить мазок
+Redraw layer	Перерисовать слой
+Delete strokes	Удалить мазки
+Move strokes	Переместить мазки
+Restyle strokes	Изменить вид мазков
+Smooth strokes	Сгладить мазки

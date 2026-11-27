@@ -1,0 +1,138 @@
+No Action	Нет действия
+Actual size	Реальный размер
+Add Text	Добавить текст
+Alpha Lock	Блокировка альфы
+Clear layer	Очистить слой
+Clipboard	Буфер обмена
+Clone	Клонирование
+Delete layer	Удалить слой
+Drawing Assist	Помощник рисования
+Duplicate layer	Дублировать слой
+Eyedropper	Пипетка
+Fill layer	Залить слой
+Fit canvas	Вписать холст
+Flip horizontally	Отразить по горизонтали
+Flip vertically	Отразить по вертикали
+Full screen	Полный экран
+Isometric Guide visibility	Видимость изометрической направляющей
+Layer Select	Выбор слоя
+Layer opacity	Непрозрачность слоя
+Layer visibility	Видимость слоя
+Merge down	Объединить с нижним слоем
+Next frame	Следующий кадр
+Onion skin	Покадровая отрисовка
+Open Adjustments	Открыть коррекцию
+Open Color panel	Открыть панель цвета
+Open Layers panel	Открыть панель слоёв
+Perspective Guide visibility	Видимость перспективной направляющей
+Previous brush	Предыдущая кисть
+Previous color	Предыдущий цвет
+Previous frame	Предыдущий кадр
+QuickShape	Быстрая фигура
+QuickShape stroke	Обводка быстрой фигуры
+Recolor	Перекраска
+Select brush	Выбрать кисть
+Select layer contents	Выделить содержимое слоя
+Selection tool	Инструмент выделения
+Single touch move	Перемещение одним касанием
+Single touch zoom	Масштабирование одним касанием
+Solo visibility	Изолированная видимость
+Symmetry Guide visibility	Видимость направляющей симметрии
+Transform tool	Инструмент трансформации
+Bloom	Свечение
+Chromatic Aberration	Хроматическая аберрация
+Curves	Кривые
+Gaussian Blur	Гауссово размытие
+Glitch	Глитч
+Halftone	Полутоновое
+Hue, Saturation, Brightness	Оттенок, насыщенность, яркость
+Motion Blur	Размытие в движении
+Noise	Шум
+Perspective Blur	Перспективное размытие
+Sharpen	Резкость
+Customize smudge	Настройка размазывания
+Customize erase	Настройка ластика
+Customize assisted drawing	Настройка помощника рисования
+Customize eyedropper	Настройка пипетки
+Customize QuickShape	Настройка быстрой фигуры
+Customize QuickMenu	Настройка быстрого меню
+Full Screen	Полный экран
+Customize full screen	Настройка полного экрана
+Clear Layer	Очистить слой
+Customize clear layer	Настройка очистки слоя
+Customize copy & paste	Настройка копирования и вставки
+Customize layer select	Настройка выбора слоя
+Customize hover	Настройка наведения
+General	Общие
+Tap □	Касание □
+Touch	Касание
+Pen	Перо
+□ + Touch	□ + касание
+□ + Pen	□ + перо
+Three-finger swipe	Свайп тремя пальцами
+Four-finger tap	Касание четырьмя пальцами
+Touch and hold	Касание с удержанием
+Scrub	Протаскивание
+Copy the layer	Копировать слой
+Cut the layer	Вырезать слой
+Copy the canvas	Копировать холст
+Duplicate the layer	Дублировать слой
+Clear the layer	Очистить слой
+Deselect	Снять выделение
+Tools	Инструменты
+Eyedropper: the next touch picks a colour	Пипетка: следующее касание берёт цвет
+The modify button □, as long as it is held	Кнопка модификатора □, пока удерживается
+Perspective guide on or off	Включить или выключить перспективную направляющую
+Swap the colours	Поменять цвета местами
+Transforming: move it a pixel	Трансформация: сдвинуть на пиксель
+Transforming: move it left	Трансформация: сдвинуть влево
+Transforming: move it right	Трансформация: сдвинуть вправо
+Transforming: move it up	Трансформация: сдвинуть вверх
+Transforming: move it down	Трансформация: сдвинуть вниз
+Panels	Панели
+Colours	Цвета
+Hide or show the interface	Скрыть или показать интерфейс
+Brush size	Размер кисти
+Smaller or bigger by 1%	Уменьшить или увеличить на 1%
+Smaller by 1%	Уменьшить на 1%
+Bigger by 1%	Увеличить на 1%
+By 5%	На 5%
+Smaller by 5%	Уменьшить на 5%
+Bigger by 5%	Увеличить на 5%
+By 10%	На 10%
+Smaller by 10%	Уменьшить на 10%
+Bigger by 10%	Увеличить на 10%
+View	Вид
+Grey view, to check values	Серый режим для проверки значений
+Zoom in or out	Приблизить или отдалить
+Zoom in	Приблизить
+Zoom out	Отдалить
+Fit the canvas	Вписать холст
+Turn the canvas 15° (with Shift, back)	Повернуть холст на 15° (с Shift — назад)
+R and drag	R + перетаскивание
+Turn the canvas (with Shift, in 15° steps)	Поворот холста (с Shift — шагами по 15°)
+Close what is open, or set the canvas upright	Закрыть открытое или выровнять холст
+Full screen, or back to a window	Полный экран или обратно в окно
+Turn the canvas a step	Повернуть холст на шаг
+Turn it back a step	Повернуть назад на шаг
+Pan	Панорамирование
+Pan left	Панорамировать влево
+Pan right	Панорамировать вправо
+Pan up	Панорамировать вверх
+Pan down	Панорамировать вниз
+Files	Файлы
+Open or import	Открыть или импортировать
+Save as	Сохранить как
+Brush extras	Дополнения для кистей
+Colour tools	Инструменты цвета
+Edit layout	Редактирование компоновки
+Infinite Plugins	Бесконечные плагины
+Interface look	Внешний вид интерфейса
+Krita brushes	Кисти Krita
+Layer tools	Инструменты слоёв
+Pop-up palette	Всплывающая палитра
+Radial symmetry segments	Сегменты радиальной симметрии
+Storage folder	Папка хранения
+Tweening	Промежуточная анимация
+Vector layers	Векторные слои
+View tools	Инструменты просмотра

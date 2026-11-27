@@ -1,5 +1,7 @@
 package io.github.artcraftandroid.procraft.ui
 
+import io.github.artcraftandroid.procraft.i18n.tr
+
 import android.content.Context
 import android.content.Intent
 import androidx.activity.compose.BackHandler
@@ -119,21 +121,21 @@ private val CurveGrid get() = if (Pc.light) Color(0xFFCACACA) else Color(0xFF353
 private val CurveLine get() = if (Pc.light) Color.Black else Color.White
 
 /** A fraction shown as the panel's sliders show it: "None" at nothing, else a percentage. */
-private fun percent(v: Float) = if (v <= 0f) "None" else "%.1f%%".format(v * 100f)
+private fun percent(v: Float) = if (v <= 0f) tr("None") else "%.1f%%".format(v * 100f)
 
 private class Tab(val label: String, val icon: ImageVector)
 
-private val Tabs = listOf(
+private fun tabs() = listOf(
     Tab("Add", PcIcons.TabAdd),
-    Tab("Canvas", PcIcons.TabCanvas),
-    Tab("Share", PcIcons.TabShare),
+    Tab(tr("Canvas"), PcIcons.TabCanvas),
+    Tab(tr("Share"), PcIcons.TabShare),
     Tab("Video", PcIcons.TabVideo),
-    Tab("Prefs", PcIcons.TabPrefs),
-    Tab("Help", PcIcons.TabHelp),
+    Tab(tr("Prefs"), PcIcons.TabPrefs),
+    Tab(tr("Help"), PcIcons.TabHelp),
 )
 
 /** On a model, its own tab takes Video's place. */
-private val ModelTabs = Tabs.map { if (it.label == "Video") Tab("3D", PcIcons.Tab3D) else it }
+private fun modelTabs() = tabs().map { if (it.label == "Video") Tab("3D", PcIcons.Tab3D) else it }
 
 /** The actions panel: six tabs of grouped rows (adding, the canvas, sharing, video, preferences, help). */
 @Composable
@@ -145,7 +147,7 @@ fun ActionsPanel(vm: CanvasViewModel, arrowX: Dp, modifier: Modifier = Modifier)
     fun shareVideo(seconds: Int?) {
         exportingVideo = false
         if (vm.timeLapseFrames() == 0) {
-            dialog = "Time-lapse" to "There is no time-lapse to export yet."
+            dialog = tr("Time-lapse") to tr("There is no time-lapse to export yet.")
             return
         }
         // one at a time: the one under way shares when it's made
@@ -225,51 +227,51 @@ fun ActionsPanel(vm: CanvasViewModel, arrowX: Dp, modifier: Modifier = Modifier)
     }
     fun camera(private: Boolean) {
         privately = private
-        runCatching { takePhoto.launch(photo) }.onFailure { dialog = "Take a photo" to "No camera app is available." }
+        runCatching { takePhoto.launch(photo) }.onFailure { dialog = tr("Take a photo") to tr("No camera app is available.") }
     }
     val model = vm.modelOpen
-    val tabs = if (model) ModelTabs else Tabs
+    val panelTabs = if (model) modelTabs() else tabs()
     val groups: List<List<ActionRow>> = if (model && shownTab <= 3) modelGroups(vm, shownTab, { k, q -> share(k, q) }, pickFile = { pickFile.launch(arrayOf("image/*")) },
         pickPhoto = { pickPhoto.launch(androidx.activity.result.PickVisualMediaRequest(androidx.activity.result.contract.ActivityResultContracts.PickVisualMedia.ImageOnly)) },
-        takePhoto = { runCatching { takePhoto.launch(photo) }.onFailure { dialog = "Take a photo" to "No camera app is available." } },
+        takePhoto = { runCatching { takePhoto.launch(photo) }.onFailure { dialog = tr("Take a photo") to tr("No camera app is available.") } },
     ) else when (shownTab) {
         0 -> listOf(
             // swiped to the left, the first three and Paste put what they bring on a private layer
             listOf(
-                Act("Insert a file", private = "Insert a private file", onPrivate = { file(true) }) { file(false) },
-                Act("Insert a photo", private = "Insert a private photo", onPrivate = { photoFrom(true) }) { photoFrom(false) },
-                Act("Take a photo", private = "Take a private photo", onPrivate = { camera(true) }) { camera(false) },
-                Act("Add text") { vm.addText() },
+                Act(tr("Insert a file"), private = tr("Insert a private file"), onPrivate = { file(true) }) { file(false) },
+                Act(tr("Insert a photo"), private = tr("Insert a private photo"), onPrivate = { photoFrom(true) }) { photoFrom(false) },
+                Act(tr("Take a photo"), private = tr("Take a private photo"), onPrivate = { camera(true) }) { camera(false) },
+                Act(tr("Add text")) { vm.addText() },
             ),
             // Paste is grey until something has been cut or copied
             listOf(
-                Act("Cut") { vm.cutLayer() },
-                Act("Copy") { vm.copyLayer() },
-                Act("Copy canvas") { vm.copyCanvas() },
+                Act(tr("Cut")) { vm.cutLayer() },
+                Act(tr("Copy")) { vm.copyLayer() },
+                Act(tr("Copy canvas")) { vm.copyCanvas() },
                 Act(
-                    "Paste",
-                    private = "Paste Private",
+                    tr("Paste"),
+                    private = tr("Paste Private"),
                     onPrivate = if (vm.canPaste) ({ vm.paste(private = true) }) else null,
                     onClick = if (vm.canPaste) ({ vm.paste() }) else null,
                 ),
             ),
         )
         1 -> listOf(
-            listOf(Act("Crop & Resize") { vm.beginCrop() }),
+            listOf(Act(tr("Crop & Resize")) { vm.beginCrop() }),
             listOf(
-                Toggle("Animation Assist", vm.animation?.pages == false) { vm.changeAnimationAssist(it) },
-                Toggle("Page Assist", vm.animation?.pages == true) { vm.changePageAssist(it) },
-                Toggle("Drawing Guide", vm.guide?.on == true) { vm.setGuideOn(it) },
+                Toggle(tr("Animation Assist"), vm.animation?.pages == false) { vm.changeAnimationAssist(it) },
+                Toggle(tr("Page Assist"), vm.animation?.pages == true) { vm.changePageAssist(it) },
+                Toggle(tr("Drawing Guide"), vm.guide?.on == true) { vm.setGuideOn(it) },
                 // only with the guide on
-                Act("Edit Drawing Guide", onClick = if (vm.guide?.on == true) ({ vm.openGuideEditor() }) else null),
+                Act(tr("Edit Drawing Guide"), onClick = if (vm.guide?.on == true) ({ vm.openGuideEditor() }) else null),
             ),
-            listOf(Toggle("Reference", vm.referenceOn) { vm.changeReferenceOn(it) }),
-            listOf(Act("Flip horizontal") { vm.flipCanvas(horizontal = true) }, Act("Flip vertical") { vm.flipCanvas(horizontal = false) }),
-            listOf(Act("Canvas information") { vm.canvasInfoOpen = true }),
+            listOf(Toggle(tr("Reference"), vm.referenceOn) { vm.changeReferenceOn(it) }),
+            listOf(Act(tr("Flip horizontal")) { vm.flipCanvas(horizontal = true) }, Act(tr("Flip vertical")) { vm.flipCanvas(horizontal = false) }),
+            listOf(Act(tr("Canvas information")) { vm.canvasInfoOpen = true }),
         )
         2 -> listOf(
             listOfNotNull(
-                Heading("Share Image"),
+                Heading(tr("Share Image")),
                 // ours first, then the same package named for the other app
                 Act(CanvasViewModel.OWN_LABEL) { sharePackage(CanvasViewModel.OWN_EXTENSION) },
                 Act(CanvasViewModel.PACKAGE_LABEL) { sharePackage(CanvasViewModel.PACKAGE_EXTENSION) },
@@ -284,74 +286,79 @@ fun ActionsPanel(vm: CanvasViewModel, arrowX: Dp, modifier: Modifier = Modifier)
                 *vm.session?.pluginExports().orEmpty().map { e -> Act(e.label) { share(e) } }.toTypedArray(),
             ),
             listOf(
-                Heading("Share Layers"),
+                Heading(tr("Share Layers")),
                 Act("PDF") { pdfAsking = CanvasViewModel.Export.LAYERS_PDF },
-                Act("PNG Files") { share(CanvasViewModel.Export.LAYER_PNGS) },
-                Act("Animated GIF") { vm.animatedExport = CanvasViewModel.Animated.GIF },
-                Act("Animated PNG") { vm.animatedExport = CanvasViewModel.Animated.PNG },
-                Act("Animated MP4") { vm.animatedExport = CanvasViewModel.Animated.MP4 },
-                Act("Animated HEVC") { vm.animatedExport = CanvasViewModel.Animated.HEVC },
+                Act(tr("PNG Files")) { share(CanvasViewModel.Export.LAYER_PNGS) },
+                Act(tr("Animated GIF")) { vm.animatedExport = CanvasViewModel.Animated.GIF },
+                Act(tr("Animated PNG")) { vm.animatedExport = CanvasViewModel.Animated.PNG },
+                Act(tr("Animated MP4")) { vm.animatedExport = CanvasViewModel.Animated.MP4 },
+                Act(tr("Animated HEVC")) { vm.animatedExport = CanvasViewModel.Animated.HEVC },
             ),
         )
         3 -> listOf(
             listOf(
                 // Replay and Export wait for something recorded
                 Act(
-                    "Time-lapse Replay",
+                    tr("Time-lapse Replay"),
                     onClick = {
                         // the panel fades away as the replay takes the screen
                         vm.fadePanels()
                         vm.timeLapseReplaying = true
                     }.takeIf { vm.timeLapseRecorded },
                 ),
-                Toggle("Time-lapse Recording", vm.timeLapseRecording) { vm.changeTimeLapseRecording(it) },
+                Toggle(tr("Time-lapse Recording"), vm.timeLapseRecording) { vm.changeTimeLapseRecording(it) },
             ),
-            listOf(Act("Export time-lapse video", onClick = { exportingVideo = true }.takeIf { vm.timeLapseRecorded })),
+            listOf(Act(tr("Export time-lapse video"), onClick = { exportingVideo = true }.takeIf { vm.timeLapseRecorded })),
         )
         4 -> listOf(
             listOf(
-                Toggle("Light interface", vm.lightInterface) { vm.changeLightInterface(it) },
-                Toggle("Right-hand interface", vm.rightHanded) { vm.changeRightHanded(it) },
-                Act("Brush scaling", value = if (vm.brushOnScreen) "Screen" else "Canvas") { scalingMenu = true },
-                Toggle("Project canvas", vm.projectCanvas) { vm.changeProjectCanvas(it) },
-                Toggle("Brush cursor", vm.brushCursorOn) { vm.changeBrushCursor(it) },
-                Act("Advanced cursor settings") { page = ActionsPage.CURSOR },
+                Toggle(tr("Light interface"), vm.lightInterface) { vm.changeLightInterface(it) },
+                Toggle(tr("Right-hand interface"), vm.rightHanded) { vm.changeRightHanded(it) },
+                Act(tr("Brush scaling"), value = if (vm.brushOnScreen) tr("Screen") else tr("Canvas")) { scalingMenu = true },
+                Toggle(tr("Project canvas"), vm.projectCanvas) { vm.changeProjectCanvas(it) },
+                Toggle(tr("Brush cursor"), vm.brushCursorOn) { vm.changeBrushCursor(it) },
+                // Switching the interface language does not touch the system locale
+                Toggle(
+                    tr("Russian language"),
+                    io.github.artcraftandroid.procraft.i18n.Russian.enabled.value,
+                ) { io.github.artcraftandroid.procraft.i18n.Russian.setEnabled(context, it) },
+                Act(tr("Advanced cursor settings")) { page = ActionsPage.CURSOR },
             ),
             listOf(
-                Act("Pen buttons") { page = ActionsPage.PEN_BUTTONS },
-                Act("Pressure and Smoothing") { page = ActionsPage.PRESSURE },
-                Act("Gesture controls") { vm.gestureControlsOpen = true },
-                Act("Plugins") { page = ActionsPage.PLUGINS },
+                Act(tr("Pen buttons")) { page = ActionsPage.PEN_BUTTONS },
+                Act(tr("Pressure and Smoothing")) { page = ActionsPage.PRESSURE },
+                Act(tr("Gesture controls")) { vm.gestureControlsOpen = true },
+                Act(tr("Plugins")) { page = ActionsPage.PLUGINS },
             ),
             listOf(
                 Slide(
-                    "Rapid undo delay",
+                    tr("Rapid undo delay"),
                     "%.2fs".format(vm.rapidUndoDelay),
                     (vm.rapidUndoDelay - CanvasViewModel.RAPID_UNDO_MIN_S) / (CanvasViewModel.RAPID_UNDO_MAX_S - CanvasViewModel.RAPID_UNDO_MIN_S),
                 ) { vm.changeRapidUndoDelay(CanvasViewModel.RAPID_UNDO_MIN_S + it * (CanvasViewModel.RAPID_UNDO_MAX_S - CanvasViewModel.RAPID_UNDO_MIN_S)) },
-                Slide("Selection mask visibility", "%.1f%%".format(vm.selectionVisibility * 100f), vm.selectionVisibility, onChange = vm::changeSelectionVisibility),
+                Slide(tr("Selection mask visibility"), "%.1f%%".format(vm.selectionVisibility * 100f), vm.selectionVisibility, onChange = vm::changeSelectionVisibility),
             ),
-            listOf(Toggle("Size & Opacity sidebar", vm.showSideBar) { vm.showSideBar = it }),
+            listOf(Toggle(tr("Size & Opacity sidebar"), vm.showSideBar) { vm.showSideBar = it }),
         )
         else -> listOf(
             listOf(
-                Act("About ProCraft") { dialog = "ProCraft" to "Version ${versionName(context)}" },
-                Act("Licences") { dialog = "Licences" to licences(context) },
+                Act(tr("About ProCraft")) { dialog = "ProCraft" to "Version ${versionName(context)}" },
+                Act(tr("Licences")) { dialog = tr("Licences") to licences(context) },
             ),
             listOf(
-                Act("Keyboard shortcuts") {
+                Act(tr("Keyboard shortcuts")) {
                     // the system's list of them, which the app fills in (MainActivity)
                     var c = context
                     while (c is android.content.ContextWrapper && c !is android.app.Activity) c = c.baseContext
                     (c as? android.app.Activity)?.requestShowKeyboardShortcuts()
                 },
-                Act("Advanced settings") {
+                Act(tr("Advanced settings")) {
                     // the app's own settings page, apart from the canvas
                     runCatching { context.startActivity(Intent(context, io.github.artcraftandroid.procraft.SettingsActivity::class.java)) }
                 },
-                Act("Share log") {
+                Act(tr("Share log")) {
                     // made outside the panel, which may be closed meanwhile
-                    shareLog(context, vm.viewModelScope) { dialog = "Share log" to LOG_NOT_READY }
+                    shareLog(context, vm.viewModelScope) { dialog = tr("Share log") to LOG_NOT_READY }
                 },
             ),
         )
@@ -380,14 +387,14 @@ fun ActionsPanel(vm: CanvasViewModel, arrowX: Dp, modifier: Modifier = Modifier)
                     return@Column
                 }
                 Text(
-                    "Actions",
+                    tr("Actions"),
                     color = Pc.PanelTitle,
                     fontSize = 24.sp,
                     fontWeight = FontWeight.Bold,
                     modifier = Modifier.padding(start = 24.dp, top = 22.dp).height(34.dp),
                 )
                 Row(Modifier.padding(start = 10.dp).height(60.dp)) {
-                    tabs.forEachIndexed { i, tab ->
+                    panelTabs.forEachIndexed { i, tab ->
                         // a tab lights up as soon as it is touched; the old one goes out when it is let go
                         val touch = remember { androidx.compose.foundation.interaction.MutableInteractionSource() }
                         val held = heldOf(touch)
@@ -408,7 +415,7 @@ fun ActionsPanel(vm: CanvasViewModel, arrowX: Dp, modifier: Modifier = Modifier)
                                 modifier = Modifier.align(Alignment.TopCenter).padding(top = 41.dp),
                             )
                         }
-                        if (i < tabs.size - 1) Spacer(Modifier.width(10.dp))
+                        if (i < panelTabs.size - 1) Spacer(Modifier.width(10.dp))
                     }
                 }
                 Column(
@@ -428,10 +435,10 @@ fun ActionsPanel(vm: CanvasViewModel, arrowX: Dp, modifier: Modifier = Modifier)
                         Box {
                             Group(rows)
                             // beside Brush scaling, the third row
-                            if (rows.any { it is Act && it.label == "Brush scaling" }) MenuPresence(scalingMenu, androidx.compose.ui.graphics.TransformOrigin(0f, 0f)) { look ->
+                            if (rows.any { it is Act && it.label == tr("Brush scaling") }) MenuPresence(scalingMenu, androidx.compose.ui.graphics.TransformOrigin(0f, 0f)) { look ->
                                 ChoiceMenu(
                                     look,
-                                    listOf("Relative to canvas", "Relative to screen"), if (vm.brushOnScreen) 1 else 0, offsetY = 82.dp,
+                                    listOf(tr("Relative to canvas"), tr("Relative to screen")), if (vm.brushOnScreen) 1 else 0, offsetY = 82.dp,
                                     onPick = {
                                         vm.changeBrushScaling(it == 1)
                                         scalingMenu = false
@@ -450,26 +457,26 @@ fun ActionsPanel(vm: CanvasViewModel, arrowX: Dp, modifier: Modifier = Modifier)
     // the time-lapse in full or cut to 30 seconds (a tap outside: neither)
     Alert(
         if (exportingVideo) Unit else null,
-        title = { "Video length" },
+        title = { tr("Video length") },
         message = { "" },
-        action = "30 Seconds",
+        action = tr("30 Seconds"),
         onCancel = { exportingVideo = false },
         onAction = { shareVideo(30) },
         icon = PcIcons.Clock,
         destructive = false,
-        cancel = "Full length",
+        cancel = tr("Full length"),
         first = { shareVideo(null) },
     )
     // recording turned off with something recorded: deleted, or kept (a tap beside it keeps it)
     Alert(
         if (vm.purgeAsking) Unit else null,
-        title = { "Purge Video?" },
+        title = { tr("Purge Video?") },
         message = { "The video recorded so far will be deleted.\nIt can't be brought back." },
-        action = "Purge",
+        action = tr("Purge"),
         onCancel = { vm.answerPurge(false) },
         onAction = { vm.answerPurge(true) },
         icon = PcIcons.AlertQuestion,
-        cancel = "Don't Purge",
+        cancel = tr("Don't Purge"),
     )
     PdfQualityAlert(pdfAsking != null, onCancel = { pdfAsking = null }) { quality ->
         pdfAsking?.let { share(it, quality.jpeg) }
@@ -480,7 +487,7 @@ fun ActionsPanel(vm: CanvasViewModel, arrowX: Dp, modifier: Modifier = Modifier)
             onDismissRequest = { dialog = null },
             title = { Text(title) },
             text = { Text(text, modifier = Modifier.heightIn(max = 420.dp).kineticVerticalScroll(rememberScrollState())) },
-            confirmButton = { TextButton(onClick = { dialog = null }) { Text("Done") } },
+            confirmButton = { TextButton(onClick = { dialog = null }) { Text(tr("Done")) } },
         )
     }
 }
@@ -499,16 +506,16 @@ private fun modelGroups(
     takePhoto: () -> Unit,
 ): List<List<ActionRow>> = when (tab) {
     0 -> listOf(
-        listOf(Act("Insert a file") { pickFile() }, Act("Insert a photo") { pickPhoto() }, Act("Take a photo") { takePhoto() }),
-        listOf(Act("Cut") { vm.cutLayer() }, Act("Copy") { vm.copyLayer() }, Act("Copy canvas") { vm.copyCanvas() }, Act("Paste", onClick = if (vm.canPaste) ({ vm.paste() }) else null)),
+        listOf(Act(tr("Insert a file")) { pickFile() }, Act(tr("Insert a photo")) { pickPhoto() }, Act(tr("Take a photo")) { takePhoto() }),
+        listOf(Act(tr("Cut")) { vm.cutLayer() }, Act(tr("Copy")) { vm.copyLayer() }, Act(tr("Copy canvas")) { vm.copyCanvas() }, Act(tr("Paste"), onClick = if (vm.canPaste) ({ vm.paste() }) else null)),
     )
     1 -> listOf(
-        listOf(Toggle("Reference", vm.referenceOn) { vm.changeReferenceOn(it) }),
-        listOf(Act("Canvas information") { vm.canvasInfoOpen = true }),
+        listOf(Toggle(tr("Reference"), vm.referenceOn) { vm.changeReferenceOn(it) }),
+        listOf(Act(tr("Canvas information")) { vm.canvasInfoOpen = true }),
     )
     2 -> listOf(
         listOf(
-            Heading("Share Model"),
+            Heading(tr("Share Model")),
             // ours comes back whole in another copy of the app; the other package holds no model yet
             Act(CanvasViewModel.OWN_LABEL) { share(CanvasViewModel.Export.MODEL_ARTWORK, 100) },
             Act(CanvasViewModel.PACKAGE_LABEL),
@@ -516,28 +523,28 @@ private fun modelGroups(
             Act("OBJ") { share(CanvasViewModel.Export.MODEL_OBJ, 100) },
         ),
         listOf(
-            Heading("Share Image"),
+            Heading(tr("Share Image")),
             Act("JPEG") { share(CanvasViewModel.Export.MODEL_JPEG, 100) },
             Act("PNG") { share(CanvasViewModel.Export.MODEL_RENDER, 100) },
             Act("TIFF") { share(CanvasViewModel.Export.MODEL_TIFF, 100) },
-            Act("Animated GIF") { vm.modelAnimatedExport = CanvasViewModel.Animated.GIF },
-            Act("Animated PNG") { vm.modelAnimatedExport = CanvasViewModel.Animated.PNG },
-            Act("Animated MP4") { vm.modelAnimatedExport = CanvasViewModel.Animated.MP4 },
-            Act("Animated HEVC") { vm.modelAnimatedExport = CanvasViewModel.Animated.HEVC },
+            Act(tr("Animated GIF")) { vm.modelAnimatedExport = CanvasViewModel.Animated.GIF },
+            Act(tr("Animated PNG")) { vm.modelAnimatedExport = CanvasViewModel.Animated.PNG },
+            Act(tr("Animated MP4")) { vm.modelAnimatedExport = CanvasViewModel.Animated.MP4 },
+            Act(tr("Animated HEVC")) { vm.modelAnimatedExport = CanvasViewModel.Animated.HEVC },
         ),
-        listOf(Heading("Share Textures"), Act("PNG") { share(CanvasViewModel.Export.MODEL_TEXTURES, 100) }),
+        listOf(Heading(tr("Share Textures")), Act("PNG") { share(CanvasViewModel.Export.MODEL_TEXTURES, 100) }),
     )
     3 -> {
         // showing the 2D texture, the rest is for the model
         val shown = !vm.modelFlat
         listOf(
             listOf(
-                Toggle("Show 2D texture", vm.modelFlat) { vm.changeModelFlat(it) },
-                Toggle("Paint through mesh", vm.paintThrough, onChange = if (shown) ({ vm.changePaintThrough(it) }) else null),
-                Act("Edit lighting & environment", onClick = if (shown) ({ vm.openLightingStudio() }) else null),
+                Toggle(tr("Show 2D texture"), vm.modelFlat) { vm.changeModelFlat(it) },
+                Toggle(tr("Paint through mesh"), vm.paintThrough, onChange = if (shown) ({ vm.changePaintThrough(it) }) else null),
+                Act(tr("Edit lighting & environment"), onClick = if (shown) ({ vm.openLightingStudio() }) else null),
             ),
             // no AR on Android yet
-            listOf(Act("View in AR")),
+            listOf(Act(tr("View in AR"))),
         )
     }
     else -> emptyList()
@@ -565,7 +572,7 @@ private fun ChoiceMenu(look: Modifier, choices: List<String>, chosen: Int, offse
                     Modifier.fillMaxWidth().height(40.dp).clickable { onPick(i) }.padding(start = 20.dp, end = 19.dp),
                     verticalAlignment = Alignment.CenterVertically,
                 ) {
-                    Text(label, color = Pc.Text, fontSize = 17.sp, maxLines = 1, modifier = Modifier.weight(1f))
+                    Text(tr(label), color = Pc.Text, fontSize = 17.sp, maxLines = 1, modifier = Modifier.weight(1f))
                     Radio(i == chosen)
                 }
             }
@@ -584,24 +591,24 @@ private fun CursorPage(vm: CanvasViewModel, onBack: () -> Unit) {
     BackHandler(onBack = onBack)
     Row(Modifier.padding(start = 8.dp, top = 12.dp).height(44.dp), verticalAlignment = Alignment.CenterVertically) {
         Box(Modifier.size(44.dp, 34.dp).clickable(onClick = onBack), contentAlignment = Alignment.Center) {
-            Icon(PcIcons.ChevronLeft, contentDescription = "Back", tint = Pc.PanelTitle, modifier = Modifier.size(22.dp))
+            Icon(PcIcons.ChevronLeft, contentDescription = tr("Back"), tint = Pc.PanelTitle, modifier = Modifier.size(22.dp))
         }
-        Text("Advanced cursor", color = Pc.PanelTitle, fontSize = 22.sp, fontWeight = FontWeight.Bold, maxLines = 1)
+        Text(tr("Advanced cursor"), color = Pc.PanelTitle, fontSize = 22.sp, fontWeight = FontWeight.Bold, maxLines = 1)
     }
     Column(Modifier.padding(start = 12.dp, end = 12.dp, top = 8.dp, bottom = 13.dp)) {
-        Text("Brush cursor visibility", color = CursorHeading, fontSize = 17.sp, fontWeight = FontWeight.Bold, modifier = Modifier.padding(start = 14.dp, top = 6.dp, bottom = 8.dp))
-        ChoiceGroup(listOf("Show while hovering", "Show while painting", "Show both"), vm.cursorShows.ordinal) {
+        Text(tr("Brush cursor visibility"), color = CursorHeading, fontSize = 17.sp, fontWeight = FontWeight.Bold, modifier = Modifier.padding(start = 14.dp, top = 6.dp, bottom = 8.dp))
+        ChoiceGroup(listOf(tr("Show while hovering"), tr("Show while painting"), tr("Show both")), vm.cursorShows.ordinal) {
             vm.changeCursorShows(CanvasViewModel.CursorShows.entries[it])
         }
-        Text("Brush outline style", color = CursorHeading, fontSize = 17.sp, fontWeight = FontWeight.Bold, modifier = Modifier.padding(start = 14.dp, top = 28.dp, bottom = 8.dp))
-        ChoiceGroup(listOf("High contrast", "Active color", "Per brush"), vm.cursorStyle.ordinal) {
+        Text(tr("Brush outline style"), color = CursorHeading, fontSize = 17.sp, fontWeight = FontWeight.Bold, modifier = Modifier.padding(start = 14.dp, top = 28.dp, bottom = 8.dp))
+        ChoiceGroup(listOf(tr("High contrast"), tr("Active color"), tr("Per brush")), vm.cursorStyle.ordinal) {
             vm.changeCursorStyle(CanvasViewModel.CursorStyle.entries[it])
         }
     }
 }
 
 /** What a pen button set to [a] says it does: its QuickMenu action, or (null) what Gesture controls say. */
-private fun penButtonLabel(a: QuickAction?): String = a?.label ?: "Gesture controls"
+private fun penButtonLabel(a: QuickAction?): String = a?.label ?: tr("Gesture controls")
 
 /**
  * Pen buttons, a page of the panel: what the pen's first and second side buttons do, a QuickMenu
@@ -615,13 +622,13 @@ private fun PenButtonsPage(vm: CanvasViewModel, onBack: () -> Unit) {
     val second = picking
     BackHandler { if (second != null) picking = null else onBack() }
     val title = when (second) {
-        null -> "Pen buttons"
-        false -> "Pen button"
-        true -> "Pen second button"
+        null -> tr("Pen buttons")
+        false -> tr("Pen button")
+        true -> tr("Pen second button")
     }
     Row(Modifier.padding(start = 8.dp, top = 12.dp).height(44.dp), verticalAlignment = Alignment.CenterVertically) {
         Box(Modifier.size(44.dp, 34.dp).clickable { if (second != null) picking = null else onBack() }, contentAlignment = Alignment.Center) {
-            Icon(PcIcons.ChevronLeft, contentDescription = "Back", tint = Pc.PanelTitle, modifier = Modifier.size(22.dp))
+            Icon(PcIcons.ChevronLeft, contentDescription = tr("Back"), tint = Pc.PanelTitle, modifier = Modifier.size(22.dp))
         }
         Text(title, color = Pc.PanelTitle, fontSize = 22.sp, fontWeight = FontWeight.Bold, maxLines = 1)
     }
@@ -633,8 +640,8 @@ private fun PenButtonsPage(vm: CanvasViewModel, onBack: () -> Unit) {
         Column(Modifier.padding(start = 12.dp, end = 12.dp, top = 8.dp, bottom = 13.dp)) {
             Group(
                 listOf(
-                    Act("Pen button", value = label(0)) { picking = false },
-                    Act("Pen second button", value = label(1)) { picking = true },
+                    Act(tr("Pen button"), value = label(0)) { picking = false },
+                    Act(tr("Pen second button"), value = label(1)) { picking = true },
                 ),
             )
         }
@@ -667,11 +674,11 @@ private fun PluginsPage(vm: CanvasViewModel, onBack: () -> Unit) {
     }
     Row(Modifier.fillMaxWidth().padding(start = 8.dp, top = 12.dp).height(44.dp), verticalAlignment = Alignment.CenterVertically) {
         Box(Modifier.size(44.dp, 34.dp).clickable(onClick = onBack), contentAlignment = Alignment.Center) {
-            Icon(PcIcons.ChevronLeft, contentDescription = "Back", tint = Pc.PanelTitle, modifier = Modifier.size(22.dp))
+            Icon(PcIcons.ChevronLeft, contentDescription = tr("Back"), tint = Pc.PanelTitle, modifier = Modifier.size(22.dp))
         }
-        Text("Plugins", color = Pc.PanelTitle, fontSize = 22.sp, fontWeight = FontWeight.Bold, maxLines = 1, modifier = Modifier.weight(1f))
+        Text(tr("Plugins"), color = Pc.PanelTitle, fontSize = 22.sp, fontWeight = FontWeight.Bold, maxLines = 1, modifier = Modifier.weight(1f))
         Box(Modifier.height(34.dp).clickable { importer.launch(arrayOf("*/*")) }.padding(horizontal = 16.dp), contentAlignment = Alignment.Center) {
-            Text("Import", color = Pc.Accent, fontSize = 17.sp, maxLines = 1)
+            Text(tr("Import"), color = Pc.Accent, fontSize = 17.sp, maxLines = 1)
         }
     }
     val shown = vm.pluginList
@@ -699,7 +706,7 @@ private fun PluginsPage(vm: CanvasViewModel, onBack: () -> Unit) {
             Modifier.kineticVerticalScroll(rememberScrollState()).padding(start = 12.dp, end = 12.dp, top = 8.dp, bottom = 13.dp),
             verticalArrangement = androidx.compose.foundation.layout.Arrangement.spacedBy(20.dp),
         ) {
-            if (shown.isEmpty()) Text("Nothing imported yet. Import a .procraft-plugin file to add one.", color = Pc.ActionsRow, fontSize = 15.sp, modifier = Modifier.padding(16.dp))
+            if (shown.isEmpty()) Text(tr("Nothing imported yet. Import a .procraft-plugin file to add one."), color = Pc.ActionsRow, fontSize = 15.sp, modifier = Modifier.padding(16.dp))
             for (plugin in shown) androidx.compose.runtime.key(plugin.id) {
                 val id = plugin.id
                 // gone from the list, it is nowhere: where it last was may be under another card
@@ -764,9 +771,9 @@ private fun PluginsPage(vm: CanvasViewModel, onBack: () -> Unit) {
     }
     Alert(
         removing,
-        title = { "Remove this plugin?" },
+        title = { tr("Remove this plugin?") },
         message = { "“${it.name}” goes, and its settings with it." },
-        action = "Remove",
+        action = tr("Remove"),
         icon = PcIcons.Trash,
         onCancel = { removing = null },
         onAction = {
@@ -781,10 +788,10 @@ private fun PluginsPage(vm: CanvasViewModel, onBack: () -> Unit) {
 private fun PluginHead(plugin: PluginInfo, modifier: Modifier = Modifier, lifted: Boolean = false) {
     Column(modifier.fillMaxWidth().padding(start = 16.dp, end = 16.dp, top = 12.dp, bottom = 12.dp)) {
         Row(verticalAlignment = Alignment.CenterVertically) {
-            Text(plugin.name, color = if (lifted) Color.White else Pc.PanelTitle, fontSize = 17.sp, fontWeight = FontWeight.SemiBold, maxLines = 1)
+            Text(tr(plugin.name), color = if (lifted) Color.White else Pc.PanelTitle, fontSize = 17.sp, fontWeight = FontWeight.SemiBold, maxLines = 2)
         }
-        Text(plugin.description, color = if (lifted) Color.White else Pc.ActionsRow, fontSize = 14.sp, modifier = Modifier.padding(top = 6.dp))
-        plugin.problem?.let { Text(it, color = if (lifted) Color.White else Pc.SlideValue, fontSize = 14.sp, fontWeight = FontWeight.Medium, modifier = Modifier.padding(top = 4.dp)) }
+        Text(tr(plugin.description), color = if (lifted) Color.White else Pc.ActionsRow, fontSize = 14.sp, modifier = Modifier.padding(top = 6.dp))
+        plugin.problem?.let { Text(tr(it), color = if (lifted) Color.White else Pc.SlideValue, fontSize = 14.sp, fontWeight = FontWeight.Medium, modifier = Modifier.padding(top = 4.dp)) }
     }
 }
 
@@ -827,10 +834,10 @@ private fun PluginCard(plugin: PluginInfo, vm: CanvasViewModel, modifier: Modifi
             }
         }
         Box(Modifier.fillMaxWidth().height(1.dp).background(Pc.ActionsSeparator))
-        ActionRowView(Act(if (plugin.on) "Turn off" else "Turn on") { vm.setPluginOn(plugin, !plugin.on) })
+        ActionRowView(Act(if (plugin.on) tr("Turn off") else tr("Turn on")) { vm.setPluginOn(plugin, !plugin.on) })
         if (plugin.source == PluginSource.FILE) {
             Box(Modifier.fillMaxWidth().height(1.dp).background(Pc.ActionsSeparator))
-            ActionRowView(Act("Remove", onClick = onRemove))
+            ActionRowView(Act(tr("Remove"), onClick = onRemove))
         }
     }
 }
@@ -844,7 +851,7 @@ private fun PluginFeatureHead(feature: io.github.artcraftandroid.procraft.core.P
         verticalAlignment = Alignment.CenterVertically,
     ) {
         Column(Modifier.weight(1f).padding(end = 8.dp)) {
-            Text(switch.label, color = Pc.PanelTitle, fontSize = 17.sp, fontWeight = FontWeight.SemiBold, maxLines = 1)
+            Text(tr(switch.label), color = Pc.PanelTitle, fontSize = 17.sp, fontWeight = FontWeight.SemiBold, maxLines = 1)
             if (feature.description.isNotEmpty()) Text(feature.description, color = Pc.ActionsRow, fontSize = 14.sp, modifier = Modifier.padding(top = 4.dp))
         }
         Switch(switch.on, true)
@@ -891,7 +898,7 @@ private fun PluginCanvasRows(vm: CanvasViewModel) {
         }
         if (edits) {
             if (controls.isNotEmpty() || actions.isNotEmpty()) Box(Modifier.fillMaxWidth().height(1.dp).background(Pc.ActionsSeparator))
-            PluginActionRow("Edit Layout") { vm.startEditLayout() }
+            PluginActionRow(tr("Edit Layout")) { vm.startEditLayout() }
         }
     }
 }
@@ -906,8 +913,8 @@ fun PluginPanelView(vm: CanvasViewModel, modifier: Modifier = Modifier) {
     val panel = vm.pluginPanel ?: return
     Popover(340.dp, 0.dp, modifier, side = ArrowSide.NONE) {
         Row(Modifier.fillMaxWidth().height(52.dp).padding(start = 24.dp, end = 24.dp, top = 12.dp), verticalAlignment = Alignment.CenterVertically) {
-            Text(panel.title, color = Pc.PanelTitle, fontSize = 22.sp, fontWeight = FontWeight.Bold, maxLines = 1, modifier = Modifier.weight(1f))
-            Text("Done", color = Pc.Accent, fontSize = 17.sp, maxLines = 1, modifier = Modifier.clickable { vm.closePluginPanel() })
+            Text(tr(panel.title), color = Pc.PanelTitle, fontSize = 20.sp, fontWeight = FontWeight.Bold, maxLines = 2, modifier = Modifier.weight(1f).padding(end = 12.dp))
+            Text(tr("Done"), color = Pc.Accent, fontSize = 17.sp, maxLines = 1, modifier = Modifier.clickable { vm.closePluginPanel() })
         }
         Column(Modifier.kineticVerticalScroll(rememberScrollState()).padding(start = 10.dp, top = 8.dp, end = 10.dp, bottom = 10.dp)) {
             Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(13.dp)).background(Pc.ActionsGroup)) {
@@ -965,7 +972,7 @@ private fun PanelChoiceRow(row: PanelRow.Choice, onPick: (Int) -> Unit) {
         Modifier.fillMaxWidth().height(44.dp).clickable { onPick((row.chosen.toInt() + 1) % count) }.padding(horizontal = 16.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        Text(row.label, color = Pc.ActionsRow, fontSize = 17.sp, maxLines = 1)
+        Text(tr(row.label), color = Pc.ActionsRow, fontSize = 17.sp, maxLines = 1)
         Box(Modifier.weight(1f))
         Text(row.options.getOrElse(row.chosen.toInt()) { "" }, color = Pc.Accent, fontSize = 17.sp, maxLines = 1)
     }
@@ -975,7 +982,7 @@ private fun PanelChoiceRow(row: PanelRow.Choice, onPick: (Int) -> Unit) {
 @Composable
 private fun PanelColoursRow(row: PanelRow.Colours, onPick: (Int) -> Unit) {
     Row(Modifier.fillMaxWidth().height(52.dp).padding(start = 16.dp, end = 10.dp), verticalAlignment = Alignment.CenterVertically) {
-        Text(row.label, color = Pc.ActionsRow, fontSize = 17.sp, maxLines = 1, modifier = Modifier.padding(end = 8.dp))
+        Text(tr(row.label), color = Pc.ActionsRow, fontSize = 17.sp, maxLines = 1, modifier = Modifier.padding(end = 8.dp))
         Box(Modifier.weight(1f))
         row.colours.forEachIndexed { at, colour ->
             val chosen = row.chosen?.toInt() == at
@@ -995,7 +1002,7 @@ private fun PanelColoursRow(row: PanelRow.Colours, onPick: (Int) -> Unit) {
 @Composable
 private fun PanelBrushesRow(vm: CanvasViewModel, row: PanelRow.Brushes, onPick: (Int) -> Unit) {
     Column(Modifier.fillMaxWidth().padding(start = 16.dp, end = 10.dp, top = 10.dp, bottom = 10.dp)) {
-        Text(row.label, color = Pc.ActionsRow, fontSize = 17.sp, maxLines = 1)
+        Text(tr(row.label), color = Pc.ActionsRow, fontSize = 17.sp, maxLines = 1)
         Row(Modifier.padding(top = 8.dp), horizontalArrangement = Arrangement.spacedBy(4.dp)) {
             row.brushes.forEachIndexed { at, b ->
                 RingBrush(vm, b, row.chosen?.toInt() == at, 34.dp, Modifier) { onPick(at) }
@@ -1009,7 +1016,7 @@ private fun PanelBrushesRow(vm: CanvasViewModel, row: PanelRow.Brushes, onPick: 
 private fun PanelKeysRow(row: PanelRow.Keys, onClick: () -> Unit) {
     androidx.compose.ui.layout.Layout(
         content = {
-            Text(row.label, color = Pc.ActionsRow, fontSize = 17.sp, maxLines = 1, overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis)
+            Text(tr(row.label), color = Pc.ActionsRow, fontSize = 17.sp, maxLines = 1, overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis)
             Text(row.keys, color = Pc.SlideValue, fontSize = 15.sp, maxLines = 1)
         },
         modifier = Modifier.fillMaxWidth().height(44.dp).clickable(onClick = onClick).padding(horizontal = 16.dp),
@@ -1040,7 +1047,7 @@ internal fun keysRowPlaces(width: Int, keys: Int, gap: Int): Pair<Int, Int> {
 @Composable
 private fun PluginActionRow(label: String, onClick: () -> Unit) {
     Box(Modifier.fillMaxWidth().height(44.dp).clickable(onClick = onClick).padding(horizontal = 16.dp), contentAlignment = Alignment.CenterStart) {
-        Text(label, color = Pc.Accent, fontSize = 17.sp, maxLines = 1)
+        Text(tr(label), color = Pc.Accent, fontSize = 17.sp, maxLines = 1)
     }
 }
 
@@ -1055,14 +1062,14 @@ private fun PluginFileRow(file: PluginFile, vm: CanvasViewModel) {
         Modifier.fillMaxWidth().height(44.dp).clickable { picker.launch(arrayOf(if (picture) "image/*" else "audio/*")) }.padding(start = 16.dp, end = 16.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        Text(file.label, color = Pc.ActionsRow, fontSize = 17.sp, maxLines = 1)
+        Text(tr(file.label), color = Pc.ActionsRow, fontSize = 17.sp, maxLines = 1)
         Box(Modifier.weight(1f))
         val chosen = file.chosen
         if (chosen != null) {
             Text(chosen, color = Pc.SlideValue, fontSize = 15.sp, maxLines = 1, overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis, modifier = Modifier.padding(start = 12.dp).weight(1f, fill = false))
-            Text("Clear", color = Pc.Accent, fontSize = 17.sp, maxLines = 1, modifier = Modifier.clickable { vm.clearPluginFile(file.key) }.padding(start = 12.dp))
+            Text(tr("Clear"), color = Pc.Accent, fontSize = 17.sp, maxLines = 1, modifier = Modifier.clickable { vm.clearPluginFile(file.key) }.padding(start = 12.dp))
         } else {
-            Text("Import", color = Pc.Accent, fontSize = 17.sp, maxLines = 1)
+            Text(tr("Import"), color = Pc.Accent, fontSize = 17.sp, maxLines = 1)
         }
     }
 }
@@ -1077,14 +1084,14 @@ private fun PluginFolderRow(folder: io.github.artcraftandroid.procraft.core.Plug
         Modifier.fillMaxWidth().height(44.dp).clickable { runCatching { picker.launch(null) } }.padding(start = 16.dp, end = 16.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        Text(folder.label, color = Pc.ActionsRow, fontSize = 17.sp, maxLines = 1)
+        Text(tr(folder.label), color = Pc.ActionsRow, fontSize = 17.sp, maxLines = 1)
         Box(Modifier.weight(1f))
         val chosen = folder.chosen
         if (chosen != null) {
             Text(chosen, color = Pc.SlideValue, fontSize = 15.sp, maxLines = 1, overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis, modifier = Modifier.padding(start = 12.dp).weight(1f, fill = false))
-            Text("Clear", color = Pc.Accent, fontSize = 17.sp, maxLines = 1, modifier = Modifier.clickable { vm.clearPluginFile(folder.key) }.padding(start = 12.dp))
+            Text(tr("Clear"), color = Pc.Accent, fontSize = 17.sp, maxLines = 1, modifier = Modifier.clickable { vm.clearPluginFile(folder.key) }.padding(start = 12.dp))
         } else {
-            Text("Choose", color = Pc.Accent, fontSize = 17.sp, maxLines = 1)
+            Text(tr("Choose"), color = Pc.Accent, fontSize = 17.sp, maxLines = 1)
         }
     }
 }
@@ -1098,7 +1105,7 @@ private fun PluginChoiceRow(slider: PluginSlider, choices: List<String>, onSet: 
             Modifier.fillMaxWidth().height(44.dp).clickable { open = true }.padding(horizontal = 16.dp),
             verticalAlignment = Alignment.CenterVertically,
         ) {
-            Text(slider.label, color = Pc.ActionsRow, fontSize = 17.sp, maxLines = 1)
+            Text(tr(slider.label), color = Pc.ActionsRow, fontSize = 17.sp, maxLines = 1)
             Box(Modifier.weight(1f))
             Text(pluginSliderShown(slider, slider.value), color = Pc.Accent, fontSize = 17.sp, maxLines = 1)
         }
@@ -1143,7 +1150,7 @@ private fun PluginSliderRow(slider: PluginSlider, onSet: (PluginSlider, Float) -
 fun PluginOfferAlert(vm: CanvasViewModel) {
     Alert(
         vm.movedNotice,
-        title = { "Now a plugin" },
+        title = { tr("Now a plugin") },
         message = { it },
         action = "OK",
         onCancel = vm::movedNoticeRead,
@@ -1155,7 +1162,7 @@ fun PluginOfferAlert(vm: CanvasViewModel) {
         vm.pluginOffer,
         title = { it.name },
         message = { it.message },
-        action = "Import",
+        action = tr("Import"),
         onCancel = vm::declinePlugin,
         onAction = { vm.acceptPlugin() },
         destructive = false,
@@ -1168,13 +1175,13 @@ fun WrongBuildAlert(vm: CanvasViewModel) {
     val context = androidx.compose.ui.platform.LocalContext.current
     Alert(
         Unit.takeIf { vm.wrongBuildNotice },
-        title = { "Use the 64-bit version" },
+        title = { tr("Use the 64-bit version") },
         message = {
             "This is ProCraft's 32-bit version, for older tablets. This tablet runs the 64-bit one, which newer " +
-                "Android expects: install the file ending in arm64.apk over this one, and your artworks stay."
+                tr("Android expects: install the file ending in arm64.apk over this one, and your artworks stay.")
         },
-        action = "Releases",
-        cancel = "Later",
+        action = tr("Releases"),
+        cancel = tr("Later"),
         onCancel = vm::wrongBuildNoticeRead,
         onAction = {
             vm.wrongBuildNoticeRead()
@@ -1202,7 +1209,7 @@ private fun ChoiceGroup(choices: List<String>, chosen: Int, onPick: (Int) -> Uni
                 Modifier.fillMaxWidth().height(42.dp).background(if (i == chosen) Pc.Accent else Color.Transparent).clickable { onPick(i) }.padding(start = 16.dp),
                 contentAlignment = Alignment.CenterStart,
             ) {
-                Text(label, color = if (i == chosen) Color.White else Pc.PanelTitle, fontSize = 17.sp, maxLines = 1)
+                Text(tr(label), color = if (i == chosen) Color.White else Pc.PanelTitle, fontSize = 17.sp, maxLines = 1)
             }
         }
     }
@@ -1228,29 +1235,29 @@ private fun PressurePage(vm: CanvasViewModel, onBack: () -> Unit) {
     BackHandler(onBack = onBack)
     Row(Modifier.padding(start = 8.dp, top = 12.dp).height(44.dp), verticalAlignment = Alignment.CenterVertically) {
         Box(Modifier.size(44.dp, 34.dp).clickable(onClick = onBack), contentAlignment = Alignment.Center) {
-            Icon(PcIcons.ChevronLeft, contentDescription = "Back", tint = Pc.PanelTitle, modifier = Modifier.size(22.dp))
+            Icon(PcIcons.ChevronLeft, contentDescription = tr("Back"), tint = Pc.PanelTitle, modifier = Modifier.size(22.dp))
         }
-        Text("Pressure & Smoothing", color = Pc.PanelTitle, fontSize = 22.sp, fontWeight = FontWeight.Bold, maxLines = 1)
+        Text(tr("Pressure & Smoothing"), color = Pc.PanelTitle, fontSize = 22.sp, fontWeight = FontWeight.Bold, maxLines = 1)
     }
     Column(Modifier.heightIn(max = 760.dp).kineticVerticalScroll(rememberScrollState()).padding(start = 12.dp, end = 12.dp, top = 20.dp, bottom = 13.dp)) {
         Group(
             listOf(
-                Slide("Stabilization", percent(vm.inputStabilization), vm.inputStabilization, 64.dp) { vm.changeInput(stabilization = it) },
-                Slide("Motion Filtering", percent(vm.inputMotionFiltering), vm.inputMotionFiltering, 64.dp) { vm.changeInput(motion = it) },
-                Slide("Motion Filtering Expression", percent(vm.inputMotionExpression), vm.inputMotionExpression, 64.dp) { vm.changeInput(expression = it) },
+                Slide(tr("Stabilization"), percent(vm.inputStabilization), vm.inputStabilization, 64.dp) { vm.changeInput(stabilization = it) },
+                Slide(tr("Motion Filtering"), percent(vm.inputMotionFiltering), vm.inputMotionFiltering, 64.dp) { vm.changeInput(motion = it) },
+                Slide(tr("Motion Filtering Expression"), percent(vm.inputMotionExpression), vm.inputMotionExpression, 64.dp) { vm.changeInput(expression = it) },
             ),
         )
         Spacer(Modifier.height(16.dp))
         // with no filtering it has nothing to do
         val tipChange: ((Boolean) -> Unit)? = if (vm.inputMotionFiltering > 0f) ({ on -> vm.changeInput(tipAttached = on) }) else null
-        Group(listOf(Toggle("Tip Attachment", vm.inputTipAttached, onChange = tipChange)))
+        Group(listOf(Toggle(tr("Tip Attachment"), vm.inputTipAttached, onChange = tipChange)))
         Spacer(Modifier.height(24.dp))
-        Text("App Pressure Sensitivity", color = Pc.SlideLabel, fontSize = 13.sp, fontWeight = FontWeight.SemiBold, modifier = Modifier.padding(start = 13.dp).height(19.dp))
+        Text(tr("App Pressure Sensitivity"), color = Pc.SlideLabel, fontSize = 13.sp, fontWeight = FontWeight.SemiBold, modifier = Modifier.padding(start = 13.dp).height(19.dp))
         Box(Modifier.padding(horizontal = 7.dp).fillMaxWidth().aspectRatio(1f).background(CurveFill)) {
             PressureCurve(vm.inputCurve, Modifier.fillMaxSize(), grid = CurveGrid, edge = CurveEdge, line = CurveLine) { vm.changeInput(curve = it) }
         }
         Spacer(Modifier.height(27.dp))
-        Group(listOf(Act("Reset all") { vm.resetInput() }))
+        Group(listOf(Act(tr("Reset all")) { vm.resetInput() }))
     }
 }
 
@@ -1288,7 +1295,7 @@ private fun SlideRow(row: Slide) {
                 drawRoundRect(Color.White, Offset(x - knob.width / 2f, y - knob.height / 2f), knob, CornerRadius(knob.height / 2f))
             },
     ) {
-        Text(row.label, color = Pc.SlideLabel, fontSize = 17.sp, maxLines = 1, modifier = Modifier.padding(start = 16.dp, top = 9.dp))
+        Text(tr(row.label), color = Pc.SlideLabel, fontSize = 17.sp, maxLines = 1, modifier = Modifier.padding(start = 16.dp, top = 9.dp))
         Text(row.value, color = Pc.SlideValue, fontSize = 17.sp, maxLines = 1, modifier = Modifier.align(Alignment.TopEnd).padding(end = 19.dp, top = 9.dp))
     }
 }
@@ -1375,13 +1382,13 @@ private fun ActionRowContent(row: ActionRow) {
         verticalAlignment = Alignment.CenterVertically,
     ) {
         when (row) {
-            is Heading -> Text(row.label, color = Pc.PanelTitle, fontSize = 17.sp, fontWeight = FontWeight.SemiBold, modifier = Modifier.weight(1f))
+            is Heading -> Text(tr(row.label), color = Pc.PanelTitle, fontSize = 17.sp, fontWeight = FontWeight.SemiBold, modifier = Modifier.weight(1f))
             is Act -> {
-                Text(row.label, color = ink, fontSize = 17.sp, maxLines = 1, modifier = Modifier.weight(1f))
+                Text(tr(row.label), color = ink, fontSize = 17.sp, maxLines = 1, modifier = Modifier.weight(1f))
                 row.value?.let { Text(it, color = androidx.compose.ui.graphics.lerp(Pc.TabIdle, Color.White, lit), fontSize = 15.sp, modifier = Modifier.padding(end = 8.dp)) }
             }
             is Toggle -> {
-                Text(row.label, color = ink, fontSize = 17.sp, maxLines = 1, modifier = Modifier.weight(1f))
+                Text(tr(row.label), color = ink, fontSize = 17.sp, maxLines = 1, modifier = Modifier.weight(1f))
                 Switch(row.checked, enabled)
             }
             is Slide -> SlideRow(row)
@@ -1475,9 +1482,9 @@ internal fun shareFile(context: Context, file: File, mime: String) {
 private fun shareSheet(context: Context, send: Intent, files: List<File>, mime: String): Intent {
     fun ours(intent: Intent, label: String) =
         android.content.pm.LabeledIntent(intent, context.packageName, label, io.github.artcraftandroid.procraft.R.mipmap.ic_launcher)
-    val gallery = ours(io.github.artcraftandroid.procraft.SaveToGalleryActivity.intent(context, files, mime), "Save to Gallery")
+    val gallery = ours(io.github.artcraftandroid.procraft.SaveToGalleryActivity.intent(context, files, mime), tr("Save to Gallery"))
         .takeIf { io.github.artcraftandroid.procraft.savesToGallery(mime) }
-    val save = ours(io.github.artcraftandroid.procraft.SaveToDeviceActivity.intent(context, files, mime), "Save to device")
+    val save = ours(io.github.artcraftandroid.procraft.SaveToDeviceActivity.intent(context, files, mime), tr("Save to device"))
     val choices = listOfNotNull(gallery, save).toTypedArray<android.os.Parcelable>()
     return Intent.createChooser(send, null).putExtra(Intent.EXTRA_INITIAL_INTENTS, choices)
 }

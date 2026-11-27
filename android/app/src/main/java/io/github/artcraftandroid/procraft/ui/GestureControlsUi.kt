@@ -1,5 +1,7 @@
 package io.github.artcraftandroid.procraft.ui
 
+import io.github.artcraftandroid.procraft.i18n.tr
+
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -15,6 +17,7 @@ import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.requiredSize
@@ -116,7 +119,7 @@ private fun GesturePagesCard(page: GesturePurpose, onPage: (GesturePurpose) -> U
     val shape = RoundedCornerShape(20.dp)
     val scroll = rememberScrollState()
     Column(Modifier.padding(start = 10.dp, top = 10.dp, bottom = 10.dp).width(320.dp).fillMaxHeight().clip(shape).background(RailFill).border(1.dp, CardEdge, shape)) {
-        Text("Gesture controls", color = Ink, fontSize = 24.sp, fontWeight = FontWeight.Bold, maxLines = 1, modifier = Modifier.padding(start = 24.dp, top = 19.dp))
+        Text(tr("Gesture controls"), color = Ink, fontSize = 22.sp, fontWeight = FontWeight.Bold, maxLines = 2, modifier = Modifier.padding(start = 24.dp, end = 12.dp, top = 19.dp))
         Column(
             Modifier.scrollHint(scroll).kineticVerticalScroll(scroll).padding(start = 8.dp, end = 8.dp, top = 17.dp, bottom = 8.dp),
             verticalArrangement = Arrangement.spacedBy(3.dp),
@@ -187,17 +190,17 @@ fun GestureControls(vm: CanvasViewModel) {
         }
         if (wide) {
             Text(
-                page.heading, color = Ink, fontSize = 20.sp, fontWeight = FontWeight.Bold, maxLines = 1, textAlign = androidx.compose.ui.text.style.TextAlign.Center,
-                modifier = Modifier.padding(start = WideContentStart, end = WideContentEnd).offset(y = 28.dp).fillMaxWidth(),
+                page.heading, color = Ink, fontSize = 19.sp, fontWeight = FontWeight.Bold, maxLines = 2, textAlign = androidx.compose.ui.text.style.TextAlign.Center,
+                modifier = Modifier.padding(start = WideContentStart, end = WideContentEnd + 56.dp).offset(y = 24.dp).fillMaxWidth(),
             )
         } else {
-            Text(page.heading, color = Ink, fontSize = 20.sp, fontWeight = FontWeight.Bold, maxLines = 1, modifier = Modifier.offset(x = 101.dp, y = 28.dp))
+            Text(page.heading, color = Ink, fontSize = 19.sp, fontWeight = FontWeight.Bold, maxLines = 2, modifier = Modifier.padding(start = 101.dp, end = 72.dp).fillMaxWidth().offset(y = 24.dp))
         }
         Box(
             Modifier.align(Alignment.TopEnd).padding(top = 20.dp, end = 20.dp).size(44.dp, 45.dp).clip(CircleShape).background(DoneBlue).clickable { vm.gestureControlsOpen = false },
             contentAlignment = Alignment.Center,
         ) {
-            Icon(PcIcons.DoneTick, contentDescription = "Done", tint = Color.White, modifier = Modifier.requiredSize(40.dp))
+            Icon(PcIcons.DoneTick, contentDescription = tr("Done"), tint = Color.White, modifier = Modifier.requiredSize(40.dp))
         }
         Column(Modifier.padding(start = if (wide) WideContentStart else 105.dp, end = if (wide) WideContentEnd else 24.dp, top = 100.dp).kineticVerticalScroll(rememberScrollState())) {
             Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(25.dp)).background(CardFill)) {
@@ -205,7 +208,7 @@ fun GestureControls(vm: CanvasViewModel) {
                 options.forEachIndexed { i, o ->
                     if (i > 0) Box(Modifier.fillMaxWidth().height(1.dp).background(ScreenFill))
                     // 72 apart with the line; a held one closer up, its delay under it
-                    OptionRow(o, settings.isOn(page, o.key), if (o.delayed) 60.dp else 71.dp) { settings.set(page, o.key, it) }
+                    OptionRow(o, settings.isOn(page, o.key), if (o.delayed) 68.dp else 80.dp) { settings.set(page, o.key, it) }
                     if (o.delayed) DelayRow(settings.delay(page), enabled = settings.isOn(page, o.key)) { settings.setDelay(page, it) }
                 }
             }
@@ -216,7 +219,7 @@ fun GestureControls(vm: CanvasViewModel) {
                     Modifier.fillMaxWidth().height(50.dp).clip(RoundedCornerShape(25.dp)).background(CardFill).clickable { resetting = true },
                     contentAlignment = Alignment.Center,
                 ) {
-                    Text("Reset to defaults", color = Ink, fontSize = 15.sp, maxLines = 1)
+                    Text(tr("Reset to defaults"), color = Ink, fontSize = 15.sp, maxLines = 1)
                 }
             }
             Spacer(Modifier.height(40.dp))
@@ -224,9 +227,9 @@ fun GestureControls(vm: CanvasViewModel) {
     }
     Alert(
         if (resetting) Unit else null,
-        title = { "Reset gesture controls?" },
-        message = { "Every gesture goes back to how the app starts out." },
-        action = "Reset",
+        title = { tr("Reset gesture controls?") },
+        message = { tr("Every gesture goes back to how the app starts out.") },
+        action = tr("Reset"),
         onCancel = { resetting = false },
         onAction = {
             settings.resetAll()
@@ -237,11 +240,14 @@ fun GestureControls(vm: CanvasViewModel) {
 
 /** A way of touching: its name and what it does, and its switch. */
 @Composable
-private fun OptionRow(o: GestureOption, on: Boolean, height: Dp, onChange: (Boolean) -> Unit) {
-    Row(Modifier.fillMaxWidth().height(height).clickable { onChange(!on) }.padding(start = 28.dp, end = 16.dp), verticalAlignment = Alignment.CenterVertically) {
-        Column(Modifier.weight(1f)) {
-            Text(o.label, color = Ink, fontSize = 18.sp, fontWeight = FontWeight.Medium, maxLines = 1)
-            Text(o.detail, color = Detail, fontSize = 13.sp, maxLines = 1)
+private fun OptionRow(o: GestureOption, on: Boolean, minHeight: Dp, onChange: (Boolean) -> Unit) {
+    Row(
+        Modifier.fillMaxWidth().heightIn(min = minHeight).clickable { onChange(!on) }.padding(start = 28.dp, end = 16.dp, top = 8.dp, bottom = 8.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Column(Modifier.weight(1f).padding(end = 10.dp)) {
+            Text(tr(o.label), color = Ink, fontSize = 17.sp, fontWeight = FontWeight.Medium, maxLines = 2)
+            Text(tr(o.detail), color = Detail, fontSize = 12.sp, maxLines = 3, modifier = Modifier.padding(top = 2.dp))
         }
         Switch(on, enabled = true)
     }
@@ -254,7 +260,7 @@ private fun DelayRow(seconds: Float, enabled: Boolean, onChange: (Float) -> Unit
     val span = GestureSettings.MAX_DELAY_S - GestureSettings.MIN_DELAY_S
     val fraction = ((seconds - GestureSettings.MIN_DELAY_S) / span).coerceIn(0f, 1f)
     Row(Modifier.fillMaxWidth().height(50.dp).padding(start = 28.dp, end = 24.dp), verticalAlignment = Alignment.CenterVertically) {
-        Text("Delay", color = Ink, fontSize = 15.sp, modifier = Modifier.width(74.dp))
+        Text(tr("Delay"), color = Ink, fontSize = 15.sp, modifier = Modifier.width(74.dp))
         Box(
             Modifier.weight(1f).fillMaxHeight()
                 .then(

@@ -1,5 +1,7 @@
 package io.github.artcraftandroid.procraft
 
+import io.github.artcraftandroid.procraft.i18n.tr
+
 import android.content.Context
 import android.content.Intent
 import android.net.Uri
@@ -42,6 +44,7 @@ class SaveToDeviceActivity : ComponentActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        io.github.artcraftandroid.procraft.i18n.Russian.init(this)
         if (savedInstanceState != null) return
         when {
             files.isEmpty() -> finish()
@@ -62,7 +65,7 @@ class SaveToDeviceActivity : ComponentActivity() {
                 .getOrDefault(false)
             if (!saved) AppLog.w("ProCraft", "${files.joinToString { it.name }} ($mime) wasn't saved to the device")
             runOnUiThread {
-                if (!saved) Toast.makeText(app, "Couldn't save the file", Toast.LENGTH_LONG).show()
+                if (!saved) Toast.makeText(app, tr("Couldn't save the file"), Toast.LENGTH_LONG).show()
                 finish()
             }
         }

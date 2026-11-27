@@ -1,5 +1,7 @@
 package io.github.artcraftandroid.procraft.ui
 
+import io.github.artcraftandroid.procraft.i18n.tr
+
 import android.os.SystemClock
 import androidx.compose.animation.core.Animatable
 import androidx.compose.foundation.Canvas
@@ -220,7 +222,7 @@ fun DropBandUi(vm: CanvasViewModel) {
                             Modifier.size(101.dp, 20.dp).clip(RoundedCornerShape(10.dp)).background(blue).press { vm.continueFilling() },
                             contentAlignment = Alignment.Center,
                         ) {
-                            Text("Continue filling", color = Color.White, fontSize = 11.7.sp, maxLines = 1)
+                            Text(tr("Continue filling"), color = Color.White, fontSize = 11.7.sp, maxLines = 1)
                         }
                     }
                 }

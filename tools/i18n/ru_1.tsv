@@ -1,0 +1,399 @@
+Delete	Удалить
+None	Нет
+Done	Готово
+Cancel	Отмена
+Opacity	Непрозрачность
+Reset	Сбросить
+Max	Макс.
+Size	Размер
+Duplicate	Дублировать
+Share	Поделиться
+Import	Импорт
+Clear	Очистить
+Back	Назад
+Amount	Величина
+Colors	Цвета
+This picture can't be opened.	Это изображение не удалось открыть.
+Saturation	Насыщенность
+Pressure	Нажим
+Settings	Настройки
+Rename	Переименовать
+Untitled Artwork	Безымянная работа
+This file can't be opened.	Не удалось открыть этот файл.
+Paste	Вставить
+Reference	Референс
+Adjustments	Коррекция
+Hue	Оттенок
+Brightness	Яркость
+Preview	Предпросмотр
+Zoom	Масштаб
+Scale	Масштабирование
+Rotation	Поворот
+Close	Закрыть
+The artwork couldn't be exported.	Не удалось экспортировать работу.
+Take a photo	Сделать фото
+Cut	Вырезать
+Copy	Копировать
+Gesture controls	Управление жестами
+Plugins	Плагины
+Remove	Удалить
+Stabilization	Стабилизация
+Background	Фон
+Dimensions	Размеры
+Layers	Слои
+Palettes	Палитры
+Picture	Изображение
+Importing brushes	Импорт кистей
+Importing	Импорт
+This file has no brushes in it.	В этом файле нет кистей.
+Animated GIF	Анимированный GIF
+Animated PNG	Анимированный PNG
+Animated MP4	Анимированный MP4
+Animated HEVC	Анимированный HEVC
+Canvas	Холст
+No camera app is available.	Нет приложения камеры.
+Actions	Действия
+Undo	Отменить
+Transition	Переход
+Frames per second	Кадров в секунду
+Foreground	Передний план
+Unlock	Разблокировать
+Import from Files	Импорт из файлов
+Unpin	Открепить
+Shape	Форма
+Secondary Color	Дополнительный цвет
+Stylus	Стилус
+Bleed	Растекание
+Properties	Свойства
+Metallic	Металличность
+Cards	Карточки
+Snapping	Привязка
+Backspace	Backspace
+Assisted Drawing	Помощь при рисовании
+Rectangle	Прямоугольник
+Ellipse	Эллипс
+Brush Set	Набор кистей
+This picture couldn't be used. Pick a PNG or a JPEG.	Это изображение нельзя использовать. Выберите PNG или JPEG.
+Stack	Стек
+A model can have four lights at most.	Модель может иметь не более четырёх источников света.
+Untitled	Без названия
+Frames saved to timeline	Кадры сохранены на шкале времени
+Medium	Средний
+Brush library	Библиотека кистей
+Brushes	Кисти
+The animation could not be exported.	Не удалось экспортировать анимацию.
+Adjustment applied	Коррекция применена
+the folder is gone	папка отсутствует
+Regular	Обычный
+Save to device	Сохранить на устройство
+Save to Gallery	Сохранить в галерею
+Licenses	Лицензии
+Share Log	Поделиться логом
+Time-lapse	Таймлапс
+Insert a file	Вставить файл
+Insert a photo	Вставить фото
+Copy canvas	Скопировать холст
+Page Assist	Помощник страниц
+Canvas information	Информация о холсте
+Share Image	Поделиться изображением
+Time-lapse Replay	Воспроизведение таймлапса
+Brush scaling	Масштаб кисти
+Pen buttons	Кнопки пера
+Licences	Лицензии
+Share log	Поделиться логом
+Video length	Длительность видео
+Active color	Активный цвет
+Pen button	Кнопка пера
+Pen second button	Вторая кнопка пера
+Red	Красный
+Green	Зелёный
+Blue	Синий
+Adjust	Настроить
+Distortion	Искажение
+Momentum	Инерция
+Layer	Слой
+Octaves	Октавы
+Turbulence	Турбулентность
+Additive	Аддитивное
+Single	Один
+Multi	Несколько
+Burn	Выжигание
+Perspective	Перспектива
+Fall off	Затухание
+Blur	Размытие
+Square	Квадрат
+Editing	Редактирование
+Exporting	Экспорт
+Create new set	Создать набор
+Find	Найти
+Pin	Закрепить
+Delete this brush?	Удалить эту кисть?
+Stroke path	Путь штриха
+Spacing	Интервал
+Taper	Сужение
+Tip	Наконечник
+Shape Source	Источник формы
+Grain	Зерно
+Grain Source	Источник зерна
+Blend mode	Режим наложения
+Contrast	Контраст
+Rendering	Рендеринг
+Flow	Поток
+Wet Mix	Влажное смешивание
+Lightness	Светлость
+Darkness	Темнота
+Secondary color	Дополнительный цвет
+Dynamics	Динамика
+Tilt	Наклон
+Materials	Материалы
+Roughness	Шероховатость
+Uncombine	Разъединить
+Brush Studio	Студия кистей
+Edit	Редактировать
+Back space	Backspace
+Sign here	Подпишите здесь
+Canvas Info	Информация о холсте
+Color profile	Цветовой профиль
+Selection	Выделение
+Transform	Трансформация
+Redo	Повторить
+Save	Сохранить
+Collapse	Свернуть
+Compact	Компактный
+More	Ещё
+History	История
+Move	Переместить
+Copy & Paste	Копирование и вставка
+Width	Ширина
+Height	Высота
+Millimeters	Миллиметры
+Centimeters	Сантиметры
+Inches	Дюймы
+Pixels	Пиксели
+Untitled Canvas	Безымянный холст
+Background color	Цвет фона
+Filter Layer	Слой-фильтр
+Fold	Свернуть
+Open All	Открыть все
+Collapse All	Свернуть все
+Save Layout	Сохранить раскладку
+New canvas	Новый холст
+Length	Длина
+Thickness	Толщина
+Grid size	Размер сетки
+Options	Опции
+Vertical	Вертикально
+Lock	Заблокировать
+Locked	Заблокировано
+Open	Открыть
+Environment	Окружение
+Flip Horizontal	Отразить по горизонтали
+Flip Vertical	Отразить по вертикали
+Feather	Растушёвка
+Source Library	Библиотека источников
+Design	Дизайн
+Complementary	Дополнительные
+Split Complementary	Расщеплённые дополнительные
+Analogous	Аналогичные
+Triadic	Триада
+Tetradic	Тетрада
+Automatic	Автоматически
+Freehand	От руки
+Brush	Кисть
+in front	спереди
+This file can't be read.	Не удалось прочитать этот файл.
+This plugin couldn't be removed.	Не удалось удалить плагин.
+Recording	Запись
+This sound couldn't be used.	Не удалось использовать этот звук.
+Folder	Папка
+This folder couldn't be used.	Не удалось использовать эту папку.
+This file isn't a color profile.	Этот файл не является цветовым профилем.
+Copied to paste here: the system clipboard didn't take the picture.	Скопировано для вставки здесь: системный буфер обмена не принял изображение.
+The plugin couldn't make this artwork.	Плагин не смог создать эту работу.
+Hide Submesh	Скрыть подсетку
+Show Submesh	Показать подсетку
+Lock mesh	Заблокировать меш
+Unlock mesh	Разблокировать меш
+Those meshes aren't in the same texture set	Эти меши не относятся к одному набору текстур
+Replace Material Map Content	Заменить содержимое карты материала
+opening a model	открытие модели
+This model can't be opened.	Не удалось открыть эту модель.
+Palette added.	Палитра добавлена.
+This palette can't be read.	Не удалось прочитать палитру.
+Page 1	Страница 1
+importing a PDF	импорт PDF
+This PDF can't be opened.	Не удалось открыть PDF.
+importing a PSD	импорт PSD
+This file's canvas is larger than this device can hold.	Холст этого файла слишком велик для устройства.
+This kind of PSD can't be opened.	PSD такого типа не поддерживается.
+This device's graphics can't draw the canvas.	Графика устройства не может отрисовать холст.
+This artwork can't be opened.	Не удалось открыть работу.
+The tablet took that three-finger touch: turn off its three-finger screenshot to use three fingers here.	Планшет перехватил касание тремя пальцами: отключите скриншот тремя пальцами, чтобы использовать их здесь.
+The photo couldn't be kept.	Не удалось сохранить фото.
+The signature couldn't be kept.	Не удалось сохранить подпись.
+Layer copied	Слой скопирован
+Canvas copied	Холст скопирован
+Layer cut	Слой вырезан
+Nothing is drawn there.	Там ничего не нарисовано.
+This video can't be opened.	Не удалось открыть видео.
+Snapped to	Привязано к
+a line	линии
+a polyline	полилинии
+an arc	дуге
+a curve	кривой
+an ellipse	эллипсу
+a circle	окружности
+a triangle	треугольнику
+an equilateral triangle	равностороннему треугольнику
+a quadrilateral	четырёхугольнику
+a rectangle	прямоугольнику
+a square	квадрату
+Painting	Рисование
+Smudging	Растушёвка
+Erasing	Ластик
+ with the current brush	 текущей кистью
+The time-lapse video couldn't be made.	Не удалось создать видео таймлапса.
+The time-lapse can't be read on this device.	Таймлапс нельзя прочитать на этом устройстве.
+The system clipboard didn't take the text.	Системный буфер обмена не принял текст.
+Fonts imported	Шрифты импортированы
+Font imported	Шрифт импортирован
+Text rasterized	Текст растеризован
+Layer rasterized	Слой растеризован
+This library can't be opened.	Не удалось открыть библиотеку.
+The library couldn't be renamed.	Не удалось переименовать библиотеку.
+A new library couldn't be made.	Не удалось создать библиотеку.
+The library couldn't be copied.	Не удалось скопировать библиотеку.
+The library couldn't be deleted.	Не удалось удалить библиотеку.
+The library couldn't be put back.	Не удалось восстановить библиотеку.
+This brush couldn't be shared.	Не удалось поделиться кистью.
+This brush set couldn't be shared.	Не удалось поделиться набором кистей.
+This library couldn't be shared.	Не удалось поделиться библиотекой.
+This file could not be read.	Не удалось прочитать файл.
+Brushes will be added to the library when a canvas opens.	Кисти будут добавлены в библиотеку при открытии холста.
+This library couldn't be added.	Не удалось добавить библиотеку.
+A brush file couldn't be read.	Не удалось прочитать файл кистей.
+Brushes added to the library.	Кисти добавлены в библиотеку.
+This picture couldn't be used.	Это изображение нельзя использовать.
+There's no picture to paste.	Нет изображения для вставки.
+Previous colour	Предыдущий цвет
+The picture couldn't be exported.	Не удалось экспортировать изображение.
+The palettes couldn't be kept.	Не удалось сохранить палитры.
+This picture can't be read.	Не удалось прочитать изображение.
+Palette	Палитра
+An in-between goes between two frames of one layer each, with something drawn.	Промежуточный кадр размещается между двумя кадрами по одному слою с содержимым.
+Hide layer	Скрыть слой
+Lock layer	Заблокировать слой
+Unlock Layer Group	Разблокировать группу слоёв
+Layer cleared	Слой очищен
+Part of the time-lapse is missing from the artwork.	Часть таймлапса отсутствует в работе.
+There isn't enough room on this device to import this file.	На устройстве недостаточно места для импорта файла.
+Import cancelled. No brushes were added.	Импорт отменён. Кисти не добавлены.
+Artworks	Работы
+Smart Pen	Умное перо
+Open Keyboard	Открыть клавиатуру
+Thin	Тонкий
+Light	Светлый
+Bold	Полужирный
+Black	Чёрный
+Italic	Курсив
+Couldn't save the file	Не удалось сохранить файл
+Couldn't save to Gallery without storage access	Не удалось сохранить в галерею без доступа к хранилищу
+Saved to Gallery	Сохранено в галерею
+Couldn't save to Gallery	Не удалось сохранить в галерею
+Canvas Orientation Memory	Память ориентации холста
+An artwork opens zoomed and turned as it was left.	Работа открывается с прежними масштабом и поворотом.
+Fit Canvas Inside Interface	Вписать холст в интерфейс
+A fitted canvas keeps clear of the top bar and the sidebar.	Вписанный холст не заходит под верхнюю панель и боковую панель.
+Disable Time-lapse	Отключить таймлапс
+New artworks don't record their time-lapse.	Новые работы не записывают таймлапс.
+Simplified Undos	Упрощённая отмена
+Strokes made in an adjustment undo together once it is left.	Штрихи коррекции отменяются вместе после выхода из неё.
+Maximum Speed Distance	Порог скорости
+How far the pen moves before a brush's speed dynamics count it as fast.	Расстояние, которое проходит перо, прежде чем динамика скорости кисти считает его быстрым.
+Drag and Drop export	Экспорт перетаскиванием
+Preferred file format	Предпочтительный формат файла
+Preferred image format	Предпочтительный формат изображения
+Accessibility	Доступность
+Single Touch Gestures Companion	Помощник жестов одним пальцем
+A floating bar of undo, redo, zoom, move and fit for one finger.	Плавающая панель отмены, повтора, масштаба, перемещения и вписывания для одного пальца.
+Color Description Notifications	Озвучивание цвета
+A message names the colour once it stops changing.	Сообщение называет цвет, когда он перестаёт меняться.
+Feedback Sounds	Звуки отклика
+Undo, redo, tools and panels click as they are used.	Отмена, повтор, инструменты и панели издают звук при использовании.
+Tap Assistance - Initial Touch Location Support	Помощь касанию — учёт начальной точки
+A tap lands where the finger first touched, even if it drifts before lifting.	Касание срабатывает там, где палец впервые коснулся экрана, даже если он сместился до отрыва.
+Display	Дисплей
+Wide Color	Расширенный цвет
+Display P3 canvases show their brightest colors. Turn off if the bars blur or colors look dull on this screen.	Холсты Display P3 передают самые яркие цвета. Отключите, если панели размываются или цвета выглядят тусклыми на этом экране.
+The interface font is Inter, by The Inter Project Authors, under the SIL Open Font License 1.1.	Шрифт интерфейса — Inter от авторов проекта Inter, по лицензии SIL Open Font License 1.1.
+The app keeps Lucide icons (lucide.dev), by Lucide Icons and Contributors, under the ISC License.	Приложение использует иконки Lucide (lucide.dev) от Lucide Icons и участников по лицензии ISC.
+The undo and redo icons are Google's Material Symbols (fonts.google.com/icons), under the Apache License 2.0 (its text at the end).	Иконки отмены и повтора — Material Symbols от Google (fonts.google.com/icons) по лицензии Apache 2.0 (текст в конце).
+Prefs	Настройки
+Help	Справка
+There is no time-lapse to export yet.	Пока нет таймлапса для экспорта.
+Insert a private file	Вставить приватный файл
+Insert a private photo	Вставить приватное фото
+Take a private photo	Сделать приватное фото
+Add text	Добавить текст
+Paste Private	Вставить приватно
+Crop & Resize	Обрезка и размер
+Animation Assist	Помощник анимации
+Drawing Guide	Направляющая
+Edit Drawing Guide	Редактировать направляющую
+Flip horizontal	Отразить горизонтально
+Flip vertical	Отразить вертикально
+Share Layers	Поделиться слоями
+PNG Files	Файлы PNG
+Time-lapse Recording	Запись таймлапса
+Export time-lapse video	Экспорт видео таймлапса
+Light interface	Светлый интерфейс
+Right-hand interface	Интерфейс для правой руки
+Screen	Экран
+Project canvas	Проекционный холст
+Brush cursor	Курсор кисти
+Advanced cursor settings	Дополнительные настройки курсора
+Pressure and Smoothing	Нажим и сглаживание
+Rapid undo delay	Задержка быстрой отмены
+Selection mask visibility	Видимость маски выделения
+Size & Opacity sidebar	Боковая панель размера и непрозрачности
+About ProCraft	О ProCraft
+Keyboard shortcuts	Горячие клавиши
+Advanced settings	Дополнительные настройки
+Relative to canvas	Относительно холста
+Relative to screen	Относительно экрана
+30 Seconds	30 секунд
+Full length	Полная длительность
+Purge Video?	Удалить видео?
+Purge	Удалить
+Don't Purge	Не удалять
+Share Model	Поделиться моделью
+Share Textures	Поделиться текстурами
+Show 2D texture	Показать 2D-текстуру
+Paint through mesh	Рисование сквозь меш
+Edit lighting & environment	Редактировать свет и окружение
+View in AR	Просмотр в AR
+Advanced cursor	Дополнительный курсор
+Brush cursor visibility	Видимость курсора кисти
+Show while hovering	Показывать при наведении
+Show while painting	Показывать при рисовании
+Show both	Показывать оба
+Brush outline style	Стиль контура кисти
+High contrast	Высокий контраст
+Per brush	Для каждой кисти
+Nothing imported yet. Import a .procraft-plugin file to add one.	Пока ничего не импортировано. Импортируйте файл .procraft-plugin.
+Remove this plugin?	Удалить этот плагин?
+Turn off	Выключить
+Turn on	Включить
+Edit Layout	Редактировать раскладку
+Choose	Выбрать
+Now a plugin	Теперь плагин
+Use the 64-bit version	Использовать 64-битную версию
+This is ProCraft's 32-bit version, for older tablets. This tablet runs the 64-bit one, which newer	Это 32-битная версия ProCraft для старых планшетов. Этот планшет поддерживает 64-битную версию, которую ожидает Android:
+Android expects: install the file ending in arm64.apk over this one, and your artworks stay.	установите файл с окончанием arm64.apk поверх этого, и ваши работы сохранятся.
+Releases	Релизы
+Later	Позже
+Pressure & Smoothing	Нажим и сглаживание
+Motion Filtering	Фильтрация движения
+Motion Filtering Expression	Выражение фильтрации движения
+Tip Attachment	Привязка наконечника
+App Pressure Sensitivity	Чувствительность к нажиму

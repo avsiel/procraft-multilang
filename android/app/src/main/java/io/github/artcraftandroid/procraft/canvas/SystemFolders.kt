@@ -1,5 +1,7 @@
 package io.github.artcraftandroid.procraft.canvas
 
+import io.github.artcraftandroid.procraft.i18n.tr
+
 import android.content.ContentResolver
 import android.content.Context
 import android.content.Intent
@@ -129,9 +131,9 @@ class SystemFolders(context: Context) : FolderAccess {
         } catch (e: SecurityException) {
             throw FolderException.Unreachable(e.message ?: "the folder's permission")
         } catch (e: IllegalArgumentException) {
-            throw FolderException.Unreachable(e.message ?: "the folder is gone")
+            throw FolderException.Unreachable(e.message ?: tr("the folder is gone"))
         } catch (e: java.io.FileNotFoundException) {
-            throw FolderException.Unreachable(e.message ?: "the folder is gone")
+            throw FolderException.Unreachable(e.message ?: tr("the folder is gone"))
         } catch (e: Exception) {
             throw failed(e)
         }

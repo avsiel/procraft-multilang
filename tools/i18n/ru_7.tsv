@@ -1,0 +1,71 @@
+Finger strokes smudge	Пальцем: размазывание мазков
+Pen strokes smudge	Пером: размазывание мазков
+Finger strokes smudge while □ is held down	Пальцем: размазывание при удержании □
+Pen strokes smudge while □ is held down	Пером: размазывание при удержании □
+Finger strokes erase	Пальцем: стирание мазков
+Pen strokes erase	Пером: стирание мазков
+Finger strokes erase while □ is held down	Пальцем: стирание при удержании □
+Pen strokes erase while □ is held down	Пером: стирание при удержании □
+Pen strokes erase while the pen button is held down	Стирание при удержании кнопки пера
+Pen strokes erase while the second pen button is held down	Стирание при удержании второй кнопки пера
+Turns drawing assist on or off for this layer	Включает или выключает помощника рисования для слоя
+Finger strokes follow the drawing guide	Пальцем: мазки следуют направляющей
+Pen strokes follow the drawing guide	Пером: мазки следуют направляющей
+Finger strokes follow the guide while □ is held down	Пальцем: следование направляющей при удержании □
+Pen strokes follow the guide while □ is held down	Пером: следование направляющей при удержании □
+Opens or closes the eyedropper	Открывает или закрывает пипетку
+A finger on the canvas picks a colour	Касание холста пальцем берёт цвет
+A finger picks a colour while □ is held down	Пальцем: взятие цвета при удержании □
+The pen picks a colour while □ is held down	Пером: взятие цвета при удержании □
+Opens the eyedropper	Открывает пипетку
+A finger kept still on the canvas picks a colour	Неподвижный палец на холсте берёт цвет
+Turns the last stroke into a shape	Превращает последний мазок в фигуру
+A finger touch turns the last stroke into a shape	Касание пальцем превращает мазок в фигуру
+Three fingers swiped down turn the last stroke into a shape	Свайп вниз тремя пальцами превращает мазок в фигуру
+Four fingers tapped turn the last stroke into a shape	Касание четырьмя пальцами превращает мазок в фигуру
+Opens or closes the quick menu	Открывает или закрывает быстрое меню
+A finger touch opens the quick menu	Касание пальцем открывает быстрое меню
+A finger opens the quick menu while □ is held down	Пальцем: быстрое меню при удержании □
+The pen opens the quick menu while □ is held down	Пером: быстрое меню при удержании □
+Three fingers swiped down open the quick menu	Свайп вниз тремя пальцами открывает быстрое меню
+Four fingers tapped open or close the quick menu	Касание четырьмя пальцами открывает или закрывает быстрое меню
+Opens the quick menu	Открывает быстрое меню
+A finger kept still on the canvas opens the quick menu	Неподвижный палец на холсте открывает быстрое меню
+A finger touch shows or hides the interface	Касание пальцем показывает или скрывает интерфейс
+Three fingers swiped down show or hide the interface	Свайп вниз тремя пальцами показывает или скрывает интерфейс
+Four fingers tapped show or hide the interface	Касание четырьмя пальцами показывает или скрывает интерфейс
+Shows or hides the interface	Показывает или скрывает интерфейс
+Rubbing three fingers back and forth clears the layer	Водиние тремя пальцами туда-сюда очищает слой
+Three fingers swiped down clear the layer	Свайп вниз тремя пальцами очищает слой
+Four fingers tapped clear the layer	Касание четырьмя пальцами очищает слой
+Clears the layer	Очищает слой
+A finger kept still on the canvas clears the layer	Неподвижный палец на холсте очищает слой
+Opens the copy and paste menu	Открывает меню копирования и вставки
+A finger touch opens the copy and paste menu	Касание пальцем открывает меню копирования и вставки
+A finger opens the copy and paste menu while □ is held down	Пальцем: меню копирования при удержании □
+The pen opens the copy and paste menu while □ is held down	Пером: меню копирования при удержании □
+Three fingers swiped down open the copy and paste menu	Свайп вниз тремя пальцами открывает меню копирования
+Four fingers tapped open the copy and paste menu	Касание четырьмя пальцами открывает меню копирования
+A finger kept still on the canvas opens the copy and paste menu	Неподвижный палец открывает меню копирования
+A finger touch picks the layer drawn there	Касание пальцем выбирает слой под ним
+A finger picks the layer drawn there while □ is held down	Пальцем: выбор слоя при удержании □
+The pen picks the layer drawn there while □ is held down	Пером: выбор слоя при удержании □
+Picks the layer drawn under the pen	Выбирает слой под пером
+A finger kept still picks the layer drawn there	Неподвижный палец выбирает слой под ним
+Draw and hold	Рисовать и удерживать
+Pausing at the end of a stroke turns it into a shape	Пауза в конце мазка превращает его в фигуру
+Automatic Full Screen	Автоматический полный экран
+The interface steps aside while you paint	Интерфейс убирается во время рисования
+While the pen hovers, drag a finger for opacity and pinch for size	При наведении пера: палец — непрозрачность, щипок — размер
+Painting with a finger	Рисование пальцем
+One finger paints as the pen does	Один палец рисует как перо
+Move the canvas with one finger	Перемещение холста одним пальцем
+One finger drags the canvas instead of painting; the pen still paints	Один палец двигает холст вместо рисования; перо рисует
+Disable undo and redo gestures	Отключить жесты отмены и повтора
+Two- and three-finger taps leave the history alone	Касания двумя и тремя пальцами не меняют историю
+Rotate with pinch zoom	Поворот вместе с масштабированием щипком
+Two fingers turn the canvas as they zoom it	Два пальца поворачивают холст при масштабировании
+Turn Liquify with the pen	Поворот в «Пластике» пером
+Rolling the pen's barrel turns Liquify's twirl	Прокрутка пера вращает завихрение в «Пластике»
+3D painting with a finger	Рисование по 3D-модели пальцем
+A finger paints a model; with □ held it turns it	Палец рисует по модели; с удержанием □ поворачивает её

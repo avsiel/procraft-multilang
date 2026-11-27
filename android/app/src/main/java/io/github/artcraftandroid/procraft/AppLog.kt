@@ -1,5 +1,7 @@
 package io.github.artcraftandroid.procraft
 
+import io.github.artcraftandroid.procraft.i18n.tr
+
 import android.app.ActivityManager
 import android.app.ApplicationExitInfo
 import android.content.Context
@@ -206,7 +208,7 @@ object AppLog {
     }
 
     private fun importanceWords(importance: Int): String = when (importance) {
-        ActivityManager.RunningAppProcessInfo.IMPORTANCE_FOREGROUND -> "in front"
+        ActivityManager.RunningAppProcessInfo.IMPORTANCE_FOREGROUND -> tr("in front")
         ActivityManager.RunningAppProcessInfo.IMPORTANCE_FOREGROUND_SERVICE -> "a foreground service"
         ActivityManager.RunningAppProcessInfo.IMPORTANCE_VISIBLE -> "visible"
         ActivityManager.RunningAppProcessInfo.IMPORTANCE_PERCEPTIBLE -> "perceptible"

@@ -24,6 +24,7 @@ object TextRenderer {
     class Style(val name: String, val weight: Int, val italic: Boolean)
 
     val styles: List<Style> = io.github.artcraftandroid.procraft.core.textStyles().map { name ->
+        // names come from the core: they are keys, not interface text
         val weight = when (name.substringBefore(' ')) {
             "Thin" -> 100
             "Light" -> 300

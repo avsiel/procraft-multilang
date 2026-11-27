@@ -1,5 +1,7 @@
 package io.github.artcraftandroid.procraft.ui
 
+import io.github.artcraftandroid.procraft.i18n.tr
+
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.layout.Arrangement
@@ -281,7 +283,7 @@ private fun MenusPopover(
             .clip(RoundedCornerShape(PickerCorner)).background(PickerFill).pointerInput(Unit) { detectTapGestures { } },
     ) {
         Text(
-            "QuickMenu", color = PickerTitleInk, fontSize = 19.3.sp, fontWeight = FontWeight.Bold, maxLines = 1,
+            tr("QuickMenu"), color = PickerTitleInk, fontSize = 19.3.sp, fontWeight = FontWeight.Bold, maxLines = 1,
             modifier = Modifier.padding(start = 21.dp, top = 16.dp),
         )
         // the plus, its bars' ends round
@@ -370,7 +372,7 @@ private fun MenusPopover(
                             },
                         contentAlignment = Alignment.Center,
                     ) {
-                        Text("Delete", color = Color.White, fontSize = 13.sp, fontWeight = FontWeight.SemiBold, maxLines = 1)
+                        Text(tr("Delete"), color = Color.White, fontSize = 13.sp, fontWeight = FontWeight.SemiBold, maxLines = 1)
                     }
                     Box(
                         Modifier.offset { androidx.compose.ui.unit.IntOffset(offset.roundToInt(), 0) }.fillMaxSize()
@@ -435,15 +437,15 @@ private fun ActionPicker(
     // the page's title, where its way back goes, its rows and the one blue (in a list of its own,
     // the button's, else the first)
     val (title, back) = when (page) {
-        PickerPage.ACTIONS -> "Set Action" to null
-        PickerPage.ADJUSTMENTS -> "Adjustments" to PickerPage.ACTIONS
-        PickerPage.BRUSH_SETS -> "Brush Set" to PickerPage.ACTIONS
-        PickerPage.BRUSHES -> "Brushes" to PickerPage.BRUSH_SETS
+        PickerPage.ACTIONS -> tr("Set Action") to null
+        PickerPage.ADJUSTMENTS -> tr("Adjustments") to PickerPage.ACTIONS
+        PickerPage.BRUSH_SETS -> tr("Brush Set") to PickerPage.ACTIONS
+        PickerPage.BRUSHES -> tr("Brushes") to PickerPage.BRUSH_SETS
     }
     val rows: List<PickerRow> = when (page) {
         PickerPage.ACTIONS -> QuickAction.LISTED.map { a ->
             when (a) {
-                null -> PickerRow("Adjustments", true) { page = PickerPage.ADJUSTMENTS }
+                null -> PickerRow(tr("Adjustments"), true) { page = PickerPage.ADJUSTMENTS }
                 QuickAction.BRUSHES -> PickerRow(a.label, true) {
                     set = brush?.set?.toInt() ?: 0
                     page = PickerPage.BRUSH_SETS
@@ -477,7 +479,7 @@ private fun ActionPicker(
             verticalAlignment = Alignment.Top,
         ) {
             if (back != null) {
-                Icon(PcIcons.ChevronLeft, contentDescription = "Back", tint = PickerTitleInk, modifier = Modifier.size(24.dp))
+                Icon(PcIcons.ChevronLeft, contentDescription = tr("Back"), tint = PickerTitleInk, modifier = Modifier.size(24.dp))
                 Spacer(Modifier.width(4.dp))
             }
             Text(title, color = PickerTitleInk, fontSize = 19.3.sp, fontWeight = FontWeight.Bold, maxLines = 1)

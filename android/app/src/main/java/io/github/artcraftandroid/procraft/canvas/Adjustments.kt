@@ -5,6 +5,7 @@ import io.github.artcraftandroid.procraft.core.adjustmentGroups
 import io.github.artcraftandroid.procraft.core.adjustmentLabel
 import io.github.artcraftandroid.procraft.core.adjustmentPaintable
 import io.github.artcraftandroid.procraft.core.adjustmentSwiped
+import io.github.artcraftandroid.procraft.i18n.tr
 
 // The Adjustments menu: each adjustment's name, group, and whether it is swiped or painted on are
 // the core's (adjust_menu.rs).
@@ -12,7 +13,7 @@ import io.github.artcraftandroid.procraft.core.adjustmentSwiped
 private val labels: Map<Adjustment, String> by lazy { Adjustment.entries.associateWith { adjustmentLabel(it) } }
 private val menuGroups: List<List<Adjustment>> by lazy { adjustmentGroups() }
 
-val Adjustment.label: String get() = labels.getValue(this)
+val Adjustment.label: String get() = tr(labels.getValue(this))
 
 /** Its one amount is dragged across the canvas. */
 val Adjustment.swiped: Boolean get() = adjustmentSwiped(this)

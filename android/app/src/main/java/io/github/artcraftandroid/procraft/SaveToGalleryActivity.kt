@@ -1,5 +1,7 @@
 package io.github.artcraftandroid.procraft
 
+import io.github.artcraftandroid.procraft.i18n.tr
+
 import android.Manifest
 import android.content.ContentValues
 import android.content.Context
@@ -31,13 +33,14 @@ class SaveToGalleryActivity : ComponentActivity() {
         if (granted) {
             save()
         } else {
-            Toast.makeText(applicationContext, "Couldn't save to Gallery without storage access", Toast.LENGTH_LONG).show()
+            Toast.makeText(applicationContext, tr("Couldn't save to Gallery without storage access"), Toast.LENGTH_LONG).show()
             finish()
         }
     }
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        io.github.artcraftandroid.procraft.i18n.Russian.init(this)
         if (savedInstanceState != null) return
         when {
             files.isEmpty() -> finish()
@@ -63,9 +66,9 @@ class SaveToGalleryActivity : ComponentActivity() {
             }
             runOnUiThread {
                 val text = when {
-                    saved == files.size && saved == 1 -> "Saved to Gallery"
+                    saved == files.size && saved == 1 -> tr("Saved to Gallery")
                     saved == files.size -> "$saved saved to Gallery"
-                    saved == 0 -> "Couldn't save to Gallery"
+                    saved == 0 -> tr("Couldn't save to Gallery")
                     else -> "Saved $saved of ${files.size} to Gallery"
                 }
                 Toast.makeText(app, text, if (saved == files.size) Toast.LENGTH_SHORT else Toast.LENGTH_LONG).show()

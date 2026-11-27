@@ -25,6 +25,7 @@ import io.github.artcraftandroid.procraft.canvas.KeysTold
 import io.github.artcraftandroid.procraft.canvas.maybePenKeys
 import io.github.artcraftandroid.procraft.canvas.penKeyButton
 import io.github.artcraftandroid.procraft.canvas.pointerKindOf
+import io.github.artcraftandroid.procraft.i18n.tr
 import kotlinx.coroutines.launch
 import io.github.artcraftandroid.procraft.ui.AppRoot
 
@@ -67,6 +68,8 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         // the log's file first, so that what follows is in it
         AppLog.start(this)
+        // Russian interface: system language on first launch, then the choice kept in prefs
+        io.github.artcraftandroid.procraft.i18n.Russian.init(this)
         // which graphics backend the app is trying, kept before the model (made at its first use
         // below) makes the GPU device: a driver that crashes the app then sends the next start to
         // the next backend (one that drew is trusted until the app or the system is updated); and
@@ -275,10 +278,10 @@ class MainActivity : ComponentActivity() {
             val items = group.rows.flatMap { row ->
                 row.combos.mapNotNull { c ->
                     val (code, modifiers) = systemShortcutKeys(c.key, c.command, c.shift, c.alt) ?: return@mapNotNull null
-                    android.view.KeyboardShortcutInfo(row.does, code, modifiers)
+                    android.view.KeyboardShortcutInfo(tr(row.does), code, modifiers)
                 }
             }
-            if (items.isNotEmpty()) data.add(android.view.KeyboardShortcutGroup(group.heading, items))
+            if (items.isNotEmpty()) data.add(android.view.KeyboardShortcutGroup(tr(group.heading), items))
         }
     }
 
