@@ -1,214 +1,199 @@
 <p align="center">
-  <img src="assets/app-icon/procraft-1024.png" alt="ProCraft's app icon: a paintbrush in a warm-to-cool blend on a black tile" width="128">
+  <img src="assets/app-icon/procraft-1024.png" alt="Значок приложения ProCraft: кисть с переходом от тёплых цветов к холодным на чёрной плитке" width="128">
 </p>
 
 <h1 align="center">ProCraft</h1>
 
 <p align="center">
-  <b>An open-source painting app for Android tablets, Windows and Linux, with its own Rust engine and GPU renderer: a Kotlin/Jetpack Compose UI on Android, the same interface in egui on the desktop.</b><br>
-  Pressure-sensitive brushes, layers with blend modes, adjustments, selection and transform, animation and 3D painting, written from scratch.
+  <b>Приложение для рисования с открытым исходным кодом для планшетов на Android с собственным движком на Rust и GPU-рендерером. Интерфейс написан на Kotlin/Jetpack Compose.</b><br>
+  Кисти с чувствительностью к нажатию, слои с режимами наложения, коррекции, выделение и трансформирование, анимация и 3D-рисование — всё написано с нуля.
+</p>
+
+> **Неофициальный форк / Unofficial fork.** Это русская сборка ProCraft для Android, не связанная с ArtCraft Team. Оригинал: [artcraft-android/procraft](https://github.com/artcraft-android/procraft). APK: [Releases этого форка](https://github.com/avsiel/procraft/releases). Пакет `io.github.artcraftandroid.procraft.ru` ставится рядом с официальным. Исходный код распространяется по лицензии MIT OR Apache-2.0; файлы `LICENSE-MIT`, `LICENSE-APACHE`, `NOTICE` и `ATTRIBUTION.md` сохранены.
+
+<p align="center">
+  <a href="https://github.com/avsiel/procraft/releases"><img src="https://raw.githubusercontent.com/Kunzisoft/Github-badge/main/get-it-on-github.png" alt="Скачать с GitHub" height="60"></a>
+  <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/avsiel/procraft"><img src="https://raw.githubusercontent.com/ImranR98/Obtainium/main/assets/graphics/badge_obtainium.png" alt="Получить через Obtainium" height="60"></a>
+  <a href="https://discord.gg/gypGes3Uca"><img src="docs/images/discord-badge.svg" alt="Discord оригинального проекта" height="60"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/artcraft-android/procraft/releases"><img src="https://raw.githubusercontent.com/Kunzisoft/Github-badge/main/get-it-on-github.png" alt="Get it on GitHub" height="60"></a>
-  <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/artcraft-android/procraft"><img src="https://raw.githubusercontent.com/ImranR98/Obtainium/main/assets/graphics/badge_obtainium.png" alt="Get it on Obtainium" height="60"></a>
-  <a href="https://discord.gg/gypGes3Uca"><img src="docs/images/discord-badge.svg" alt="Join us on Discord" height="60"></a>
+  <a href="https://discord.gg/gypGes3Uca"><img alt="Discord: сообщество оригинального проекта" src="https://img.shields.io/badge/Discord-join%20the%20community-5865F2?style=flat&logo=discord&logoColor=white"></a>
+  <img alt="Движок на Rust" src="https://img.shields.io/badge/engine-Rust-lightblue?style=flat&logo=rust&logoColor=white">
+  <img alt="GPU-рендерер: wgpu" src="https://img.shields.io/badge/renderer-wgpu-lightblue?style=flat">
+  <img alt="Kotlin и Jetpack Compose" src="https://img.shields.io/badge/UI-Kotlin%20%C2%B7%20Jetpack%20Compose-blue?style=flat">
+  <img alt="Минимум: Android 8 (API 26)" src="https://img.shields.io/badge/min-Android%208%20%28API%2026%29-blue?style=flat">
+  <img alt="Целевая версия: Android 16 (API 36)" src="https://img.shields.io/badge/target-Android%2016%20%28API%2036%29-blue?style=flat">
+  <img alt="Лицензия: MIT OR Apache-2.0" src="https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue?style=flat">
+  <img alt="Статус: бета" src="https://img.shields.io/badge/status-beta-lightblue?style=flat">
 </p>
 
 <p align="center">
-  <a href="https://discord.gg/gypGes3Uca"><img alt="Discord: join the community" src="https://img.shields.io/badge/Discord-join%20the%20community-5865F2?style=flat&logo=discord&logoColor=white"></a>
-  <img alt="Rust engine" src="https://img.shields.io/badge/engine-Rust-lightblue?style=flat&logo=rust&logoColor=white">
-  <img alt="GPU renderer: wgpu" src="https://img.shields.io/badge/renderer-wgpu-lightblue?style=flat">
-  <img alt="Kotlin and Jetpack Compose" src="https://img.shields.io/badge/UI-Kotlin%20%C2%B7%20Jetpack%20Compose-blue?style=flat">
-  <img alt="Minimum: Android 8 (API 26)" src="https://img.shields.io/badge/min-Android%208%20%28API%2026%29-blue?style=flat">
-  <img alt="Target: Android 16 (API 36)" src="https://img.shields.io/badge/target-Android%2016%20%28API%2036%29-blue?style=flat">
-  <img alt="License: MIT OR Apache-2.0" src="https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue?style=flat">
-  <img alt="Desktop: Windows and Linux" src="https://img.shields.io/badge/desktop-Windows%20%C2%B7%20Linux-blue?style=flat">
-  <img alt="Status: beta" src="https://img.shields.io/badge/status-beta-lightblue?style=flat">
+  <sub>Скачивайте из <a href="https://github.com/avsiel/procraft/releases">Releases</a>: для установки на Android нужен <code>arm64</code>
 </p>
 
 <p align="center">
-  <sub>From <a href="https://github.com/artcraft-android/procraft/releases">Releases</a>: Android tablets take the <code>arm64.apk</code> (the <code>legacy-armeabi-v7a.apk</code> is only for older 32-bit tablets), or Obtainium, for updates; Windows the <code>windows-x64</code> <code>.msi</code> installer or portable <code>.zip</code> (the <code>windows-arm64</code> ones are only for ARM laptops, such as Snapdragon ones: any other PC says "This app can't run on your PC"); Linux the <code>.AppImage</code>, the <code>.deb</code> or the <code>.tar.gz</code> (videos and PDFs there use the system's <code>ffmpeg</code> and <code>poppler-utils</code>); iPads the <code>ipados-unsigned.ipa</code>, with a sideloading tool (<a href="#installing-on-an-ipad">how</a>).</sub>
-</p>
-
-<p align="center">
-  <a href="#painting">Painting</a> ·
-  <a href="#layers-and-colour">Layers &amp; colour</a> ·
-  <a href="#adjustments-and-transform">Adjustments &amp; transform</a> ·
-  <a href="#actions">Actions</a> ·
-  <a href="#planned-features">Planned features</a> ·
-  <a href="#building-instructions">Building</a>
+  <a href="#рисование">Рисование</a> ·
+  <a href="#слои-и-цвет">Слои и цвет</a> ·
+  <a href="#коррекции-и-трансформирование">Коррекции и трансформирование</a> ·
+  <a href="#действия">Действия</a> ·
+  <a href="#запланированные-функции">Запланированные функции</a> ·
+  <a href="#сборка">Сборка</a>
 </p>
 
 <br>
 
 <p align="center">
-  <img src="docs/images/demo.webp" alt="Dusk painted in ProCraft from a blank canvas, at a person's pace: the Soft Airbrush picked in the brush library and its size set; colours picked on the Classic square; the sky filled indigo by dragging the colour onto the canvas and airbrushed in bands of purple, magenta, orange and gold; a new layer for a glow and one for the sun, a circle that snaps round and is filled; two ranges of hills outlined and filled; pines and birds inked; stars airbrushed and made to glow with Bloom; the Layers panel opened on its seven layers" width="100%">
+  <img src="docs/images/demo.webp" alt="Картина «Сумерки», нарисованная в ProCraft с пустого холста в человеческом темпе: в библиотеке кистей выбран мягкий аэрограф и задан его размер; цвета выбраны на квадрате «Классика»; небо залито индиго перетаскиванием цвета на холст и прописано аэрографом полосами фиолетового, пурпурного, оранжевого и золотого; новый слой для свечения и ещё один для солнца — круга, который выравнивается и заливается; две гряды холмов обведены и залиты; тушью нарисованы сосны и птицы; звёзды нанесены аэрографом и заставлены светиться с помощью свечения; открыта панель слоёв с семью слоями" width="100%">
   <br>
-  <sub><b>Dusk</b>, painted from a blank canvas on a Lenovo Legion Tab: the brush library, the colour picker, the layers, a sun snapped round and filled, hills filled the same way, pines, stars with Bloom. About 1:20; the <a href="docs/images/demo.mp4">full video</a> (MP4, 2:21) shows every menu at close to real speed. Every stroke is a pen stroke with pressure, eased in and out, played by the <a href="tools/showcase">demo script</a>.</sub>
+  <sub><b>«Сумерки»</b> (Dusk), нарисованные с пустого холста на Lenovo Legion Tab: библиотека кистей, выбор цвета, слои, выровненное в круг и залитое солнце, залитые так же холмы, сосны, звёзды со свечением. Длится около 1:20; <a href="docs/images/demo.mp4">полное видео</a> (MP4, 2:21) показывает все меню со скоростью, близкой к реальной. Каждый штрих — это штрих пером с нажимом, плавно начатый и законченный, воспроизведённый <a href="tools/showcase">демо-скриптом</a>.</sub>
 </p>
 
 <br>
 
 <p align="center">
-  <img src="docs/images/canvas.jpg" alt="The finished Dusk on the canvas: a sky from deep indigo through purple, magenta and orange to gold, a pale sun with a soft glow, birds, two ranges of purple hills with dark pines, and stars; the top bar with Gallery and the tools, and the sidebar with the size and opacity sliders, undo and redo" width="100%">
+  <img src="docs/images/canvas.jpg" alt="Готовые «Сумерки» на холсте: небо от тёмного индиго через фиолетовый, пурпурный и оранжевый к золотому, бледное солнце с мягким свечением, птицы, две гряды фиолетовых холмов с тёмными соснами и звёзды; верхняя панель с галереей и инструментами и боковая панель с ползунками размера и непрозрачности, отменой и повтором" width="100%">
   <br>
-  <sub>The canvas: the tools along the top, size and opacity in the sidebar, the whole screen for the painting.</sub>
+  <sub>Холст: инструменты сверху, размер и непрозрачность на боковой панели, весь экран — для рисунка.</sub>
 </p>
 
 <br>
 
-## Painting
+## Рисование
 
 <table>
 <tr>
-<td width="50%"><img src="docs/images/brushes.jpg" alt="The Brush library over Dusk: the sets Sketching, Inking, Drawing, Painting (chosen), Watercolour, Calligraphy, Airbrushing, Spray Paint, Charcoals, Textures and Abstract, each with its icon, and the Painting set's brushes with a preview stroke each"><br><sub>The brush library: eleven sets of our own brushes, each previewed with a stroke.</sub></td>
-<td width="50%"><img src="docs/images/studio.jpg" alt="The Brush Studio on Round Brush: the tabs from Stroke path to About this brush, the Shape tab with its shape source and input style, and the Drawing Pad with a pressure scribble"><br><sub>The Brush Studio: stroke path, stabilization, taper, shape, grain, rendering, wet mix, colour dynamics and more, tried out on the drawing pad.</sub></td>
+<td width="50%"><img src="docs/images/brushes.jpg" alt="Библиотека кистей поверх «Сумерек»: наборы «Скетчинг», «Тушь», «Рисунок», «Живопись» (выбран), «Акварель», «Каллиграфия», «Аэрография», «Баллончик», «Уголь», «Текстуры» и «Абстракция», каждый со своим значком, а также кисти набора «Живопись» с образцом штриха"><br><sub>Библиотека кистей: одиннадцать наборов собственных кистей, у каждой есть образец штриха.</sub></td>
+<td width="50%"><img src="docs/images/studio.jpg" alt="Студия кистей с открытой круглой кистью: вкладки от «Траектория штриха» до «О кисти», вкладка «Форма» с источником формы и стилем ввода и поле для пробы с росчерком с нажимом"><br><sub>Студия кистей: траектория штриха, стабилизация, сужение, форма, зерно, рендеринг, мокрое смешивание, динамика цвета и многое другое — всё можно сразу проверить на поле для пробы.</sub></td>
 </tr>
 </table>
 
 <br>
 
-## Brush files
+## Файлы кистей
 
-Brushes come in from a file manager (open with ProCraft) or from the brush library's **+ › Add from File**.
+Кисти можно импортировать из файлового менеджера («Открыть с помощью» ProCraft) или из библиотеки кистей: **+ › Добавить из файла**.
 
-| File Type | Parsing Method | Plugin Engine Support |
+| Тип файла | Способ обработки | Поддержка движка-плагина |
 |---|---|---|
-| `.brush`, `.brushset`, `.brushlibrary` | read as they are, every setting kept; edited in the Brush Studio | not needed |
-| `.abr` (Photoshop) | tips, textures and dynamics made into ProCraft brushes | not yet |
-| `.gbr`, `.gih`, `.vbr` (GIMP) | tips (each image of a pipe, the shape of a generated brush) made into ProCraft brushes | not yet |
-| `.kpp`, `.bundle` (Krita) | made into ProCraft brushes | **Krita brushes** plugin: drawn as Krita draws them, with a Krita brush studio of its own |
-| `.sut`, `.sutg` (Clip Studio Paint) | made into ProCraft brushes; textures it keeps encrypted come in as their previews | not yet |
+| `.brush`, `.brushset`, `.brushlibrary` | читаются как есть, все настройки сохраняются; редактируются в студии кистей | не требуется |
+| `.abr` (Photoshop) | отпечатки, текстуры и динамика преобразуются в кисти ProCraft | пока нет |
+| `.gbr`, `.gih`, `.vbr` (GIMP) | отпечатки (каждое изображение анимированной кисти, форма параметрической кисти) преобразуются в кисти ProCraft | пока нет |
+| `.kpp`, `.bundle` (Krita) | преобразуются в кисти ProCraft | плагин **Krita brushes**: рисует так же, как Krita, и имеет собственную студию кистей Krita |
+| `.sut`, `.sutg` (Clip Studio Paint) | преобразуются в кисти ProCraft; текстуры, которые хранятся в зашифрованном виде, импортируются как их превью | пока нет |
 
-<sub>A brush made from another app's file keeps its look as closely as ProCraft's engine allows; a plugin engine draws it the way that app does. Plugins are off until you turn them on in Prefs › Plugins.</sub>
+<sub>Кисть, созданная из файла другого приложения, сохраняет свой вид настолько точно, насколько позволяет движок ProCraft; движок-плагин рисует ею так же, как то приложение. Плагины отключены, пока вы не включите их в разделе «Настройки › Плагины».</sub>
 
 <br>
 
-## Layers and colour
+## Слои и цвет
 
 <table>
 <tr>
-<td width="50%"><img src="docs/images/layers.jpg" alt="The Layers panel over Dusk: seven layers, each with its thumbnail (stars, pines, the near and far hills, the sun, its glow and the sky), their blend mode letters and visibility boxes, and the background colour"><br><sub>Layers with blend modes, opacity, alpha lock, clipping masks, masks and groups. Layers past what the GPU holds are kept compressed, so artworks with hundreds of layers open and paint smoothly.</sub></td>
-<td width="50%"><img src="docs/images/colour.jpg" alt="The Colors panel on its Disc tab: a hue ring around a saturation and brightness disc, the current and previous colours, and the Classic, Harmony, Value and Palettes tabs"><br><sub>Colour: disc, classic, harmony, value (with hex) and palettes.</sub></td>
+<td width="50%"><img src="docs/images/layers.jpg" alt="Панель слоёв поверх «Сумерек»: семь слоёв с миниатюрами (звёзды, сосны, ближние и дальние холмы, солнце, его свечение и небо), буквенными обозначениями режимов наложения и флажками видимости, а также цвет фона"><br><sub>Слои с режимами наложения, непрозрачностью, альфа-замком, обтравочными масками, масками и группами. Слои, не помещающиеся в память GPU, хранятся в сжатом виде, поэтому работы с сотнями слоёв открываются и рисуются плавно.</sub></td>
+<td width="50%"><img src="docs/images/colour.jpg" alt="Панель «Цвета» на вкладке «Диск»: цветовое кольцо вокруг диска насыщенности и яркости, текущий и предыдущий цвета и вкладки «Классика», «Гармония», «Значения» и «Палитры»"><br><sub>Цвет: диск, классика, гармония, значения (включая HEX) и палитры.</sub></td>
 </tr>
 </table>
 
 <br>
 
-## Adjustments and transform
+## Коррекции и трансформирование
 
 <table>
 <tr>
-<td width="50%"><img src="docs/images/adjust.jpg" alt="Hue, Saturation, Brightness on Dusk's sky: the hue moved to 40 percent turns the sky blue at the top and pink at the horizon, with the Hue, Saturation and Brightness sliders below"><br><sub>Hue, saturation, brightness on the sky layer, live. Also colour balance, curves, gradient map, blurs, noise, sharpen, bloom, glitch, halftone, chromatic aberration, liquify and clone, on the layer or painted on.</sub></td>
-<td width="50%"><img src="docs/images/transform.jpg" alt="Transform in Warp on the sun layer: a mesh with corner handles over the sun, and the toolbar with Freeform, Uniform, Distort and Warp, then Advanced Mesh, Flip Horizontal, Flip Vertical, Rotate 45, Fit to Canvas, Bilinear and Reset"><br><sub>Transform: freeform, uniform, distort and warp, with snapping. Selection: automatic, freehand, rectangle and ellipse, with feather.</sub></td>
+<td width="50%"><img src="docs/images/adjust.jpg" alt="Коррекция «Тон, насыщенность, яркость» на небе «Сумерек»: тон сдвинут на 40 процентов, и небо стало голубым сверху и розовым у горизонта; ниже расположены ползунки тона, насыщенности и яркости"><br><sub>Тон, насыщенность и яркость слоя неба в реальном времени. А также цветовой баланс, кривые, карта градиента, размытия, шум, резкость, свечение, глитч, полутона, хроматическая аберрация, пластика и клонирование — на весь слой или кистью.</sub></td>
+<td width="50%"><img src="docs/images/transform.jpg" alt="Трансформирование слоя солнца в режиме деформации: сетка с угловыми маркерами поверх солнца и панель инструментов с режимами «Свободно», «Пропорционально», «Искажение» и «Деформация», затем «Расширенная сетка», «Отразить по горизонтали», «Отразить по вертикали», «Повернуть на 45°», «По размеру холста», «Билинейная» и «Сброс»"><br><sub>Трансформирование: свободное, пропорциональное, искажение и деформация, с привязкой. Выделение: автоматическое, от руки, прямоугольником и эллипсом, с растушёвкой.</sub></td>
 </tr>
 </table>
 
 <br>
 
-## Actions
+## Действия
 
 <p align="center">
-  <img src="docs/images/actions.jpg" alt="The Actions panel on its Canvas tab over Dusk: Crop and Resize, the Animation Assist, Page Assist, Drawing Guide and Reference switches, Edit Drawing Guide, Flip horizontal, Flip vertical and Canvas information, under the Add, Canvas, Share, Video, Prefs and Help tabs" width="100%">
+  <img src="docs/images/actions.jpg" alt="Панель «Действия» на вкладке «Холст» поверх «Сумерек»: «Кадрировать и изменить размер», переключатели «Помощник анимации», «Помощник страниц», «Направляющие» и «Референс», «Изменить направляющие», «Отразить по горизонтали», «Отразить по вертикали» и «Информация о холсте» под вкладками «Добавить», «Холст», «Поделиться», «Видео», «Настройки» и «Справка»" width="100%">
   <br>
-  <sub>Actions: add files, photos and text; the canvas, its guides and assists; share as PNG, JPEG, PSD, PDF, TIFF, GIF or MP4; a time-lapse of every artwork; preferences and gesture controls.</sub>
+  <sub>Действия: добавление файлов, фото и текста; холст, его направляющие и помощники; экспорт в PNG, JPEG, PSD, PDF, TIFF, GIF или MP4; таймлапс каждой работы; настройки и управление жестами.</sub>
 </p>
 
 <br>
 
-## Planned features
+## Запланированные функции
 
-ProCraft is in beta, on Android tablets, on the desktop (Windows and Linux) and on the iPad.
+ProCraft находится в стадии бета-тестирования. Этот форк предназначен только для планшетов на Android.
 
-| Area | Status |
+| Область | Статус |
 |---|---|
-| Canvas: the top bar, the sidebar (size, opacity, modify, undo, redo), full screen, gestures (pinch, rotate, quick fit, two- and three-finger taps, scrub to clear) | ✅ |
-| Brush engine: shape and grain sources, stroke path, stabilization, taper, rendering and glazes, wet mix, colour dynamics, pen pressure and tilt; the library and the Brush Studio | ✅ |
-| Layers: blend modes, opacity, alpha lock, clipping masks, masks, groups, merge, the reference layer; large artworks kept compressed off the GPU | ✅ |
-| Colour: disc, classic, harmony, value and palettes; history; eyedropper; filling by dragging the colour onto the canvas | ✅ |
-| Adjustments, each with its toolbar, on the layer or painted on | ✅ |
-| Selection (automatic, freehand, shapes, feather) and transform (freeform, uniform, distort, warp, snapping) | ✅ |
-| Shapes that snap clean, drawing guides and drawing assist (2D, isometric, perspective, symmetry), text | ✅ |
-| Animation and page assists, the reference window | ✅ |
-| Gallery: stacks, new-canvas presets, import and share (PNG, JPEG, PSD, PDF, TIFF, GIF, MP4), time-lapse | 🚧 nearly done |
-| 3D painting: OBJ and USDZ models, texture sets, painting on the mesh, lights and environments | 🚧 |
-| Desktop: Windows and Linux, the same interface with a mouse, a pen tablet and keyboard shortcuts; an installer, an AppImage and a .deb | 🚧 beta |
-| iPad: the same app in SwiftUI over the shared engine, with the Apple Pencil's hover, squeeze and barrel roll; an unsigned .ipa to sideload | 🚧 beta |
-| Plugins: `.procraft-plugin` files you import in Prefs › Plugins, each off until you turn it on and gone without a trace when you turn it off. Filters (a few lines of WGSL, under Adjustments) and sandboxed WebAssembly that changes how the app behaves, such as Interface, Touch offset and ColorDrop tools. How to write one: [docs/plugins.md](docs/plugins.md) | ✅ |
-| More for plugins: buttons that change the artwork (asking permission first), panels of their own, the colour picker drawn their way, kinds of artwork and of layer of their own, such as Vector layers | ✅ |
-| Brush engines in plugins: brush files another app's engine draws, drawn by a plugin as that app draws them, with a brush studio of its own, such as Krita brushes (Krita's pixel brush) | 🚧 |
-| Phones: their own app, ProCraft Pocket (this one is for tablets) | ⬜ |
+| Холст: верхняя панель, боковая панель (размер, непрозрачность, модификатор, отмена, повтор), полноэкранный режим, жесты (щипок, поворот, быстрое вписывание, касания двумя и тремя пальцами, очистка протиранием) | ✅ |
+| Движок кистей: источники формы и зерна, траектория штриха, стабилизация, сужение, рендеринг и лессировки, мокрое смешивание, динамика цвета, нажим и наклон пера; библиотека и студия кистей | ✅ |
+| Слои: режимы наложения, непрозрачность, альфа-замок, обтравочные маски, маски, группы, объединение, референсный слой; большие работы хранятся в сжатом виде вне памяти GPU | ✅ |
+| Цвет: диск, классика, гармония, значения и палитры; история; пипетка; заливка перетаскиванием цвета на холст | ✅ |
+| Коррекции, каждая со своей панелью инструментов, на весь слой или кистью | ✅ |
+| Выделение (автоматическое, от руки, фигурами, растушёвка) и трансформирование (свободное, пропорциональное, искажение, деформация, привязка) | ✅ |
+| Автоматическое выравнивание фигур, направляющие и помощник рисования (2D, изометрия, перспектива, симметрия), текст | ✅ |
+| Помощники анимации и страниц, окно референса | ✅ |
+| Галерея: стопки, шаблоны новых холстов, импорт и экспорт (PNG, JPEG, PSD, PDF, TIFF, GIF, MP4), таймлапс | 🚧 почти готово |
+| 3D-рисование: модели OBJ и USDZ, наборы текстур, рисование по сетке модели, освещение и окружения | 🚧 |
+| Плагины: файлы `.procraft-plugin`, импортируемые в разделе «Настройки › Плагины»; каждый отключён, пока вы его не включите, а после отключения не оставляет следов. Фильтры (несколько строк WGSL, в разделе «Коррекции») и изолированный WebAssembly, меняющий поведение приложения: например, «Интерфейс», «Смещение касания» и инструменты ColorDrop. Как написать плагин: [docs/plugins.md](docs/plugins.md) | ✅ |
+| Больше возможностей для плагинов: кнопки, изменяющие работу (с предварительным запросом разрешения), собственные панели, выбор цвета в своём оформлении, собственные типы работ и слоёв, например векторные слои | ✅ |
+| Движки кистей в плагинах: файлы кистей для движка другого приложения, которыми плагин рисует так же, как это приложение, с собственной студией кистей, например Krita brushes (пиксельная кисть Krita) | 🚧 |
+| Телефоны: отдельное приложение ProCraft Pocket (это приложение — для планшетов) | ⬜ |
 
-<sub>✅ works today · 🚧 in progress · ⬜ not started · 🚫 not planned</sub>
+<sub>✅ уже работает · 🚧 в разработке · ⬜ не начато · 🚫 не планируется</sub>
 
 <br>
 
-## Installing on an iPad
+## Сборка
+*Всё приложение собирается одной командой Gradle: она компилирует движок на Rust с помощью [cargo-ndk](https://github.com/bbqsrc/cargo-ndk) и генерирует привязки для Kotlin.*
 
-Apps don't install on an iPad straight from the web, so the iPad app (`procraft-<version>-ipados-unsigned.ipa` from [Releases](https://github.com/artcraft-android/procraft/releases)) goes on with a sideloading tool, which signs it with your own Apple ID:
+* Клонируйте этот репозиторий
+* Убедитесь, что на диске свободно не менее 6 ГБ
+* Перейдите в папку `android` и выполните `./gradlew assembleRelease -Pprocraft.abis=arm64-v8a` или откройте эту папку в Android Studio и нажмите Run.
 
-* **AltStore** (with a Windows PC or a Mac): install AltServer on the computer and, through it, AltStore on the iPad, then in AltStore's My Apps tap **+** and pick the .ipa.
-* **SideStore** (no computer once it is set up): install it as its own guide says, then in its My Apps tap **+** and pick the .ipa.
-* **Sideloadly** (Windows or Mac): plug the iPad in, drop the .ipa on Sideloadly, enter your Apple ID and press Start.
-
-The first time, iPadOS asks you to trust your Apple ID (Settings › General › VPN & Device Management) and, from iPadOS 16, to turn on Developer Mode (Settings › Privacy & Security). With a free Apple ID an app signed this way runs for 7 days before it must be refreshed (AltStore and SideStore do that by themselves while the computer or the app is reachable), and only 3 such apps can be installed at once.
-
-<br>
-
-## Building Instructions
-*One Gradle command builds the whole app: it compiles the Rust engine with [cargo-ndk](https://github.com/bbqsrc/cargo-ndk) and generates the Kotlin bindings.*
-
-* Clone this repository
-* Make sure you have at least 6 GB of free disk space
-* enter `android` and run `./gradlew assembleRelease -Pprocraft.abis=arm64-v8a`, or open that folder in Android Studio and press Run.
-* the desktop app: `cargo run --release -p procraft-desktop` from the repository's root; its installer and packages with `packaging/windows/package.ps1` (WiX v5) and `packaging/linux/package.sh` (nfpm, appimagetool).
-* the iPad app, on a Mac with Xcode and XcodeGen: `ios/build-ipa.sh` makes the unsigned .ipa.
-
-Build time dependencies:
+Зависимости для сборки:
 
 <details>
-  <summary>required tools</summary>
+  <summary>необходимые инструменты</summary>
 
   ```
-      rustup, with the aarch64-linux-android and x86_64-linux-android targets
+      rustup с целевыми платформами aarch64-linux-android и x86_64-linux-android
       cargo install cargo-ndk --version "^4" --locked
-      Android SDK (API 37) and NDK 29.0.14206865
-      JDK 17 or newer
+      Android SDK (API 37) и NDK 29.0.14206865
+      JDK 17 или новее
   ```
 </details>
 
-`cargo test --workspace` runs the engine's and the renderer's tests on the desktop.
+`cargo test --workspace` запускает тесты движка и рендерера на компьютере.
 
-| Path | What |
+| Путь | Что там |
 |---|---|
-| `crates/engine` | document, brushes, stroke geometry, canvas view (no GPU) |
-| `crates/gpu` | wgpu renderer: layers, strokes, compositing, display |
-| `crates/core` | what both apps share above the renderer: the canvas session, every touch and gesture, the tools' state (adjustments, transform, selection, crop, Recolor) and which of them a button ends, the gallery, presets, gradients, time-lapse, the brush library's files, the layer menu, exports and their file names, and keyboard shortcuts; with the Android app's UniFFI bindings |
-| `android` | the Android app (Gradle) |
-| `desktop` | the desktop app (egui) for Windows and Linux |
-| `ios` | the iPad app (SwiftUI over `crates/core`) |
-| `packaging` | the desktop app's Windows installer and Linux packages, as the release workflow builds them |
+| `crates/engine` | документ, кисти, геометрия штрихов, вид холста (без GPU) |
+| `crates/gpu` | рендерер на wgpu: слои, штрихи, композитинг, отображение |
+| `crates/core` | общая для приложений часть поверх рендерера: сеанс холста, все касания и жесты, состояние инструментов (коррекции, трансформирование, выделение, кадрирование, перекрашивание) и то, какие из них завершает кнопка, галерея, шаблоны, градиенты, таймлапс, файлы библиотеки кистей, меню слоя, экспорт и имена файлов, сочетания клавиш; а также привязки UniFFI для Android-приложения |
+| `android` | приложение для Android (Gradle) |
+| `desktop` | настольное приложение (egui) из оригинального проекта |
+| `ios` | приложение для iPad (SwiftUI поверх `crates/core`) из оригинального проекта |
+| `packaging` | установщик для Windows и пакеты для Linux из оригинального проекта |
 
-*Builds are only tested on Windows 11.*
+*Сборка проверялась только на Windows 11.*
 
 <br>
 
-## License
+## Лицензия
 
-[MIT](LICENSE-MIT) OR [Apache-2.0](LICENSE-APACHE), at your option.
+[MIT](LICENSE-MIT) или [Apache-2.0](LICENSE-APACHE), на ваш выбор.
 
-- **Third-party material:** the Inter font, Lucide icons, Material Symbols' undo and redo icons and
-  the light panoramas the app bundles, and the libraries it's built with, are listed in
+- **Сторонние материалы:** шрифт Inter, значки Lucide, значки отмены и повтора из Material Symbols,
+  световые панорамы, входящие в приложение, и библиотеки, на которых оно построено, перечислены в
   [NOTICE](NOTICE).
-- **Every asset**, with its author, source and licence, is in [ATTRIBUTION.md](ATTRIBUTION.md).
-- **Icons** drawn using vector outlines ([`tools/icons/draw_icons.py`](tools/icons/draw_icons.py),
-  to the [style guide](docs/icons/STYLE_GUIDE.md)).
-- **The demo painting**, *Dusk*, is our own, made in the app.
+- **Все ресурсы** с указанием автора, источника и лицензии перечислены в [ATTRIBUTION.md](ATTRIBUTION.md).
+- **Значки** нарисованы векторными контурами ([`tools/icons/draw_icons.py`](tools/icons/draw_icons.py),
+  по [руководству по стилю](docs/icons/STYLE_GUIDE.md)).
+- **Демонстрационная картина** *«Сумерки»* (Dusk) — наша собственная, нарисованная в приложении.
 
 <br>
 
-## Misc info for myself
+## Заметки для себя
 
-Try to use [semantic commit](https://kapeli.com/cheat_sheets/Semantic_Commits.docset/Contents/Resources/Documents/index)
-messages. Use `feat:` / `fix:` / `chore:` / `docs:` / etc.
+Старайтесь писать сообщения коммитов в формате [semantic commit](https://kapeli.com/cheat_sheets/Semantic_Commits.docset/Contents/Resources/Documents/index).
+Используйте `feat:` / `fix:` / `chore:` / `docs:` / и т. д.
