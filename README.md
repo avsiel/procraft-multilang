@@ -2,25 +2,56 @@
   <img src="assets/app-icon/procraft-1024.png" alt="Значок приложения ProCraft: кисть с переходом от тёплых цветов к холодным на чёрной плитке" width="128">
 </p>
 
-<h1 align="center">ProCraft</h1>
+<h1 align="center">ProCraft для Android</h1>
 
-<p align="center"><b>Русский</b> · <a href="README.es.md">Español</a></p>
+<p align="center"><b>Русский</b> · <a href="README.es.md">Español</a> · <a href="https://github.com/artcraft-android/procraft#readme">English (оригинал)</a></p>
 
 <p align="center">
   <b>Приложение для рисования с открытым исходным кодом для планшетов на Android с собственным движком на Rust и GPU-рендерером. Интерфейс написан на Kotlin/Jetpack Compose.</b><br>
   Кисти с чувствительностью к нажатию, слои с режимами наложения, коррекции, выделение и трансформирование, анимация и 3D-рисование — всё написано с нуля.
 </p>
 
-> **Неофициальный форк / Unofficial fork.** Это русская сборка ProCraft для Android, не связанная с ArtCraft Team. Оригинал: [artcraft-android/procraft](https://github.com/artcraft-android/procraft). APK: [Releases этого форка](https://github.com/avsiel/procraft/releases). Пакет `io.github.artcraftandroid.procraft.ru` ставится рядом с официальным. Исходный код распространяется по лицензии MIT OR Apache-2.0; файлы `LICENSE-MIT`, `LICENSE-APACHE`, `NOTICE` и `ATTRIBUTION.md` сохранены.
+<h3 align="center">
+  <a href="https://github.com/avsiel/procraft-rus/releases/download/v0.0.8-beta-ru/ProCraft-0.0.8-beta-RU-arm64.apk">⬇️ Скачать APK на русском</a>
+</h3>
 
 <p align="center">
-  <a href="https://github.com/avsiel/procraft/releases"><img src="https://raw.githubusercontent.com/Kunzisoft/Github-badge/main/get-it-on-github.png" alt="Скачать с GitHub" height="60"></a>
-  <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/avsiel/procraft"><img src="https://raw.githubusercontent.com/ImranR98/Obtainium/main/assets/graphics/badge_obtainium.png" alt="Получить через Obtainium" height="60"></a>
-  <a href="https://discord.gg/gypGes3Uca"><img src="docs/images/discord-badge.svg" alt="Discord оригинального проекта" height="60"></a>
+  <a href="https://github.com/avsiel/procraft-rus/releases/download/v0.0.8-beta-es/ProCraft-0.0.8-beta-ES-arm64.apk">Скачать APK на испанском</a>
 </p>
 
+> **Неофициальный форк / Unofficial fork.** Это сборка ProCraft для планшетов на Android на русском и испанском языках, не связанная с ArtCraft Team. Оригинал: [artcraft-android/procraft](https://github.com/artcraft-android/procraft). Исходный код распространяется по лицензии MIT OR Apache-2.0; файлы `LICENSE-MIT`, `LICENSE-APACHE`, `NOTICE` и `ATTRIBUTION.md` сохранены.
+
+## Загрузка
+
+Для установки нужен планшет с **Android 8 (API 26) или новее** и процессором **arm64** (`arm64-v8a`).
+
+| Язык по умолчанию | Скачать | Версия | Пакет |
+|---|---|---|---|
+| Русский | [**APK (RU)**](https://github.com/avsiel/procraft-rus/releases/download/v0.0.8-beta-ru/ProCraft-0.0.8-beta-RU-arm64.apk) · [страница релиза](https://github.com/avsiel/procraft-rus/releases/tag/v0.0.8-beta-ru) | `0.0.8-beta-ru` (код 8013) | `io.github.artcraftandroid.procraft.ru` |
+| Испанский | [**APK (ES)**](https://github.com/avsiel/procraft-rus/releases/download/v0.0.8-beta-es/ProCraft-0.0.8-beta-ES-arm64.apk) · [страница релиза](https://github.com/avsiel/procraft-rus/releases/tag/v0.0.8-beta-es) | `0.0.8-beta-es` (код 8014) | `io.github.artcraftandroid.procraft.es` |
+
+Оба APK ставятся рядом с официальным приложением и друг с другом, потому что у них разные пакеты. Они подписаны отладочным ключом Android (`CN=Android Debug`).
+
+## Установка
+
+1. Скачайте APK из таблицы выше на планшет.
+2. Откройте скачанный файл.
+3. Если Android попросит, разрешите установку из этого источника.
+4. Нажмите **Установить** и запустите ProCraft.
+
+### Обновления через Obtainium
+
+<a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/avsiel/procraft-rus"><img src="https://raw.githubusercontent.com/ImranR98/Obtainium/main/assets/graphics/badge_obtainium.png" alt="Получить через Obtainium" height="60"></a>
+
+1. Нажмите на значок выше или добавьте в Obtainium адрес `https://github.com/avsiel/procraft-rus`.
+2. В поле **Filter APKs by Regular Expression** (фильтр APK по регулярному выражению) впишите `-RU-` для русской сборки или `-ES-` для испанской.
+3. Если релиз не находится, включите **Include prereleases** (учитывать предварительные релизы).
+
+### Смена языка
+
+В каждой сборке свой язык включён по умолчанию. Изменить его можно в приложении: **Действия → Настройки → Русский язык / Испанский язык**. Язык системы при этом не меняется.
+
 <p align="center">
-  <a href="https://discord.gg/gypGes3Uca"><img alt="Discord: сообщество оригинального проекта" src="https://img.shields.io/badge/Discord-join%20the%20community-5865F2?style=flat&logo=discord&logoColor=white"></a>
   <img alt="Движок на Rust" src="https://img.shields.io/badge/engine-Rust-lightblue?style=flat&logo=rust&logoColor=white">
   <img alt="GPU-рендерер: wgpu" src="https://img.shields.io/badge/renderer-wgpu-lightblue?style=flat">
   <img alt="Kotlin и Jetpack Compose" src="https://img.shields.io/badge/UI-Kotlin%20%C2%B7%20Jetpack%20Compose-blue?style=flat">
@@ -29,21 +60,6 @@
   <img alt="Лицензия: MIT OR Apache-2.0" src="https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue?style=flat">
   <img alt="Статус: бета" src="https://img.shields.io/badge/status-beta-lightblue?style=flat">
 </p>
-
-<p align="center">
-  <sub>Скачивайте из <a href="https://github.com/avsiel/procraft/releases">Releases</a>: для установки на Android нужен <code>arm64</code>
-</p>
-
-<p align="center">
-  <a href="#рисование">Рисование</a> ·
-  <a href="#слои-и-цвет">Слои и цвет</a> ·
-  <a href="#коррекции-и-трансформирование">Коррекции и трансформирование</a> ·
-  <a href="#действия">Действия</a> ·
-  <a href="#запланированные-функции">Запланированные функции</a> ·
-  <a href="#сборка">Сборка</a>
-</p>
-
-<br>
 
 <p align="center">
   <img src="docs/images/demo.webp" alt="Картина «Сумерки», нарисованная в ProCraft с пустого холста в человеческом темпе: в библиотеке кистей выбран мягкий аэрограф и задан его размер; цвета выбраны на квадрате «Классика»; небо залито индиго перетаскиванием цвета на холст и прописано аэрографом полосами фиолетового, пурпурного, оранжевого и золотого; новый слой для свечения и ещё один для солнца — круга, который выравнивается и заливается; две гряды холмов обведены и залиты; тушью нарисованы сосны и птицы; звёзды нанесены аэрографом и заставлены светиться с помощью свечения; открыта панель слоёв с семью слоями" width="100%">
@@ -146,11 +162,13 @@ ProCraft находится в стадии бета-тестирования. �
 <br>
 
 ## Сборка
+
 *Всё приложение собирается одной командой Gradle: она компилирует движок на Rust с помощью [cargo-ndk](https://github.com/bbqsrc/cargo-ndk) и генерирует привязки для Kotlin.*
 
 * Клонируйте этот репозиторий
 * Убедитесь, что на диске свободно не менее 6 ГБ
 * Перейдите в папку `android` и выполните `./gradlew assembleRelease -Pprocraft.abis=arm64-v8a` или откройте эту папку в Android Studio и нажмите Run.
+* Настольное приложение (в разработке): `cargo run --release -p procraft-desktop` из корня репозитория.
 
 Зависимости для сборки:
 
@@ -173,7 +191,7 @@ ProCraft находится в стадии бета-тестирования. �
 | `crates/gpu` | рендерер на wgpu: слои, штрихи, композитинг, отображение |
 | `crates/core` | общая для приложений часть поверх рендерера: сеанс холста, все касания и жесты, состояние инструментов (коррекции, трансформирование, выделение, кадрирование, перекрашивание) и то, какие из них завершает кнопка, галерея, шаблоны, градиенты, таймлапс, файлы библиотеки кистей, меню слоя, экспорт и имена файлов, сочетания клавиш; а также привязки UniFFI для Android-приложения |
 | `android` | приложение для Android (Gradle) |
-| `desktop` | настольное приложение (egui) из оригинального проекта |
+| `desktop` | настольное приложение (egui), в разработке |
 | `ios` | приложение для iPad (SwiftUI поверх `crates/core`) из оригинального проекта |
 | `packaging` | установщик для Windows и пакеты для Linux из оригинального проекта |
 
@@ -185,17 +203,13 @@ ProCraft находится в стадии бета-тестирования. �
 
 [MIT](LICENSE-MIT) или [Apache-2.0](LICENSE-APACHE), на ваш выбор.
 
-- **Сторонние материалы:** шрифт Inter, значки Lucide, значки отмены и повтора из Material Symbols,
-  световые панорамы, входящие в приложение, и библиотеки, на которых оно построено, перечислены в
-  [NOTICE](NOTICE).
+- **Сторонние материалы:** шрифт Inter, значки Lucide, значки отмены и повтора из Material Symbols, световые панорамы, входящие в приложение, и библиотеки, на которых оно построено, перечислены в [NOTICE](NOTICE).
 - **Все ресурсы** с указанием автора, источника и лицензии перечислены в [ATTRIBUTION.md](ATTRIBUTION.md).
-- **Значки** нарисованы векторными контурами ([`tools/icons/draw_icons.py`](tools/icons/draw_icons.py),
-  по [руководству по стилю](docs/icons/STYLE_GUIDE.md)).
-- **Демонстрационная картина** *«Сумерки»* (Dusk) — наша собственная, нарисованная в приложении.
+- **Значки** нарисованы векторными контурами ([`tools/icons/draw_icons.py`](tools/icons/draw_icons.py), по [руководству по стилю](docs/icons/STYLE_GUIDE.md)).
+- **Демонстрационная картина** *«Сумерки»* (Dusk) — собственная работа авторов оригинала, нарисованная в приложении.
 
 <br>
 
 ## Заметки для себя
 
-Старайтесь писать сообщения коммитов в формате [semantic commit](https://kapeli.com/cheat_sheets/Semantic_Commits.docset/Contents/Resources/Documents/index).
-Используйте `feat:` / `fix:` / `chore:` / `docs:` / и т. д.
+Старайтесь писать сообщения коммитов в формате [semantic commit](https://kapeli.com/cheat_sheets/Semantic_Commits.docset/Contents/Resources/Documents/index). Используйте `feat:` / `fix:` / `chore:` / `docs:` / и т. д.
