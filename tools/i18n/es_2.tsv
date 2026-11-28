@@ -1,0 +1,473 @@
+Reset all	Restablecer todo
+The log couldn't be made ready to share.	No se pudo preparar el registro para compartirlo.
+Cyan	Cian
+Magenta	Magenta
+Yellow	Amarillo
+Shadows	Sombras
+Midtones	Medios tonos
+Highlights	Reflejos
+Color Balance	Equilibrio de color
+Gamma	Gama
+Alpha	Alfa
+Gradient Map	Mapa de degradado
+Gradient Library	Biblioteca de degradados
+New gradient	Nuevo gradiente
+Apply	Aplicar
+Push	Empujar
+Twirl Right	Girar a la derecha
+Twirl Left	Giro a la izquierda
+Pinch	Pellizco
+Expand	Expandir
+Crystals	Cristales
+Edge	Borde
+Reconstruct	Reconstruir
+Liquify Mode	Modo licuar
+Strength	Intensidad
+Pencil	Lápiz
+Flood	Rellenar
+Artifact	Artefacto
+Wave	Ola
+Signal	Señal
+Diverge	Divergir
+Block Size	Tamaño del bloque
+Amplitude	Amplitud
+Frequency	Frecuencia
+Red shift	Cambio al rojo
+Green shift	Cambio al verde
+Blue shift	Cambio azul
+Clouds	Nubes
+Billows	Olas
+Ridges	Crestas
+Channel	Canal
+Full Color	A todo color
+Screen Print	Impresión de pantalla
+Newspaper	Periódico
+Positional	Posicional
+Directional	Direccional
+Displace	Desplazar
+Transparency	Transparencia
+Line	Línea
+Polyline	Polilínea
+Arc	Arco
+Curve	Curva
+Circle	Círculo
+Triangle	Triángulo
+Equilateral	Equilátero
+Quadrilateral	Cuadrilátero
+Looking for lost or corrupted artworks	Buscando obras de arte perdidas o corruptas
+Gallery Recovery	Recuperación de la galería
+Good	Bien
+Better	Mejor
+Best	Mejor
+PDF quality	Calidad de PDF
+Max Resolution	Resolución máxima
+Web Ready	Listo para Internet
+Dithering	Tramado
+Per frame color palette	Paleta de colores por cuadro
+Transparent background	Fondo transparente
+Export Settings	Configuración de exportación
+Export	Exportar
+Animated rotate	Rotación animada
+Animated swing	Columpio animado
+Animation duration	Duración de la animación
+Zoom distance	Distancia de zoom
+Ease	Interpolación
+Show environment	Mostrar entorno
+Pause	Pausar
+Play	Reproducir
+New Page	Nueva página
+Add Frame	Añadir fotograma
+Frame N	Fotograma N
+Loop	Bucle
+Ping-Pong	Ping pong
+One Shot	Un disparo
+Frames Per Second	Fotogramas por segundo
+Onion skin frames	Marcos de piel de cebolla
+Onion skin opacity	Opacidad de la piel de cebolla
+Blend primary frame	Combinar marco primario
+Onion skin colors	Colores de piel de cebolla
+Page options	Opciones de página
+Frame options	Opciones de marco
+Hold duration	Duración de la espera
+In-between	En el medio
+Show the interface	Mostrar la interfaz
+Layer is locked	La capa está bloqueada
+Layer is hidden	La capa está oculta
+Group is empty	El grupo está vacío
+Mesh is hidden	La malla está oculta
+Mesh is locked	La malla está bloqueada
+Group is hidden	El grupo está oculto
+Group is selected	El grupo está seleccionado
+Several layers are chosen	Se eligen varias capas
+Alpha Lock is on	El bloqueo alfa está activado
+This works on one layer at a time: choose just one.	Esto funciona en una capa a la vez: elige solo una.
+Open Layers	Capas abiertas
+Turn Off	Apagar
+Show	Mostrar
+its layer is hidden.	su capa está oculta.
+its group is hidden.	su grupo está oculto.
+a layer in it is hidden.	una capa en ella está oculta.
+another layer is shown alone.	otra capa se muestra sola.
+it is hidden.	está escondido.
+Leave Without Saving	Salir sin ahorrar
+Stay	Permanecer
+Delete shared layer?	¿Eliminar capa compartida?
+Unsupported model features	Funciones del modelo no admitidas
+Search	Buscar
+No results	Sin resultados
+Combine	Combinar
+Delete these brushes?	¿Eliminar estos pinceles?
+Create new brush	Crear nuevo pincel
+Recent	Reciente
+Pinned	Fijado
+Customize icon	Personalizar icono
+Delete this set and its brushes?	¿Eliminar este conjunto y sus pinceles?
+It can't be brought back.	No se puede recuperar.
+Back to libraries	Volver a las bibliotecas
+Brush libraries	Bibliotecas de pinceles
+Restore default library	Restaurar la biblioteca predeterminada
+Create new library	Crear nueva biblioteca
+This library has no brushes yet	Esta biblioteca aún no tiene pinceles
+Make a set with +, then brushes in it, or bring brushes in from your files.	Haga un conjunto con +, luego aplique pinceles o traiga pinceles de sus archivos.
+Delete this library?	¿Eliminar esta biblioteca?
+Its sets and brushes go with it.	Sus sets y pinceles van con él.
+No filtering	Sin filtrado
+Classic filtering	Filtrado clásico
+Improved filtering	Filtrado mejorado
+Stroke properties	Propiedades de trazo
+Spacing Jitter	Jitter de espaciado
+Jitter Lateral	Vibración lateral
+Jitter Linear	Jitter lineal
+Motion filtering	Filtrado de movimiento
+Expression	Expresión
+Pressure taper	Cono de presión
+Tip animation	Animación de consejos
+Touch taper	Cono táctil
+Taper properties	Propiedades cónicas
+Classic taper	Cono clásico
+Input style	Estilo de entrada
+Touch only	Tocar solo
+Azimuth	Azimut
+Azimuth and barrel roll	Azimut y balanceo de barril
+Relative to stroke	En relación con el accidente cerebrovascular
+Touch properties	Propiedades táctiles
+Shape properties	Propiedades de forma
+Scatter	Dispersión
+Count	Contar
+Count jitter	Contar nerviosismo
+Randomized	Aleatorizado
+Flip X	Voltear X
+Flip Y	Voltear Y
+Pressure Roundness	Redondez de presión
+Tilt roundness	Redondez de inclinación
+Roundness Vertical Jitter	Redondez Jitter vertical
+Roundness Horizontal Jitter	Redondez Jitter horizontal
+Shape filtering	Filtrado de formas
+Grain behavior	Comportamiento del grano
+Moving	Emocionante
+Texturized	Texturizado
+Movement	Movimiento
+Depth	Profundidad
+Depth minimum	Profundidad mínima
+Depth jitter	Jitter de profundidad
+Offset jitter	Fluctuación compensada
+Grain filtering	Filtrado de granos
+3D grain behaviour	Comportamiento del grano 3D
+Grain follows camera	El grano sigue a la cámara
+Rendering mode	Modo de renderizado
+Light Glaze	Esmalte ligero
+Uniformed Glaze	Esmalte uniformado
+Intense Glaze	Esmalte intenso
+Heavy Glaze	Esmalte pesado
+Uniform Blending	Mezcla uniforme
+Intense Blending	Mezcla intensa
+Blending	Mezcla
+Wet edges	Bordes mojados
+Burnt edges	Bordes quemados
+Burnt edges mode	Modo bordes quemados
+Luminance blending	Mezcla de luminancia
+Alpha Threshold	Umbral alfa
+Threshold Amount	Cantidad umbral
+Classic Normal Combine mode	Modo de combinación normal clásico
+Wet mix	Mezcla húmeda
+Dilution	Dilución
+Charge	Cargar
+Attack	Ataque
+Pull	Jalar
+Grade	Calificación
+Blur jitter	Nerviosismo borroso
+Wetness jitter	Nerviosismo por la humedad
+Color dynamics	Dinámica del color
+Stamp color jitter	Variación del color del sello
+Stroke color jitter	Variación del color del trazo
+Color pressure	Presión de color
+Color tilt	Inclinación de color
+Color barrel roll	Rollo de barril de color
+Speed	Velocidad
+Jitter	Estar nervioso
+Gradation	Gradación
+Size compression	Compresión de tamaño
+Barrel roll	Rollo de barril
+Cursor outline	Esquema del cursor
+Hover	Flotar
+Estimated pressure	Presión estimada
+Hover fill	Relleno al pasar el cursor
+All	Todo
+Brush properties	Propiedades del pincel
+Orient to screen	Orientar a la pantalla
+Smudge Pull	Tirar de manchas
+Brush behavior	Comportamiento del pincel
+Maximum size	Tamaño máximo
+Minimum size	Tamaño mínimo
+Maximum opacity	Opacidad máxima
+Minimum opacity	Opacidad mínima
+3D Materials	Materiales 3D
+Metallic Source	Fuente Metálica
+Roughness Source	Fuente de rugosidad
+Preview render	Vista previa de renderizado
+Preview properties	Vista previa de propiedades
+Use stamp preview	Usar vista previa del sello
+Pressure Minimum	Presión mínima
+Pressure Scale	Escala de presión
+Tilt angle	Ángulo de inclinación
+About this brush	Acerca de este cepillo
+Normal	Normal
+Uncombine these brushes?	¿Descombinar estos cepillos?
+The pair becomes two brushes again, side by side in the set. It can't be undone.	La pareja vuelve a ser dos pinceles, uno al lado del otro en el conjunto.
+Primary	Primario
+Combine Mode	Modo combinado
+Secondary	Secundario
+Smooth	Liso
+Follow stroke	Seguir trazo
+Sharp	Afilado
+Blunt	Desafilado
+Stamp	Estampilla
+Rolling	Laminación
+Follow size	Seguir talla
+Cropped	Recortada
+Disabled	Desactivado
+Non-Metallic	No metálico
+Glossy	Lustroso
+Matte	Mate
+Drawing Pad	Bloc de dibujo
+Randomise	Aleatorizar
+Link tip sizes	Tamaños de punta de enlace
+New reset point?	¿Nuevo punto de reinicio?
+Resetting the brush will bring it back to how it is now. It can't be undone.	Reiniciar el cepillo lo devolverá a su estado actual.
+Make	Hacer
+Reset this brush?	¿Restablecer este pincel?
+It goes back to its last reset point, or to how it came. It can't be undone.	Vuelve a su último punto de reinicio, o a cómo llegó.
+Reset brush	Restablecer pincel
+Preview size	Tamaño de vista previa
+3D preview	vista previa 3D
+Clear drawing pad	Borrar bloc de dibujo
+Reset all brush settings	Restablecer todas las configuraciones del pincel
+About this artwork	Acerca de esta obra de arte
+Video settings	Configuración de vídeo
+Statistics	Estadística
+Date created	Fecha de creación
+Date modified	Fecha de modificación
+Pixel width	Ancho de píxel
+Pixel height	Altura de píxel
+Physical width	Ancho físico
+Physical height	Altura fisica
+Maximum layers	Capas máximas
+Layers used	Capas utilizadas
+Layers available	Capas disponibles
+Assisted layers	Capas asistidas
+Clipping layers	Capas de recorte
+Layer masks	Máscaras de capa
+Layer groups	Grupos de capas
+Current color profile	Perfil de color actual
+Available color profiles	Perfiles de color disponibles
+Video quality	Calidad de vídeo
+Video resolution	Resolución de vídeo
+Video file size	Tamaño del archivo de vídeo
+Video codec	Códec de vídeo
+Total strokes made	Golpes totales realizados
+Tracked time	Tiempo rastreado
+Total file size	Tamaño total del archivo
+Change color profile?	¿Cambiar perfil de color?
+Its colours keep their values and look as the new profile shows them, in the time-lapse recording too.	Sus colores mantienen sus valores y lucen tal y como los muestra el nuevo perfil, también en la grabación time-lapse.
+Change	Cambiar
+Don't change	No cambies
+Made by	Hecho por
+Author photo	Foto del autor
+Add a photo	Añadir una foto
+Clear the signature	Borrar la firma
+Gallery	Galería
+Paint	Pintar
+Smudge	Difuminar
+Erase	Borrar
+Collapsed	Colapsado
+Continue filling	Continuar llenando
+Set as active	Establecer como activo
+New palette	Nueva paleta
+Create new palette	Crear nueva paleta
+New from camera	Nuevo de la cámara
+New from file	Nuevo del archivo
+New from photos	Nuevo de fotos
+Restore example palettes	Restaurar paletas de ejemplo
+Hexadecimal	Hexadecimal
+Color history	Historia del color
+Active palette	Paleta activa
+Clear history	Borrar historial
+Disc	Desct
+Classic	Clásico
+Harmony	Armonía
+Fit Canvas	Ajustar lienzo
+Copy All	Copiar todo
+Cut & Paste	Cortar y pegar
+Crop and Resize	Recortar y cambiar tamaño
+Aspect lock	Bloqueo de aspecto
+Resample canvas	Remuestrear lienzo
+Time-lapse settings	Configuración de lapso de tiempo
+Canvas properties	Propiedades del lienzo
+Custom Canvas	Lienzo personalizado
+Create	Crear
+Maximum Layers	Capas máximas
+Low quality	Baja calidad
+Good quality	Buena calidad
+Studio quality	Calidad de estudio
+Lossless	Sin pérdidas
+Background hidden	Fondo oculto
+Next	Siguiente
+Picking color from reference	Elegir color de referencia
+Picking color from canvas	Escoger color del lienzo
+Window	Ventana
+Hide	Ocultar
+Pin to Top	Fijar arriba
+Reset Position	Restablecer posición
+Adjustment	Ajuste
+Liquify	Licuar
+Rename Layout	Cambiar nombre de diseño
+Layouts	Diseños
+Show Hidden	Mostrar oculto
+Tool Belt	Cinturón de herramientas
+Tap + to start a new canvas	Toque + para iniciar un nuevo lienzo
+Select	Seleccionar
+Photo	Foto
+This can't be undone.	Esto no se puede deshacer.
+Open Anyway	Abierto de todos modos
+Image Format	Formato de imagen
+More Options	Más opciones
+Picked	Escogido
+Screen Size	Tamaño de pantalla
+Start Gallery Recovery	Iniciar la recuperación de la galería
+Reset to defaults	Restablecer los valores predeterminados
+Reset gesture controls?	¿Restablecer controles de gestos?
+Every gesture goes back to how the app starts out.	Cada gesto se remonta a cómo comienza la aplicación.
+Delay	Demora
+Drawing Guides	Guías de dibujo
+Tap to create vanishing points	Toca para crear puntos de fuga
+2D Grid	Cuadrícula 2D
+Isometric	Isometrico
+Symmetry	Simetría
+Guide Options	Opciones de guía
+Horizontal	Horizontal
+Quadrant	Cuadrante
+Radial	Radial
+Rotational Symmetry	Simetría rotacional
+New layer	Nueva capa
+Shared	Compartido
+Locked layer selection	Selección de capa bloqueada
+Delete these layers?	¿Eliminar estas capas?
+Undo brings them back.	Deshacer los devuelve.
+Select All	Seleccionar todo
+Group	Grupo
+Merge	Fusionar
+group row	fila de grupo
+Clipped	Cortado
+Assisted Reference	Referencia asistida
+Assisted	Asistido
+Private	Privado
+Channels	Canales
+Color	Color
+Darken	Oscurecer
+Shade	Sombra
+Lighten	Aligerar
+Subtract	Sustraer
+Divide	Dividir
+Studio	Estudio
+Coast	Costa
+Auditorium	Sala
+City	Ciudad
+Nightlife	Vida nocturna
+Portside	Babor
+Industrial	Industrial
+Sunrise	Amanecer
+Beach	Playa
+Mountain	Montaña
+Daytime	Tiempo de día
+Lighting Studio	Estudio de iluminación
+Add Light	Agregar luz
+Light Settings	Configuraciones de luz
+Intensity	Intensidad
+Show Environment	Mostrar entorno
+Min	Mín.
+Exposure	Exposición
+QuickMenu	Menú rápido
+Set Action	Establecer acción
+Import Image	Importar imagen
+Another reference window	Otra ventana de referencia
+Invert	Invertir
+Save & Load	Guardar y cargar
+Color Fill	Relleno de color
+X-Ray	Radiografía
+Selections	Trozos escogidos
+Save new selection	Guardar nueva selección
+Shape Editor	Editor de formas
+Grain Editor	Editor de grano
+Metallic Editor	Editor metálico
+Roughness Editor	Editor de rugosidad
+Auto repeat	Repetición automática
+Image source options	Opciones de fuente de imagen
+Import a photo	Importar una foto
+Import a file	Importar un archivo
+Grain scale	Escala de granos
+Rotate	Girar
+Border overlap	Superposición de fronteras
+Maximal	Máximo
+Mask hardness	Dureza de la máscara
+Soft	Suave
+Hard	Duro
+Mirror overlap	Superposición de espejos
+Pyramid blending	Mezcla piramidal
+Search Library	Biblioteca de búsqueda
+Rasterize this text layer?	¿Rasterizar esta capa de texto?
+Its text can't be edited afterwards; you can paint on it.	Su texto no se puede editar posteriormente;
+Rasterize	Rasterizar
+Edit style	Editar estilo
+Keyboard	Teclado
+Typeface	Tipo de letra
+Font	Fuente
+Style	Estilo
+Kerning	Interletraje
+Tracking	Seguimiento
+Leading	Principal
+Baseline	Base
+Attributes	Atributos
+Underline	Subrayar
+Outline	Describir
+Add a picture	Añadir una imagen
+Textures	Texturas
+Delete this picture?	¿Eliminar esta imagen?
+It goes from the plugin's textures.	Viene de las texturas del complemento.
+The time-lapse can't be read on this device	El time-lapse no se puede leer en este dispositivo
+Nothing recorded yet	Aún no hay nada grabado
+Angle	Ángulo
+Link	Enlace
+Freeform	Forma libre
+Uniform	Uniforme
+Distort	Distorsionar
+Warp	Urdimbre
+Advanced Mesh	Malla avanzada
+Fit to Canvas	Ajustar al lienzo
+Nearest	Más cercano
+Nearest Neighbor	Vecino más cercano
+Bilinear	Bilineal
+Bicubic	Bicúbico
+Interpolation	Interpolación
+Magnetics	Magnéticos
+Distance	Distancia
+Velocity	Velocidad

@@ -19,7 +19,7 @@ ANDROID = ROOT / 'android' / 'app' / 'src' / 'main' / 'java'
 OUT = ANDROID / 'io' / 'github' / 'artcraftandroid' / 'procraft' / 'i18n' / 'Russian.kt'
 IMPORT = 'import io.github.artcraftandroid.procraft.i18n.tr'
 HOLE = '\u0001'
-SKIP_FILES = {'LucideIcons.kt', 'Icons.kt', 'Russian.kt', 'TextRenderer.kt'}
+SKIP_FILES = {'LucideIcons.kt', 'Icons.kt', 'Russian.kt', 'Spanish.kt', 'TextRenderer.kt'}
 # Lines where a literal is an internal key (font style names), not interface text.
 SKIP_LINE_FRAGMENTS = ('TextRenderer.typeface(', 'it.name == style', 'substringBefore(\' \')')
 
@@ -107,13 +107,25 @@ def generate(words, templates):
         '    }',
         '}',
         '',
-        '/** Translate [text] into Russian when the Russian interface is on; leave it alone otherwise. */',
+        '/** Translate [text] into the language chosen in Prefs; leave it alone for English. */',
         'fun tr(text: String): String {',
-        '    if (!Russian.enabled.value) return text',
-        '    Russian.words[text]?.let { return it }',
+        '    val words: Map<String, String>',
+        '    val templates: Map<String, String>',
+        '    when {',
+        '        Spanish.enabled.value -> {',
+        '            words = Spanish.words',
+        '            templates = Spanish.templates',
+        '        }',
+        '        Russian.enabled.value -> {',
+        '            words = Russian.words',
+        '            templates = Russian.templates',
+        '        }',
+        '        else -> return text',
+        '    }',
+        '    words[text]?.let { return it }',
         '',
         '    val (key, holes) = splitTemplates(text)',
-        '    val pattern = Russian.templates[key] ?: return text',
+        '    val pattern = templates[key] ?: return text',
         '    if (holes.isEmpty()) return pattern',
         '',
         '    val parts = pattern.split(\'\\u0001\')',

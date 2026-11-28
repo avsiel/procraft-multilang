@@ -1,0 +1,22 @@
+This canvas holds at most {0} layers.	Este lienzo contiene como máximo {0} capas.
+This model can't be opened: {0}.	Este modelo no se puede abrir: {0}.
+This PDF has more pages than a canvas its size can hold as layers ({0}).	Este PDF tiene más páginas de las que un lienzo de su tamaño puede contener como capas ({0}).
+This file has more layers than a canvas its size can hold ({0}).	Este archivo tiene más capas de las que puede contener un lienzo de su tamaño ({0}).
+{0} frames of the time-lapse can't be read on this device: the one before each shows in its place.	{0} fotogramas del lapso de tiempo no se pueden leer en este dispositivo: el anterior a cada uno se muestra en su lugar.
+Made by {0}	Hecho por {0}
+Last reset point: {0}	Último punto de reinicio: {0}
+Its {0} artworks go with it. This can't be undone.	Sus {0} obras de arte van con él.
+{0} artworks	{0} obras de arte
+{0} Reference	{0} Referencia
+Selection {0}	Selección {0}
+Selection Threshold {0}	Umbral de selección {0}
+Threshold {0}	Umbral {0}
+Frame {0}	Cuadro {0}
+{0} saved to Gallery	{0} guardado en la Galería
+Saved {0} of {1} to Gallery	Guardado {0} de {1} en la Galería
+group {0}	grupo {0}
+set {0}	establecer {0}
+layer {0}	capa {0}
+{0}, folded	{0}, plegado
+Version {0}	Versión {0}
+Version {0} Build {1}	Versión {0} Compilación {1}

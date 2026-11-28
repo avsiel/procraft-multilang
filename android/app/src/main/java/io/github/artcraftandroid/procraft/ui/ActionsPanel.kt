@@ -321,7 +321,17 @@ fun ActionsPanel(vm: CanvasViewModel, arrowX: Dp, modifier: Modifier = Modifier)
                 Toggle(
                     tr("Russian language"),
                     io.github.artcraftandroid.procraft.i18n.Russian.enabled.value,
-                ) { io.github.artcraftandroid.procraft.i18n.Russian.setEnabled(context, it) },
+                ) { on ->
+                    if (on) io.github.artcraftandroid.procraft.i18n.Spanish.setEnabled(context, false)
+                    io.github.artcraftandroid.procraft.i18n.Russian.setEnabled(context, on)
+                },
+                Toggle(
+                    tr("Spanish language"),
+                    io.github.artcraftandroid.procraft.i18n.Spanish.enabled.value,
+                ) { on ->
+                    if (on) io.github.artcraftandroid.procraft.i18n.Russian.setEnabled(context, false)
+                    io.github.artcraftandroid.procraft.i18n.Spanish.setEnabled(context, on)
+                },
                 Act(tr("Advanced cursor settings")) { page = ActionsPage.CURSOR },
             ),
             listOf(

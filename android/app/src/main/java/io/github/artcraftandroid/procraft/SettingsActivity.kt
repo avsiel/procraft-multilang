@@ -68,6 +68,7 @@ class SettingsActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         io.github.artcraftandroid.procraft.i18n.Russian.init(this)
+        io.github.artcraftandroid.procraft.i18n.Spanish.init(this)
         val prefs = getSharedPreferences("interface", Context.MODE_PRIVATE)
         val plugins = keptPlugins(this, prefs)
         Pc.accentGiven = Pc.accentOf(plugins)

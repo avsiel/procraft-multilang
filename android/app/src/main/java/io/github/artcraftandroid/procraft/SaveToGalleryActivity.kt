@@ -41,6 +41,7 @@ class SaveToGalleryActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         io.github.artcraftandroid.procraft.i18n.Russian.init(this)
+        io.github.artcraftandroid.procraft.i18n.Spanish.init(this)
         if (savedInstanceState != null) return
         when {
             files.isEmpty() -> finish()

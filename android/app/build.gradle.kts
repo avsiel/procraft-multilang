@@ -138,7 +138,7 @@ abstract class UniffiBindgen : DefaultTask() {
 android {
     namespace = "io.github.artcraftandroid.procraft"
     compileSdk = 37
-    ndkVersion = "29.0.14206865"
+    ndkVersion = "26.1.10909125"
 
     defaultConfig {
         applicationId = "io.github.artcraftandroid.procraft"
@@ -180,6 +180,12 @@ android {
             versionNameSuffix = "-ru"
             signingConfig = signingConfigs.getByName("debug")
         }
+        create("es") {
+            initWith(getByName("release"))
+            applicationIdSuffix = ".es"
+            versionNameSuffix = "-es"
+            signingConfig = signingConfigs.getByName("debug")
+        }
     }
     dependenciesInfo {
         includeInApk = false
@@ -196,9 +202,12 @@ android {
 
 androidComponents {
     onVariants { variant ->
-        // One past the official code, so installing over an earlier RU build is an update.
+        // One past the official code for RU, two for ES: both install side by side.
         if (variant.name == "ru") {
             variant.outputs.forEach { it.versionCode.set(appVersionCode + 1) }
+        }
+        if (variant.name == "es") {
+            variant.outputs.forEach { it.versionCode.set(appVersionCode + 2) }
         }
         val name = variant.name.replaceFirstChar { it.uppercase() }
         val cargoBuild = tasks.register<CargoNdkBuild>("cargoBuild$name") {

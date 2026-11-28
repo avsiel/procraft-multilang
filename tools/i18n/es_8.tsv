@@ -1,0 +1,206 @@
+It can read your artwork: its size, its layers and their pixels.	Puede leer tu obra de arte: su tamaño, sus capas y sus píxeles.
+It can show a short message.	Puede mostrar un mensaje corto.
+It can show a panel of its own when you tap one of its actions.	Puede mostrar un panel propio cuando tocas una de sus acciones.
+It can read and change the settings of brushes it draws, in a studio of its own.	Puede leer y cambiar la configuración de los pinceles que dibuja, en su propio estudio.
+It can turn the canvas on the screen when you tap one of its actions.	Puede girar el lienzo en la pantalla cuando tocas una de sus acciones.
+This isn't a ProCraft plugin.	Este no es un complemento de ProCraft.
+This plugin is too big to import.	Este complemento es demasiado grande para importarlo.
+This plugin file isn't safe to open.	No es seguro abrir este archivo de complemento.
+This plugin's files don't match its list.	Los archivos de este complemento no coinciden con su lista.
+This plugin file is damaged.	Este archivo de complemento está dañado.
+This plugin describes itself wrongly.	Este complemento se describe a sí mismo incorrectamente.
+This plugin asks for permissions ProCraft doesn't give.	Este complemento solicita permisos que ProCraft no otorga.
+This plugin's code can't run in ProCraft.	El código de este complemento no se puede ejecutar en ProCraft.
+This filter's code can't run in ProCraft.	El código de este filtro no se puede ejecutar en ProCraft.
+This plugin needs a newer ProCraft.	Este complemento necesita un ProCraft más nuevo.
+This plugin isn't for ProCraft.	Este complemento no es para ProCraft.
+A newer version of this plugin is already imported.	Ya se ha importado una versión más reciente de este complemento.
+Another plugin already holds a setting this one needs.	Otro complemento ya tiene una configuración que este necesita.
+A plugin already here takes this one's place.	Un complemento que ya está aquí ocupa su lugar.
+This plugin couldn't be saved.	Este complemento no se pudo guardar.
+This plugin's brushes can't be read.	Los pinceles de este complemento no se pueden leer.
+Switched off: it took too long.	Apagado: tardó demasiado.
+Switched off: it can't run on this device.	Apagado: no se puede ejecutar en este dispositivo.
+This filter takes too long on a canvas this big.	Este filtro tarda demasiado en un lienzo tan grande.
+The canvas isn't ready for a filter yet.	El lienzo aún no está listo para un filtro.
+GPU validation errors	Errores de validación de GPU
+A filter stopped	Un filtro se detuvo
+Dot size	Tamaño de punto
+Round dots	Puntos redondos
+Lines	Pauta
+Works on the current layer.	Funciona en la capa actual.
+Now	Ahora
+This plugin can change where your strokes land.	Este complemento puede cambiar el lugar donde aterrizan tus golpes.
+This plugin can make the eyedropper read the current layer alone.	Este complemento puede hacer que el cuentagotas lea solo la capa actual.
+This plugin can make the interface bigger or smaller.	Este complemento puede hacer que la interfaz sea más grande o más pequeña.
+This plugin can put what you paste into the current mask.	Este complemento puede poner lo que pegas en la máscara actual.
+This plugin can take parts out of a ColorDrop fill.	Este complemento puede eliminar partes de un relleno ColorDrop.
+This plugin can make ColorDrop fill by every layer you see.	Este complemento puede hacer que ColorDrop se llene con cada capa que vea.
+This plugin can change how many parts radial symmetry makes.	Este complemento puede cambiar cuántas partes forma la simetría radial.
+This plugin can hide the notice undo and redo show.	Este complemento puede ocultar el aviso de deshacer y rehacer.
+This plugin can change the interface's colours.	Este complemento puede cambiar los colores de la interfaz.
+This plugin can keep panels open while you paint.	Este complemento puede mantener los paneles abiertos mientras pintas.
+This plugin can change the opacity of all the layers you've picked at once.	Este complemento puede cambiar la opacidad de todas las capas que hayas elegido a la vez.
+This plugin can set a brush's settings at random in the brush studio.	Este complemento puede establecer la configuración de un pincel al azar en el estudio de pinceles.
+This plugin can change how the colour panel's Classic picker looks.	Este complemento puede cambiar el aspecto del selector Clásico del panel de color.
+This plugin can make QuickShape snap strokes to curves.	Este complemento puede hacer que QuickShape ajuste trazos a curvas.
+This plugin can play a sound as you draw.	Este complemento puede reproducir un sonido mientras dibujas.
+This plugin can draw frames between your animation's frames.	Este complemento puede dibujar cuadros entre los cuadros de tu animación.
+This plugin can draw the colour panel's Classic picker its own way.	Este complemento puede dibujar el selector Clásico del panel de color a su manera.
+This plugin can act on your artwork each time you finish a stroke.	Este complemento puede actuar sobre su obra de arte cada vez que finaliza un trazo.
+This plugin can act on your artwork each time you add a layer.	Este complemento puede actuar sobre su obra de arte cada vez que agrega una capa.
+This plugin can change what your keyboard's keys do.	Este complemento puede cambiar lo que hacen las teclas de su teclado.
+This plugin can keep the interface clear of the status bar and the camera.	Este complemento puede mantener la interfaz libre de la barra de estado y la cámara.
+This plugin can add kinds of layer whose strokes it keeps, and draw them again.	Este complemento puede agregar tipos de capas cuyos trazos conserva y dibujarlas nuevamente.
+This plugin can read brush files and draw their brushes its own way.	Este complemento puede leer archivos de pinceles y dibujarlos a su manera.
+This plugin can make parts of the interface bigger or smaller.	Este complemento puede agrandar o reducir partes de la interfaz.
+This plugin can show the floating colour window with its picker alone.	Este complemento puede mostrar la ventana de color flotante solo con su selector.
+This plugin can hide the notices shown when something is done.	Este complemento puede ocultar los avisos que se muestran cuando se hace algo.
+This plugin can let panels float in windows of their own.	Este complemento puede permitir que los paneles floten en sus propias ventanas.
+This plugin can keep two-finger gestures from turning the canvas.	Este complemento puede evitar que los gestos con dos dedos giren el lienzo.
+This plugin can change how the canvas looks on the screen, never the artwork.	Este complemento puede cambiar la apariencia del lienzo en la pantalla, nunca la obra de arte.
+This plugin can let more than one Reference window be open.	Este complemento puede permitir que se abra más de una ventana de Referencia.
+This plugin can change how hard your strokes press, a finger's too.	Este complemento puede cambiar la fuerza con la que presionas tus golpes, también el de un dedo.
+This plugin can draw the brush library's sample strokes in another colour.	Este complemento puede dibujar los trazos de muestra de la biblioteca de pinceles en otro color.
+This plugin can show a colour on the rows of layers it has marked.	Este complemento puede mostrar un color en las filas de capas que ha marcado.
+This plugin can show a picture you pick round the canvas.	Este complemento puede mostrar una imagen que elijas alrededor del lienzo.
+This plugin can change how the side bar's sliders look.	Este complemento puede cambiar el aspecto de los controles deslizantes de la barra lateral.
+This plugin can make your strokes fill what they go round.	Este complemento puede hacer que tus trazos llenen lo que contienen.
+This plugin can change how the colour panel's sliders and swatch work.	Este complemento puede cambiar el funcionamiento de los controles deslizantes y la muestra del panel de color.
+This plugin can dim the layers but the one you're on, on the screen alone.	Este complemento puede atenuar las capas excepto aquella en la que estás, solo en la pantalla.
+This plugin can snap, fold and dock the floating panels.	Este complemento puede ajustar, plegar y acoplar los paneles flotantes.
+This plugin can keep a copy of each artwork you save in a folder you pick.	Este complemento puede guardar una copia de cada obra de arte que guarde en la carpeta que elija.
+This plugin can put the time-lapse videos you export in a folder you pick.	Este complemento puede colocar los videos de lapso de tiempo que exportas en una carpeta que elijas.
+This plugin can bring artworks from a folder you pick into your gallery.	Este complemento puede traer obras de arte desde una carpeta que elijas a tu galería.
+Switched off: it crashed.	Apagado: se estrelló.
+Switched off: it asked for too much memory.	Apagado: pedía demasiada memoria.
+Switched off: it gave an answer that makes no sense.	Apagado: dio una respuesta que no tiene sentido.
+Can't run: its files don't hold up.	No se puede ejecutar: sus archivos no se sostienen.
+Stopped: what it was doing was cancelled.	Detenido: lo que estaba haciendo fue cancelado.
+MemAvailable:	MemDisponible:
+Eyedropper picks from layer	El cuentagotas selecciona la capa
+Interface size	Tamaño de la interfaz
+Paste into masks	Pegar en máscaras
+ColorDrop gap closing	Cierre de brecha de ColorDrop
+Switched off: it stopped the graphics driver.	Apagado: detuvo el controlador de gráficos.
+This filter's files don't hold up.	Los archivos de este filtro no se sostienen.
+The plugins' order couldn't be saved.	No se pudo guardar el orden de los complementos.
+No code answers to it.	Ningún código responde a esto.
+By brush	Por cepillo
+Eraser	Borrador
+Version 1.0.0	Versión 1.0.0
+Someone (not checked)	Alguien (no marcado)
+Eyedropper picks from layer now comes as a plugin.	Las selecciones de cuentagotas de la capa ahora vienen como un complemento.
+Paper texture	Textura de papel
+Extract lines	Extraer líneas
+Posterise	Posterizar
+Colour triangle	Triangulo de colores
+Colour labels	Etiquetas de colores
+ColorDrop tools	Herramientas de colocación de colores
+ColorDrop fills by all layers	ColorDrop rellena por todas las capas
+Interface	Interfaz
+Slider look	Aspecto deslizante
+Canvas surround	Marco de lona
+Coloured brush previews	Vistas previas de pinceles de colores
+Interface colour	Color de la interfaz
+Hide undo notices	Ocultar avisos de deshacer
+Hide all action notices	Ocultar todos los avisos de acción
+Size parts separately	Tamaño de las piezas por separado
+UI stays below status bar	La interfaz de usuario permanece debajo de la barra de estado
+Floating panels	Paneles flotantes
+Popovers and menus	Popovers y menús
+Side bar	Barra lateral
+Top bar	Barra superior
+Opacity of picked layers	Opacidad de capas seleccionadas
+Effects	Efectos
+Paper	Papel
+Softness	Blandura
+Filter layers are Infinite Plugins' now	Las capas de filtro ahora son complementos infinitos
+Movable panels	Paneles móviles
+All panels float	Todos los paneles flotan
+Panels stay open	Los paneles permanecen abiertos
+Collapse to edge	Contraer hasta el borde
+Layers panel can float	El panel de capas puede flotar
+Brush library can float	La biblioteca de pinceles puede flotar
+Snap to edges and panels	Ajustar a bordes y paneles
+Snap distance	Distancia de ajuste
+Panels fold to a tab	Los paneles se pliegan formando una pestaña
+Docked panels make room	Los paneles acoplados hacen espacio
+Lasso fill	Relleno de lazo
+Trace view	Vista de seguimiento
+Colour extras	Complementos de color
+Layer view	Vista de capas
+Trace dims the others	Trace atenúa a los demás
+Layer fills	Rellenos de capa
+Grid layer	Capa de cuadrícula
+Line width	Ancho de línea
+Direction	Dirección
+Spin	Girar
+Filter Settings	Configuración de filtro
+Hue ring	Anillo de tono
+Reset rotation	Restablecer rotación
+Colour label	Etiqueta de color
+No label	Sin etiqueta
+Recent colours	Colores recientes
+My Solid	Mi solido
+Studio pen	Lápiz de estudio
+Inking	Entintado
+Fill	Relleno
+Fill shown	Relleno mostrado
+Volume	Volumen
+Pencil recording	Grabación a lápiz
+Pen recording	Grabación con lápiz
+Scratch	Rascar
+Your own paper	Tu propio papel
+Your own paper 3	Tu propio trabajo 3
+A picture	Una imagen
+A sound	Un sonido
+A switch	Un interruptor
+Add a grid layer	Agregar una capa de cuadrícula
+Shown	Mostrado
+Keeps.	Mantiene.
+Press	Prensa
+Presses.	Prensas.
+Lighter	Encendedor
+Softer	Mas suave
+Level	Nivel
+Deeper	Más adentro
+A slider.	Un control deslizante.
+Offset	Compensar
+Moves samples.	Mueve muestras.
+Kind	Amable
+One	Uno
+Two	Dos
+Three	Tres
+Only	Solo
+Own sound	Sonido propio
+Solid Fill	Relleno sólido
+Screentone Fill	Relleno de tono de pantalla
+Debris Fill	Relleno de escombros
+Grunge Fill	Relleno grunge
+Scratch Fill	Relleno rayado
+Fills	Rellenos
+Texture	Textura
+Keep	Mantener
+Changes a layer.	Cambia una capa.
+Cut-off	Cierre
+Keep the colour	Mantener el color
+A plugin	Un complemento
+A filter	Un filtro
+Changes the app.	Cambia la aplicación.
+Someone	Alguien
+Off	Apagado
+Half	Medio
+Upper	Superior
+Fine	Bien
+Finer	Más fino
+Step	Paso
+Not a key	No es una llave
+Erase stroke	Borrar trazo
+Smudge stroke	Trazo de mancha
+Paint stroke	Trazo de pintura
+Redraw layer	Redibujar capa
+Delete strokes	Eliminar trazos
+Move strokes	Mover trazos
+Restyle strokes	Remodelar trazos
+Smooth strokes	Trazos suaves
