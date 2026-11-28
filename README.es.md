@@ -4,6 +4,8 @@
 
 <h1 align="center">ProCraft</h1>
 
+<p align="center"><a href="README.md">Русский</a> · <b>Español</b></p>
+
 <p align="center">
   <b>Aplicación de dibujo de código abierto para tabletas Android, con motor propio en Rust y renderizado GPU; interfaz en Kotlin/Jetpack Compose.</b><br>
   Pinceles sensibles a la presión, capas con modos de fusión, ajustes, selección y transformación, animación y dibujo 3D, todo escrito desde cero.
